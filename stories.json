@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-29T16:25:12.458Z",
+  "stories": {
+    "https://feeds.bbci.co.uk/news/rss.xml": {
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "checkedAt": "2026-12-29T16:25:10.057Z",
+      "stale": false
+    },
+    "https://www.cbc.ca/webfeed/rss/rss-topstories": {
+      "title": "'No justification' for U.S. strikes on Cuba, Russian rep on UN Security Council tells emergency meeting",
+      "link": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232?cmp=rss",
+      "checkedAt": "2026-12-29T16:25:10.092Z",
+      "stale": false
+    },
+    "https://www.abc.net.au/news/feed/51120/rss.xml": {
+      "title": "Taipei alarmed after Trump describes Taiwan as part of China",
+      "link": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256",
+      "checkedAt": "2026-12-29T16:25:10.153Z",
+      "stale": false
+    },
+    "https://feeds.npr.org/1001/rss.xml": {
+      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+      "checkedAt": "2026-12-29T16:25:10.123Z",
+      "stale": false
+    },
+    "https://www.france24.com/en/rss": {
+      "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+      "link": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+      "checkedAt": "2026-12-29T16:25:10.188Z",
+      "stale": false
+    },
+    "https://rss.dw.com/rdf/rss-en-all": {
+      "title": "What did Hasina achieve by trying to enter Bangladesh?",
+      "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
+      "checkedAt": "2026-12-29T16:25:12.458Z",
+      "stale": false
+    },
+    "https://www.aljazeera.com/xml/rss/all.xml": {
+      "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+      "checkedAt": "2026-12-29T16:25:10.275Z",
+      "stale": false
+    },
+    "https://www.rnz.co.nz/rss/national.xml": {
+      "title": "Iwi trying to stop spread of gold clams shaken by racist abuse",
+      "link": "https://www.rnz.co.nz/news/environment/3382809/iwi-trying-to-stop-spread-of-gold-clams-shaken-by-racist-abuse",
+      "checkedAt": "2026-12-29T16:25:10.473Z",
+      "stale": false
+    },
+    "https://www.thehindu.com/news/national/feeder/default.rss": {
+      "title": "Minor boys hung from tree, stripped and assaulted in Madhya Pradesh; two held",
+      "link": "https://www.thehindu.com/news/national/madhya-pradesh/minor-boys-hung-from-tree-stripped-and-assaulted-in-madhya-pradesh-two-held/article71869883.ece",
+      "checkedAt": "2026-12-29T16:25:10.554Z",
+      "stale": false
+    }
+  }
+}
