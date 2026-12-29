@@ -10,6 +10,8 @@ test('reads the first story from RSS, RDF and Atom feeds', () => {
     { title: 'RDF story', link: 'https://example.com/rdf' });
   assert.deepEqual(parseStory('<feed><entry><title>Atom story</title><link href="https://example.com/atom"/></entry></feed>'),
     { title: 'Atom story', link: 'https://example.com/atom' });
+  assert.deepEqual(parseStory('<rss><channel><item><title>Today&#8217;s &#x201c;news&#x201d;</title><link>https://example.com/story</link></item></channel></rss>'),
+    { title: 'Today’s “news”', link: 'https://example.com/story' });
   assert.throws(() => parseStory('<rss><channel>'), /Invalid feed XML/);
   assert.throws(() => parseStory('<rss><channel><item><title>Bad</title><link>javascript:alert(1)</link></item></channel></rss>'), /no valid first story/);
 });
@@ -37,5 +39,26 @@ test('updates successful feeds and retains failed feeds without changing their s
 
 test('rejects invalid configuration or cache instead of replacing it', async () => {
   await assert.rejects(updateFeeds([{ feed: 'javascript:bad' }], { stories: {} }), /Invalid sources/);
+  await assert.rejects(updateFeeds([{ country: 'Test', name: null, feed: 'https://example.com' }], { stories: {} }), /Invalid sources/);
   await assert.rejects(updateFeeds([], {}), /Invalid existing story cache/);
+});
+
+test('skips unavailable feeds and limits simultaneous requests', async () => {
+  const sources = Array.from({ length: 35 }, (_, i) => ({
+    country: `Country ${i}`, name: `Source ${i}`, feed: `https://example.com/${i}`
+  }));
+  sources.push({ country: 'Missing', name: null, feed: null });
+  let active = 0;
+  let peak = 0;
+  const fetchFeed = async () => {
+    active++;
+    peak = Math.max(peak, active);
+    await new Promise(resolve => setTimeout(resolve, 2));
+    active--;
+    return { ok: true, text: async () => rss };
+  };
+  const result = await updateFeeds(sources, { stories: {} }, fetchFeed);
+  assert.equal(peak, 16);
+  assert.equal(Object.keys(result.stories).length, 35);
+  assert.ok(!Object.hasOwn(result.stories, 'null'));
 });

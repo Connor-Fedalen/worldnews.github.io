@@ -1,7 +1,7 @@
 const fs = require('node:fs/promises');
 const { XMLParser, XMLValidator } = require('fast-xml-parser');
 
-const parser = new XMLParser({ ignoreAttributes: false, parseTagValue: false });
+const parser = new XMLParser({ ignoreAttributes: false, parseTagValue: false, htmlEntities: true });
 
 function httpLink(value) {
   try {
@@ -31,8 +31,9 @@ function parseStory(xml) {
 
 async function updateFeeds(sources, previous, fetchFeed = fetch, now = () => new Date()) {
   if (!Array.isArray(sources) || sources.some(source => !source ||
-      typeof source.name !== 'string' || !source.name.trim() ||
-      typeof source.country !== 'string' || !source.country.trim() || !httpLink(source.feed))) {
+      typeof source.country !== 'string' || !source.country.trim() ||
+      !(source.name === null && source.feed === null) &&
+      (typeof source.name !== 'string' || !source.name.trim() || !httpLink(source.feed)))) {
     throw new Error('Invalid sources configuration');
   }
   if (!previous || typeof previous !== 'object' || Array.isArray(previous) ||
@@ -40,21 +41,29 @@ async function updateFeeds(sources, previous, fetchFeed = fetch, now = () => new
     throw new Error('Invalid existing story cache');
   }
 
-  const entries = await Promise.all(sources.map(async source => {
-    try {
-      const response = await fetchFeed(source.feed, {
-        headers: { 'User-Agent': 'WorldNewsFeedReader/1.0' },
-        signal: AbortSignal.timeout(15000)
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const story = parseStory(await response.text());
-      return [source.feed, { ...story, checkedAt: now().toISOString(), stale: false }];
-    } catch (error) {
-      console.error(`Unable to update ${source.name || source.feed}: ${error.message}`);
-      const cached = previous.stories[source.feed];
-      return [source.feed, cached ? { ...cached, stale: true } : { stale: true }];
+  const feeds = sources.filter(source => source.feed !== null);
+  const entries = new Array(feeds.length);
+  let next = 0;
+  async function worker() {
+    while (next < feeds.length) {
+      const index = next++;
+      const source = feeds[index];
+      try {
+        const response = await fetchFeed(source.feed, {
+          headers: { 'User-Agent': 'WorldNewsFeedReader/1.0' },
+          signal: AbortSignal.timeout(15000)
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const story = parseStory(await response.text());
+        entries[index] = [source.feed, { ...story, checkedAt: now().toISOString(), stale: false }];
+      } catch (error) {
+        console.error(`Unable to update ${source.name || source.feed}: ${error.message}`);
+        const cached = previous.stories[source.feed];
+        entries[index] = [source.feed, cached ? { ...cached, stale: true } : { stale: true }];
+      }
     }
-  }));
+  }
+  await Promise.all(Array.from({ length: Math.min(16, feeds.length) }, worker));
   return { generatedAt: now().toISOString(), stories: Object.fromEntries(entries) };
 }
 

@@ -2,71 +2,1761 @@
   {
     "name": "BBC News",
     "country": "United Kingdom",
-    "continents": ["Europe"],
+    "continents": [
+      "Europe"
+    ],
     "flag": "gb",
     "feed": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
     "name": "CBC News",
     "country": "Canada",
-    "continents": ["North America"],
+    "continents": [
+      "North America"
+    ],
     "flag": "ca",
     "feed": "https://www.cbc.ca/webfeed/rss/rss-topstories"
   },
   {
     "name": "ABC News",
     "country": "Australia",
-    "continents": ["Oceania"],
+    "continents": [
+      "Oceania"
+    ],
     "flag": "au",
     "feed": "https://www.abc.net.au/news/feed/51120/rss.xml"
   },
   {
     "name": "NPR",
     "country": "United States",
-    "continents": ["North America"],
+    "continents": [
+      "North America"
+    ],
     "flag": "us",
     "feed": "https://feeds.npr.org/1001/rss.xml"
   },
   {
     "name": "France 24",
     "country": "France",
-    "continents": ["Europe"],
+    "continents": [
+      "Europe"
+    ],
     "flag": "fr",
     "feed": "https://www.france24.com/en/rss"
   },
   {
     "name": "DW",
     "country": "Germany",
-    "continents": ["Europe"],
+    "continents": [
+      "Europe"
+    ],
     "flag": "de",
     "feed": "https://rss.dw.com/rdf/rss-en-all"
   },
   {
     "name": "Al Jazeera",
     "country": "Qatar",
-    "continents": ["Asia"],
+    "continents": [
+      "Asia"
+    ],
     "flag": "qa",
     "feed": "https://www.aljazeera.com/xml/rss/all.xml"
   },
   {
     "name": "RNZ",
     "country": "New Zealand",
-    "continents": ["Oceania"],
+    "continents": [
+      "Oceania"
+    ],
     "flag": "nz",
     "feed": "https://www.rnz.co.nz/rss/national.xml"
   },
   {
     "name": "The Hindu",
     "country": "India",
-    "continents": ["Asia"],
+    "continents": [
+      "Asia"
+    ],
     "flag": "in",
     "feed": "https://www.thehindu.com/news/national/feeder/default.rss"
   },
   {
     "name": "The Philippine Star",
     "country": "Philippines",
-    "continents": ["Asia"],
+    "continents": [
+      "Asia"
+    ],
     "flag": "ph",
     "feed": "https://www.philstar.com/rss/headlines"
+  },
+  {
+    "name": "Hasht-e Subh (۸صبح)",
+    "country": "Afghanistan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "af",
+    "feed": "https://8am.media/fa/feed/"
+  },
+  {
+    "name": "RTSH",
+    "country": "Albania",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "al",
+    "feed": "https://www.rtsh.al/feed/"
+  },
+  {
+    "name": "TSA — Tout sur l'Algérie",
+    "country": "Algeria",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "dz",
+    "feed": "https://www.tsa-algerie.com/feed/"
+  },
+  {
+    "name": "Diari d'Andorra",
+    "country": "Andorra",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "ad",
+    "feed": "https://www.diariandorra.ad/rss/home.xml"
+  },
+  {
+    "name": "Folha 8",
+    "country": "Angola",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ao",
+    "feed": "https://www.jornalf8.net/feed/"
+  },
+  {
+    "name": "ABS TV/Radio",
+    "country": "Antigua and Barbuda",
+    "continents": [
+      "North America"
+    ],
+    "flag": "ag",
+    "feed": "https://www.abstvradio.com/feed/"
+  },
+  {
+    "name": "Clarín",
+    "country": "Argentina",
+    "continents": [
+      "North America"
+    ],
+    "flag": "ar",
+    "feed": "https://www.clarin.com/rss/lo-ultimo/"
+  },
+  {
+    "name": "Hetq (Հետք)",
+    "country": "Armenia",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "am",
+    "feed": "https://hetq.am/hy/rss"
+  },
+  {
+    "name": "ORF",
+    "country": "Austria",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "at",
+    "feed": "https://rss.orf.at/news.xml"
+  },
+  {
+    "name": "APA",
+    "country": "Azerbaijan",
+    "continents": [
+      "Europe",
+      "Asia"
+    ],
+    "flag": "az",
+    "feed": "https://apa.az/rss"
+  },
+  {
+    "name": "ZNS Bahamas",
+    "country": "Bahamas",
+    "continents": [
+      "North America"
+    ],
+    "flag": "bs",
+    "feed": "https://znsbahamas.com/feed/"
+  },
+  {
+    "name": "Bahrain Mirror (مرآة البحرين)",
+    "country": "Bahrain",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "bh",
+    "feed": "https://bahrainmirror.com/rss.xml"
+  },
+  {
+    "name": "Prothom Alo (প্রথম আলো)",
+    "country": "Bangladesh",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "bd",
+    "feed": "https://www.prothomalo.com/feed/"
+  },
+  {
+    "name": "Barbados Today",
+    "country": "Barbados",
+    "continents": [
+      "North America"
+    ],
+    "flag": "bb",
+    "feed": "https://barbadostoday.bb/feed/"
+  },
+  {
+    "name": "REFORM.news",
+    "country": "Belarus",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "by",
+    "feed": "https://reform.news/feed"
+  },
+  {
+    "name": "VRT NWS",
+    "country": "Belgium",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "be",
+    "feed": "https://www.vrt.be/vrtnws/nl.rss.articles.xml"
+  },
+  {
+    "name": "Amandala",
+    "country": "Belize",
+    "continents": [
+      "North America"
+    ],
+    "flag": "bz",
+    "feed": "https://amandala.com.bz/news/feed/"
+  },
+  {
+    "name": "Matin Libre",
+    "country": "Benin",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "bj",
+    "feed": "https://www.matinlibre.com/feed/"
+  },
+  {
+    "name": "Bhutan Broadcasting Service",
+    "country": "Bhutan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "bt",
+    "feed": "https://www.bbs.bt/feed/"
+  },
+  {
+    "name": "El Deber",
+    "country": "Bolivia",
+    "continents": [
+      "North America"
+    ],
+    "flag": "bo",
+    "feed": "https://eldeber.com.bo/feed/"
+  },
+  {
+    "name": "Klix.ba",
+    "country": "Bosnia and Herzegovina",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "ba",
+    "feed": "https://www.klix.ba/rss"
+  },
+  {
+    "name": "Mmegi",
+    "country": "Botswana",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "bw",
+    "feed": "https://www.mmegi.bw/rssFeed/1"
+  },
+  {
+    "name": "Folha de S.Paulo",
+    "country": "Brazil",
+    "continents": [
+      "North America"
+    ],
+    "flag": "br",
+    "feed": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+  },
+  {
+    "name": "Radio Televisyen Brunei News",
+    "country": "Brunei",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "bn",
+    "feed": "https://www.rtbnews.rtb.gov.bn/feed/"
+  },
+  {
+    "name": "Dnevnik",
+    "country": "Bulgaria",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "bg",
+    "feed": "https://www.dnevnik.bg/rss/"
+  },
+  {
+    "name": "Sidwaya",
+    "country": "Burkina Faso",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "bf",
+    "feed": "https://www.sidwaya.info/feed/"
+  },
+  {
+    "name": "Iwacu",
+    "country": "Burundi",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "bi",
+    "feed": "https://www.iwacu-burundi.org/feed/"
+  },
+  {
+    "name": "Expresso das Ilhas",
+    "country": "Cabo Verde",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "cv",
+    "feed": "https://expressodasilhas.cv/rss"
+  },
+  {
+    "name": "Koh Santepheap Daily (កោះសន្តិភាព)",
+    "country": "Cambodia",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "kh",
+    "feed": "https://kohsantepheapdaily.com.kh/feed"
+  },
+  {
+    "name": "Mimi Mefo Info",
+    "country": "Cameroon",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "cm",
+    "feed": "https://mimimefoinfos.com/feed/"
+  },
+  {
+    "name": "Radio Ndeke Luka",
+    "country": "Central African Republic",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "cf",
+    "feed": "https://www.radiondekeluka.org/feed/"
+  },
+  {
+    "name": "Alwihda Info",
+    "country": "Chad",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "td",
+    "feed": "https://www.alwihdainfo.com/rss/"
+  },
+  {
+    "name": "La Tercera",
+    "country": "Chile",
+    "continents": [
+      "North America"
+    ],
+    "flag": "cl",
+    "feed": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "name": "Global Times",
+    "country": "China",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "cn",
+    "feed": "https://www.globaltimes.cn/rss/outbrain.xml"
+  },
+  {
+    "name": "El Tiempo",
+    "country": "Colombia",
+    "continents": [
+      "North America"
+    ],
+    "flag": "co",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml"
+  },
+  {
+    "name": "Comores Infos",
+    "country": "Comoros",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "km",
+    "feed": "https://www.comoresinfos.net/feed/"
+  },
+  {
+    "name": "Les Dépêches de Brazzaville",
+    "country": "Congo",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "cg",
+    "feed": "https://www.adiac-congo.com/rss.xml"
+  },
+  {
+    "name": "La Nación",
+    "country": "Costa Rica",
+    "continents": [
+      "North America"
+    ],
+    "flag": "cr",
+    "feed": "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "name": "RTI Info",
+    "country": "Côte D'Ivoire",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ci",
+    "feed": "https://www.rti.info/feed/"
+  },
+  {
+    "name": "Index.hr",
+    "country": "Croatia",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "hr",
+    "feed": "https://www.index.hr/rss"
+  },
+  {
+    "name": "Cubadebate",
+    "country": "Cuba",
+    "continents": [
+      "North America"
+    ],
+    "flag": "cu",
+    "feed": "http://www.cubadebate.cu/feed/"
+  },
+  {
+    "name": "Cyprus Mail",
+    "country": "Cyprus",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "cy",
+    "feed": "https://cyprus-mail.com/feed/"
+  },
+  {
+    "name": "ČT24",
+    "country": "Czechia",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "cz",
+    "feed": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy"
+  },
+  {
+    "name": "Yonhap News Agency (North Korea)",
+    "country": "North Korea",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "kp",
+    "feed": "https://en.yna.co.kr/RSS/nk.xml"
+  },
+  {
+    "name": "Radio Okapi",
+    "country": "Democratic Republic of the Congo",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "cd",
+    "feed": "https://www.radiookapi.net/feed"
+  },
+  {
+    "name": "Politiken",
+    "country": "Denmark",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "dk",
+    "feed": "https://politiken.dk/rss/senestenyt.rss"
+  },
+  {
+    "name": "La Nation",
+    "country": "Djibouti",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "dj",
+    "feed": "https://www.lanation.dj/feed/"
+  },
+  {
+    "name": "Dominica News Online",
+    "country": "Dominica",
+    "continents": [
+      "North America"
+    ],
+    "flag": "dm",
+    "feed": "https://dominicanewsonline.com/news/feed/"
+  },
+  {
+    "name": "Listín Diario",
+    "country": "Dominican Republic",
+    "continents": [
+      "North America"
+    ],
+    "flag": "do",
+    "feed": "https://listindiario.com/rss/home.xml"
+  },
+  {
+    "name": "El Universo",
+    "country": "Ecuador",
+    "continents": [
+      "North America"
+    ],
+    "flag": "ec",
+    "feed": "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "name": "المصري اليوم (Al-Masry Al-Youm)",
+    "country": "Egypt",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "eg",
+    "feed": "https://www.almasryalyoum.com/rss/rssfeeds"
+  },
+  {
+    "name": "Diario Co Latino",
+    "country": "El Salvador",
+    "continents": [
+      "North America"
+    ],
+    "flag": "sv",
+    "feed": "https://www.diariocolatino.com/feed/"
+  },
+  {
+    "name": "Ahora EG",
+    "country": "Equatorial Guinea",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "gq",
+    "feed": "https://ahoraeg.com/feed/"
+  },
+  {
+    "name": "Awate",
+    "country": "Eritrea",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "er",
+    "feed": "https://awate.com/feed/"
+  },
+  {
+    "name": "Postimees",
+    "country": "Estonia",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "ee",
+    "feed": "https://www.postimees.ee/rss"
+  },
+  {
+    "name": "Independent News Eswatini",
+    "country": "Eswatini",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "sz",
+    "feed": "https://www.independentnews.co.sz/feed.xml"
+  },
+  {
+    "name": "Capital Ethiopia",
+    "country": "Ethiopia",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "et",
+    "feed": "https://capitalethiopia.com/feed/"
+  },
+  {
+    "name": "FBC News",
+    "country": "Fiji",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "fj",
+    "feed": "https://www.fbcnews.com.fj/feed/"
+  },
+  {
+    "name": "Yle Uutiset",
+    "country": "Finland",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "fi",
+    "feed": "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"
+  },
+  {
+    "name": "Gabon Review",
+    "country": "Gabon",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ga",
+    "feed": "https://www.gabonreview.com/feed/"
+  },
+  {
+    "name": "The Point",
+    "country": "Gambia",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "gm",
+    "feed": "https://thepoint.gm/posts/rss/xml"
+  },
+  {
+    "name": "Netgazeti (ნეტგაზეთი)",
+    "country": "Georgia",
+    "continents": [
+      "Europe",
+      "Asia"
+    ],
+    "flag": "ge",
+    "feed": "https://netgazeti.ge/feed/"
+  },
+  {
+    "name": "MyJoyOnline",
+    "country": "Ghana",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "gh",
+    "feed": "https://www.myjoyonline.com/feed/"
+  },
+  {
+    "name": "ERT News",
+    "country": "Greece",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "gr",
+    "feed": "https://www.ertnews.gr/feed/"
+  },
+  {
+    "name": "NOW Grenada",
+    "country": "Grenada",
+    "continents": [
+      "North America"
+    ],
+    "flag": "gd",
+    "feed": "https://www.nowgrenada.com/feed/"
+  },
+  {
+    "name": "Prensa Libre",
+    "country": "Guatemala",
+    "continents": [
+      "North America"
+    ],
+    "flag": "gt",
+    "feed": "https://www.prensalibre.com/feed/"
+  },
+  {
+    "name": "Guinéenews",
+    "country": "Guinea",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "gn",
+    "feed": "https://www.guineenews.org/feed/"
+  },
+  {
+    "name": "O Democrata GB",
+    "country": "Guinea Bissau",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "gw",
+    "feed": "http://www.odemocratagb.com/?feed=rss2"
+  },
+  {
+    "name": "Kaieteur News",
+    "country": "Guyana",
+    "continents": [
+      "North America"
+    ],
+    "flag": "gy",
+    "feed": "https://kaieteurnewsonline.com/feed/"
+  },
+  {
+    "name": "Le Nouvelliste",
+    "country": "Haiti",
+    "continents": [
+      "North America"
+    ],
+    "flag": "ht",
+    "feed": "https://lenouvelliste.com/feed"
+  },
+  {
+    "name": "Proceso Digital",
+    "country": "Honduras",
+    "continents": [
+      "North America"
+    ],
+    "flag": "hn",
+    "feed": "https://proceso.hn/feed/"
+  },
+  {
+    "name": "Telex",
+    "country": "Hungary",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "hu",
+    "feed": "https://telex.hu/rss"
+  },
+  {
+    "name": "RÚV",
+    "country": "Iceland",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "is",
+    "feed": "https://www.ruv.is/rss/frettir"
+  },
+  {
+    "name": "Antara",
+    "country": "Indonesia",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "id",
+    "feed": "https://www.antaranews.com/rss/terkini.xml"
+  },
+  {
+    "name": "IRNA",
+    "country": "Iran",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "ir",
+    "feed": "https://www.irna.ir/rss"
+  },
+  {
+    "name": "Al-Mada",
+    "country": "Iraq",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "iq",
+    "feed": "https://almadapaper.net/rss"
+  },
+  {
+    "name": "RTÉ News",
+    "country": "Ireland",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "ie",
+    "feed": "https://www.rte.ie/feeds/rss/?index=/news/"
+  },
+  {
+    "name": "Ynet",
+    "country": "Israel",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "il",
+    "feed": "https://www.ynet.co.il/Integration/StoryRss2.xml"
+  },
+  {
+    "name": "ANSA",
+    "country": "Italy",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "it",
+    "feed": "https://www.ansa.it/sito/ansait_rss.xml"
+  },
+  {
+    "name": "The Gleaner",
+    "country": "Jamaica",
+    "continents": [
+      "North America"
+    ],
+    "flag": "jm",
+    "feed": "https://jamaica-gleaner.com/feed/rss.xml"
+  },
+  {
+    "name": "Mainichi Shimbun",
+    "country": "Japan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "jp",
+    "feed": "https://mainichi.jp/rss/etc/mainichi-flash.rss"
+  },
+  {
+    "name": "Al Mamlaka TV",
+    "country": "Jordan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "jo",
+    "feed": "https://almamlakatv.com/rss.xml"
+  },
+  {
+    "name": "Egemen Qazaqstan",
+    "country": "Kazakhstan",
+    "continents": [
+      "Europe",
+      "Asia"
+    ],
+    "flag": "kz",
+    "feed": "https://egemen.kz/rss"
+  },
+  {
+    "name": "The Standard",
+    "country": "Kenya",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ke",
+    "feed": "https://www.standardmedia.co.ke/rss/headlines.php"
+  },
+  {
+    "name": "Broadcasting and Publications Authority (Te Uekera)",
+    "country": "Kiribati",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "ki",
+    "feed": "https://bpa.org.ki/feed/"
+  },
+  {
+    "name": "Al-Rai",
+    "country": "Kuwait",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "kw",
+    "feed": "https://www.alraimedia.com/rssFeed/0"
+  },
+  {
+    "name": "Kabar",
+    "country": "Kyrgyzstan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "kg",
+    "feed": "https://kabar.kg/rss.xml"
+  },
+  {
+    "name": "The Laotian Times",
+    "country": "Laos",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "la",
+    "feed": "https://laotiantimes.com/feed/"
+  },
+  {
+    "name": "LSM",
+    "country": "Latvia",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "lv",
+    "feed": "https://www.lsm.lv/rss/"
+  },
+  {
+    "name": "An-Nahar",
+    "country": "Lebanon",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "lb",
+    "feed": "https://www.annahar.com/rss"
+  },
+  {
+    "name": "Lesotho Times",
+    "country": "Lesotho",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ls",
+    "feed": "https://www.lestimes.com/?feed=rss2"
+  },
+  {
+    "name": "The Liberian Investigator",
+    "country": "Liberia",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "lr",
+    "feed": "https://liberianinvestigator.com/feed/"
+  },
+  {
+    "name": "Libya Herald",
+    "country": "Libya",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ly",
+    "feed": "https://www.libyaherald.com/feed/"
+  },
+  {
+    "name": "lie:zeit",
+    "country": "Liechtenstein",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "li",
+    "feed": "https://www.lie-zeit.li/feed/"
+  },
+  {
+    "name": "LRT",
+    "country": "Lithuania",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "lt",
+    "feed": "https://www.lrt.lt/?rss"
+  },
+  {
+    "name": "Luxemburger Wort",
+    "country": "Luxembourg",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "lu",
+    "feed": "https://www.wort.lu/rss"
+  },
+  {
+    "name": "L'Express de Madagascar",
+    "country": "Madagascar",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "mg",
+    "feed": "https://www.lexpress.mg/feeds/posts/default?alt=rss"
+  },
+  {
+    "name": "Nyasa Times",
+    "country": "Malawi",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "mw",
+    "feed": "https://www.nyasatimes.com/feed/"
+  },
+  {
+    "name": "Berita Harian",
+    "country": "Malaysia",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "my",
+    "feed": "https://www.bharian.com.my/feed"
+  },
+  {
+    "name": "PSM News",
+    "country": "Maldives",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "mv",
+    "feed": "https://psmnews.mv/feed"
+  },
+  {
+    "name": "Malijet",
+    "country": "Mali",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ml",
+    "feed": "https://malijet.com/feed"
+  },
+  {
+    "name": "Newsbook",
+    "country": "Malta",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "mt",
+    "feed": "https://newsbook.com.mt/feed/"
+  },
+  {
+    "name": "The Marshall Islands Journal",
+    "country": "Marshall Islands",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "mh",
+    "feed": "https://marshallislandsjournal.com/feed/"
+  },
+  {
+    "name": "الأخبار (Alakhbar)",
+    "country": "Mauritania",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "mr",
+    "feed": "https://www.alakhbar.info/latest/rss/"
+  },
+  {
+    "name": "News Moris",
+    "country": "Mauritius",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "mu",
+    "feed": "https://newsmoris.com/feed/"
+  },
+  {
+    "name": "La Jornada",
+    "country": "Mexico",
+    "continents": [
+      "North America"
+    ],
+    "flag": "mx",
+    "feed": "https://www.jornada.com.mx/rss/edicion.xml?v=1"
+  },
+  {
+    "name": "RNZ Pacific (Micronesia)",
+    "country": "Micronesia",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "fm",
+    "feed": "https://www.rnz.co.nz/rss/pacific_federated-states-of-micronesia.xml"
+  },
+  {
+    "name": "Monaco Life",
+    "country": "Monaco",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "mc",
+    "feed": "https://monacolife.net/feed/"
+  },
+  {
+    "name": "iKon.mn",
+    "country": "Mongolia",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "mn",
+    "feed": "https://ikon.mn/rss"
+  },
+  {
+    "name": "Vijesti",
+    "country": "Montenegro",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "me",
+    "feed": "https://www.vijesti.me/rss"
+  },
+  {
+    "name": "Hespress",
+    "country": "Morocco",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ma",
+    "feed": "https://www.hespress.com/feed"
+  },
+  {
+    "name": "Club of Mozambique",
+    "country": "Mozambique",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "mz",
+    "feed": "https://clubofmozambique.com/feed/"
+  },
+  {
+    "name": "Democratic Voice of Burma",
+    "country": "Myanmar",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "mm",
+    "feed": "https://english.dvb.no/feed"
+  },
+  {
+    "name": "Windhoek Observer",
+    "country": "Namibia",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "na",
+    "feed": "https://www.observer24.com.na/feed/"
+  },
+  {
+    "name": "RNZ Pacific (Nauru)",
+    "country": "Nauru (Naoero)",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "nr",
+    "feed": "https://www.rnz.co.nz/rss/pacific_nauru.xml"
+  },
+  {
+    "name": "Onlinekhabar",
+    "country": "Nepal",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "np",
+    "feed": "https://www.onlinekhabar.com/feed"
+  },
+  {
+    "name": "NOS Nieuws",
+    "country": "Netherlands",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "nl",
+    "feed": "https://feeds.nos.nl/nosnieuwsalgemeen"
+  },
+  {
+    "name": "Confidencial",
+    "country": "Nicaragua",
+    "continents": [
+      "North America"
+    ],
+    "flag": "ni",
+    "feed": "https://confidencial.digital/feed/"
+  },
+  {
+    "name": "Le Sahel (ONEP)",
+    "country": "Niger",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ne",
+    "feed": "https://www.lesahel.org/feed/"
+  },
+  {
+    "name": "The Punch",
+    "country": "Nigeria",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ng",
+    "feed": "https://punchng.com/feed/"
+  },
+  {
+    "name": "MIA — Media Information Agency",
+    "country": "North Macedonia",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "mk",
+    "feed": "https://mia.mk/feed/"
+  },
+  {
+    "name": "VG",
+    "country": "Norway",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "no",
+    "feed": "https://www.vg.no/rss/feed/"
+  },
+  {
+    "name": "Oman Observer",
+    "country": "Oman",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "om",
+    "feed": "https://www.omanobserver.om/rssFeed/0"
+  },
+  {
+    "name": "Dawn",
+    "country": "Pakistan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "pk",
+    "feed": "https://www.dawn.com/feeds/home"
+  },
+  {
+    "name": "Island Times",
+    "country": "Palau",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "pw",
+    "feed": "https://islandtimes.org/feed/"
+  },
+  {
+    "name": "TVN Noticias",
+    "country": "Panama",
+    "continents": [
+      "North America"
+    ],
+    "flag": "pa",
+    "feed": "https://www.tvn-2.com/rss/"
+  },
+  {
+    "name": "Post-Courier",
+    "country": "Papua New Guinea",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "pg",
+    "feed": "https://www.postcourier.com.pg/feed/"
+  },
+  {
+    "name": "ABC Color",
+    "country": "Paraguay",
+    "continents": [
+      "North America"
+    ],
+    "flag": "py",
+    "feed": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "name": "El Comercio",
+    "country": "Peru",
+    "continents": [
+      "North America"
+    ],
+    "flag": "pe",
+    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "name": "Gazeta Wyborcza",
+    "country": "Poland",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "pl",
+    "feed": "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.htm"
+  },
+  {
+    "name": "Público",
+    "country": "Portugal",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "pt",
+    "feed": "https://feeds.feedburner.com/PublicoRSS"
+  },
+  {
+    "name": "Yonhap News Agency",
+    "country": "South Korea",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "kr",
+    "feed": "https://www.yna.co.kr/rss/news.xml"
+  },
+  {
+    "name": "Ziarul de Gardă",
+    "country": "Moldova",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "md",
+    "feed": "https://www.zdg.md/feed/"
+  },
+  {
+    "name": "Digi24",
+    "country": "Romania",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "ro",
+    "feed": "https://www.digi24.ro/rss"
+  },
+  {
+    "name": "Interfax",
+    "country": "Russia",
+    "continents": [
+      "Europe",
+      "Asia"
+    ],
+    "flag": "ru",
+    "feed": "https://www.interfax.ru/rss.asp"
+  },
+  {
+    "name": "KT Press",
+    "country": "Rwanda",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "rw",
+    "feed": "https://ktpress.rw/feed/"
+  },
+  {
+    "name": "ZIZ Broadcasting",
+    "country": "Saint Kitts and Nevis",
+    "continents": [
+      "North America"
+    ],
+    "flag": "kn",
+    "feed": "https://zizonline.com/feed/"
+  },
+  {
+    "name": "St Lucia Times",
+    "country": "Saint Lucia",
+    "continents": [
+      "North America"
+    ],
+    "flag": "lc",
+    "feed": "https://stluciatimes.com/feed/"
+  },
+  {
+    "name": "iWitness News",
+    "country": "Saint Vincent and the Grenadines",
+    "continents": [
+      "North America"
+    ],
+    "flag": "vc",
+    "feed": "https://www.iwnsvg.com/feed/"
+  },
+  {
+    "name": "Talamua Online",
+    "country": "Samoa",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "ws",
+    "feed": "https://talamua.com/?feed=rss2"
+  },
+  {
+    "name": "Libertas",
+    "country": "San Marino",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "sm",
+    "feed": "https://www.libertas.sm/feed/"
+  },
+  {
+    "name": "Téla Nón",
+    "country": "Sao Tome and Principe",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "st",
+    "feed": "https://www.telanon.info/feed/"
+  },
+  {
+    "name": "Okaz",
+    "country": "Saudi Arabia",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "sa",
+    "feed": "https://www.okaz.com.sa/rssFeed/0"
+  },
+  {
+    "name": "Le Soleil",
+    "country": "Senegal",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "sn",
+    "feed": "https://lesoleil.sn/feed/"
+  },
+  {
+    "name": "Politika",
+    "country": "Serbia",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "rs",
+    "feed": "https://www.politika.rs/rss/"
+  },
+  {
+    "name": "Seychelles Department of Tourism",
+    "country": "Seychelles",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "sc",
+    "feed": "https://tourism.gov.sc/?feed=rss2"
+  },
+  {
+    "name": "Sierraloaded",
+    "country": "Sierra Leone",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "sl",
+    "feed": "https://sierraloaded.sl/feed/"
+  },
+  {
+    "name": "The Straits Times",
+    "country": "Singapore",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "sg",
+    "feed": "https://www.straitstimes.com/news/singapore/rss.xml"
+  },
+  {
+    "name": "STVR Správy",
+    "country": "Slovakia",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "sk",
+    "feed": "https://spravy.rtvs.sk/feed/"
+  },
+  {
+    "name": "RTV Slovenija (MMC)",
+    "country": "Slovenia",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "si",
+    "feed": "https://img.rtvslo.si/feeds/00.xml"
+  },
+  {
+    "name": "Solomon Islands Broadcasting Corporation",
+    "country": "Solomon Islands",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "sb",
+    "feed": "https://www.sibconline.com.sb/feed/"
+  },
+  {
+    "name": "Shabelle Media Network",
+    "country": "Somalia",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "so",
+    "feed": "https://shabellemedia.com/feed/"
+  },
+  {
+    "name": "Daily Maverick",
+    "country": "South Africa",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "za",
+    "feed": "https://www.dailymaverick.co.za/dmrss/"
+  },
+  {
+    "name": "Radio Tamazuj",
+    "country": "South Sudan",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ss",
+    "feed": "https://www.radiotamazuj.org/en/feed"
+  },
+  {
+    "name": "El País",
+    "country": "Spain",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "es",
+    "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+  },
+  {
+    "name": "Newswire",
+    "country": "Sri Lanka",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "lk",
+    "feed": "https://www.newswire.lk/feed/"
+  },
+  {
+    "name": "Al-Taghyeer",
+    "country": "Sudan",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "sd",
+    "feed": "https://www.altaghyeer.info/ar/feed/"
+  },
+  {
+    "name": "de Ware Tijd",
+    "country": "Suriname",
+    "continents": [
+      "North America"
+    ],
+    "flag": "sr",
+    "feed": "https://www.dwtonline.com/feed/"
+  },
+  {
+    "name": "Sveriges Radio Ekot",
+    "country": "Sweden",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "se",
+    "feed": "https://api.sr.se/api/rss/program/83"
+  },
+  {
+    "name": "SRF News",
+    "country": "Switzerland",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "ch",
+    "feed": "https://www.srf.ch/news/bnf/rss/1646"
+  },
+  {
+    "name": "Syria TV",
+    "country": "Syria",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "sy",
+    "feed": "https://www.syria.tv/rss.xml"
+  },
+  {
+    "name": "Khovar — National Information Agency",
+    "country": "Tajikistan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "tj",
+    "feed": "https://khovar.tj/feed/"
+  },
+  {
+    "name": "Khaosod",
+    "country": "Thailand",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "th",
+    "feed": "https://www.khaosod.co.th/feed"
+  },
+  {
+    "name": "RTTL — Radio e Televisão de Timor-Leste",
+    "country": "Timor-Leste",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "tl",
+    "feed": "https://rttlep.tl/feed/"
+  },
+  {
+    "name": "IciLome",
+    "country": "Togo",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "tg",
+    "feed": "https://www.icilome.com/feed/"
+  },
+  {
+    "name": "Talanoa 'O Tonga",
+    "country": "Tonga",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "to",
+    "feed": "https://talanoaotonga.to/feed/"
+  },
+  {
+    "name": "TTT Live Online",
+    "country": "Trinidad and Tobago",
+    "continents": [
+      "North America"
+    ],
+    "flag": "tt",
+    "feed": "https://ttt.live/feed/"
+  },
+  {
+    "name": "Mosaïque FM",
+    "country": "Tunisia",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "tn",
+    "feed": "https://www.mosaiquefm.net/ar/rss"
+  },
+  {
+    "name": "Hürriyet",
+    "country": "Türkiye",
+    "continents": [
+      "Europe",
+      "Asia"
+    ],
+    "flag": "tr",
+    "feed": "https://www.hurriyet.com.tr/rss/anasayfa"
+  },
+  {
+    "name": "Atavatan Türkmenistan",
+    "country": "Turkmenistan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "tm",
+    "feed": "https://www.atavatan-turkmenistan.com/feed/"
+  },
+  {
+    "name": "RNZ Pacific (Tuvalu)",
+    "country": "Tuvalu",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "tv",
+    "feed": "https://www.rnz.co.nz/rss/pacific_tuvalu.xml"
+  },
+  {
+    "name": "Nile Post",
+    "country": "Uganda",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "ug",
+    "feed": "https://nilepost.co.ug/feed/"
+  },
+  {
+    "name": "Ukrinform",
+    "country": "Ukraine",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "ua",
+    "feed": "https://www.ukrinform.ua/rss/block-lastnews"
+  },
+  {
+    "name": "The National",
+    "country": "United Arab Emirates",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "ae",
+    "feed": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "name": "HabariLeo",
+    "country": "Tanzania",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "tz",
+    "feed": "https://habarileo.co.tz/feed/"
+  },
+  {
+    "name": "El Observador",
+    "country": "Uruguay",
+    "continents": [
+      "North America"
+    ],
+    "flag": "uy",
+    "feed": "https://www.elobservador.com.uy/rss/pages/home.xml"
+  },
+  {
+    "name": "Kun.uz",
+    "country": "Uzbekistan",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "uz",
+    "feed": "https://kun.uz/news/rss"
+  },
+  {
+    "name": "Vanuatu Broadcasting and Television Corporation",
+    "country": "Vanuatu",
+    "continents": [
+      "Oceania"
+    ],
+    "flag": "vu",
+    "feed": "https://vbtc.vu/feed/"
+  },
+  {
+    "name": "El Nacional",
+    "country": "Venezuela",
+    "continents": [
+      "North America"
+    ],
+    "flag": "ve",
+    "feed": "https://www.elnacional.com/feed/"
+  },
+  {
+    "name": "VnExpress",
+    "country": "Vietnam",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "vn",
+    "feed": "https://vnexpress.net/rss/tin-moi-nhat.rss"
+  },
+  {
+    "name": "News Yemen",
+    "country": "Yemen",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "ye",
+    "feed": "https://www.newsyemen.net/feed"
+  },
+  {
+    "name": "Lusaka Times",
+    "country": "Zambia",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "zm",
+    "feed": "https://www.lusakatimes.com/feed/"
+  },
+  {
+    "name": "NewsDay",
+    "country": "Zimbabwe",
+    "continents": [
+      "Africa"
+    ],
+    "flag": "zw",
+    "feed": "https://www.newsday.co.zw/feed/"
+  },
+  {
+    "name": "Vatican News",
+    "country": "Holy See",
+    "continents": [
+      "Europe"
+    ],
+    "flag": "va",
+    "feed": "https://www.vaticannews.va/it.rss.xml"
+  },
+  {
+    "name": "Al-Quds",
+    "country": "Palestine",
+    "continents": [
+      "Asia"
+    ],
+    "flag": "ps",
+    "feed": "https://www.alquds.com/feed"
   }
 ]

@@ -17,7 +17,11 @@ class Element {
   replaceChildren(...children) { this.children = children; }
   addEventListener(type, handler) { this[type] = handler; }
   remove() { this.removed = true; }
-  querySelectorAll(tag) { return this.children.filter(child => child.tag === tag); }
+  querySelectorAll(tag) {
+    if (tag === '[data-metric]') return this.children.filter(child => child.dataMetric);
+    return this.children.filter(child => child.tag === tag);
+  }
+  querySelector(selector) { return this.children.find(child => `.${child.className}` === selector); }
 }
 
 test('shows cached stories for less than seven days and filters countries', async () => {
@@ -35,9 +39,18 @@ test('shows cached stories for less than seven days and filters countries', asyn
   const status = new Element('p');
   const selectAll = new Element('button');
   const selectNone = new Element('button');
+  const reset = new Element('button');
+  const sortBy = new Element('select');
+  sortBy.value = 'source';
+  const metricOption = new Element('option');
+  metricOption.dataMetric = true;
+  metricOption.disabled = true;
+  sortBy.append(metricOption);
+  const sortDataStatus = new Element('p');
   const nodes = {
     '#stories': stories, '#country-filter': filter, '#continent-filter': continentFilter,
-    '#filter-status': status, '#select-all': selectAll, '#select-none': selectNone
+    '#filter-status': status, '#select-all': selectAll, '#select-none': selectNone,
+    '#sort-by': sortBy, '#sort-data-status': sortDataStatus, '#reset-filters': reset
   };
   const sources = ['Canada', 'France', 'India'].map(country => ({
     country, name: country, feed: `https://example.com/${country}`
@@ -54,17 +67,22 @@ test('shows cached stories for less than seven days and filters countries', asyn
     [sources[1].feed]: { ...story, checkedAt: '2026-01-01T00:00:00.000Z' },
     [sources[2].feed]: { ...story, checkedAt: '2026-01-07T00:00:00.000Z', link: 'javascript:bad' }
   } };
+  const data = {
+    Canada: { population: { value: 50, year: 2025 }, gdp: { value: 200, year: 2025 }, gdpPerCapita: { value: 30, year: 2025 }, landArea: { value: 600, year: 2024 } },
+    France: { population: { value: 70, year: 2025 }, gdp: { value: 200, year: 2025 }, gdpPerCapita: { value: 10, year: 2025 }, landArea: { value: 100, year: 2024 } },
+    India: { population: { value: 100, year: 2025 }, gdpPerCapita: { value: 50, year: 2025 }, landArea: { value: 200, year: 2024 } }
+  };
   const timers = [];
   const context = {
     document: { querySelector: selector => nodes[selector], createElement: tag => new Element(tag) },
     URL, Date: Clock, console: { ...console, warn() {} },
     setTimeout: (callback, delay) => timers.push({ callback, delay }),
-    fetch: async url => ({ ok: true, json: async () => url === 'sources.json' ? sources : cache })
+    fetch: async url => ({ ok: true, json: async () => url === 'sources.json' ? sources : url === 'country-data.json' ? data : cache })
   };
   vm.runInNewContext(fs.readFileSync('app.js', 'utf8'), context);
   await new Promise(resolve => setImmediate(resolve));
 
-  const articles = stories.children.map(section => section.children[1]);
+  const articles = stories.children.map(section => section.children[2]);
   const headings = stories.children.map(section => section.children[0]);
   assert.equal(headings[0].children[0].src, 'flags/ca.svg');
   assert.equal(headings[0].children[0].alt, '');
@@ -110,10 +128,157 @@ test('shows cached stories for less than seven days and filters countries', asyn
   assert.equal(stories.children.filter(section => !section.hidden).length, 3);
   selectAll.click();
   assert.equal(stories.children.filter(section => !section.hidden).length, 3);
+  assert.equal(metricOption.disabled, false);
+  const names = () => stories.children.map(section => section.dataset.country).join(', ');
+  sortBy.value = 'population-desc';
+  sortBy.change();
+  assert.equal(names(), 'India, France, Canada');
+  assert.equal(stories.children[0].children[1].textContent, 'Population: 100 (2025)');
+  sortBy.value = 'population-asc';
+  sortBy.change();
+  assert.equal(names(), 'Canada, France, India');
+  sortBy.value = 'gdp-desc';
+  sortBy.change();
+  assert.equal(names(), 'Canada, France, India');
+  assert.equal(stories.children[2].children[1].textContent, 'GDP: Data unavailable');
+  sortBy.value = 'gdp-asc';
+  sortBy.change();
+  assert.equal(names(), 'Canada, France, India');
+  sortBy.value = 'gdpPerCapita-desc';
+  sortBy.change();
+  assert.equal(names(), 'India, Canada, France');
+  sortBy.value = 'landArea-asc';
+  sortBy.change();
+  assert.equal(names(), 'France, India, Canada');
+  assert.equal(stories.children[0].children[1].textContent, 'Land area: 100 km² (2024)');
+  sortBy.value = 'name-desc';
+  sortBy.change();
+  assert.equal(names(), 'India, France, Canada');
+  assert.equal(stories.children[0].children[1].textContent, '');
+  sortBy.value = 'source';
+  sortBy.change();
+  assert.equal(names(), 'Canada, France, India');
+  sortBy.value = 'name-asc';
+  sortBy.change();
+  assert.equal(names(), 'Canada, France, India');
+  filter.value = 'fran';
+  filter.input();
+  sortBy.value = 'population-desc';
+  sortBy.change();
+  assert.equal(stories.children.filter(section => !section.hidden)[0].dataset.country, 'France');
+  assert.equal(stories.children.filter(section => !section.hidden).length, 1);
+  selectNone.click();
+  checks[2].checked = true;
+  continentFilter.change();
+  reset.click();
+  assert.equal(filter.value, '');
+  assert.ok(checks.every(input => !input.checked));
+  assert.equal(sortBy.value, 'name-asc');
+  assert.equal(names(), 'Canada, France, India');
+  assert.equal(stories.children.filter(section => !section.hidden).length, 3);
+  assert.equal(status.textContent, 'Showing 3 of 3 countries.');
+  assert.ok(stories.children.every(section => section.children[1].textContent === ''));
   assert.equal(timers[0].delay, 1);
   timers[0].callback();
   assert.match(articles[0].children[1].textContent, /seven days old/);
   assert.equal(articles[0].children[2].textContent, '');
+});
+
+test('bundled country data has valid values and years', () => {
+  const data = JSON.parse(fs.readFileSync('country-data.json', 'utf8'));
+  const keys = new Set(['population', 'gdp', 'gdpPerCapita', 'landArea']);
+  for (const [country, records] of Object.entries(data)) {
+    for (const [key, record] of Object.entries(records)) {
+      assert.ok(keys.has(key), `Invalid measure ${key} for ${country}`);
+      assert.ok(Number.isFinite(record.value), `Invalid ${key} for ${country}`);
+      assert.ok(record.year === null || Number.isInteger(record.year), `Invalid year for ${country} ${key}`);
+    }
+  }
+});
+
+test('renders countries without feeds and displays attributed undated statistics', async () => {
+  const stories = new Element('div');
+  const sortBy = new Element('select');
+  sortBy.value = 'landArea-asc';
+  const nodes = {
+    '#stories': stories, '#country-filter': new Element('input'),
+    '#continent-filter': new Element('fieldset'), '#filter-status': new Element('p'),
+    '#select-all': new Element('button'), '#select-none': new Element('button'),
+    '#sort-by': sortBy, '#sort-data-status': new Element('p'), '#reset-filters': new Element('button')
+  };
+  const sources = [{ country: 'Example', name: null, feed: null, continents: ['Europe'], flag: 'va' }];
+  const data = { Example: { landArea: { value: 0.44, year: null, source: 'Surface area' } } };
+  const context = {
+    document: { querySelector: selector => nodes[selector], createElement: tag => new Element(tag) },
+    URL, Date, console, setTimeout,
+    fetch: async url => ({ ok: true, json: async () => url === 'sources.json' ? sources : url === 'country-data.json' ? data : { stories: {} } })
+  };
+  vm.runInNewContext(fs.readFileSync('app.js', 'utf8'), context);
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(stories.children.length, 1);
+  assert.equal(stories.children[0].children[1].textContent, 'Land area: 0.44 km² (year not stated; Surface area)');
+  assert.match(stories.children[0].children[2].children[0].textContent, /No verified local news feed/);
+});
+
+test('bundled countries cover all UN members and observer states', () => {
+  const expected = new Set(('af al dz ad ao ag ar am au at az bs bh bd bb by be bz bj bt bo ba bw br bn bg bf bi cv kh cm ca cf td cl cn co km cg cr ci hr cu cy cz kp cd dk dj dm do ec eg sv gq er ee sz et fj fi fr ga gm ge de gh gr gd gt gn gw gy ht hn hu is in id ir iq ie il it jm jp jo kz ke ki kw kg la lv lb ls lr ly li lt lu mg mw my mv ml mt mh mr mu mx fm mc mn me ma mz mm na nr np nl nz ni ne ng mk no om pk pw pa pg py pe ph pl pt qa kr md ro ru rw kn lc vc ws sm st sa sn rs sc sl sg sk si sb so za ss es lk sd sr se ch sy tj th tl tg to tt tn tr tm tv ug ua ae gb tz us uy uz vu ve vn ye zm zw va ps').split(' '));
+  const sources = JSON.parse(fs.readFileSync('sources.json', 'utf8'));
+  const data = JSON.parse(fs.readFileSync('country-data.json', 'utf8'));
+  assert.equal(expected.size, 195);
+  assert.equal(sources.length, 195);
+  assert.deepEqual(new Set(sources.map(source => source.flag)), expected);
+  assert.equal(new Set(sources.map(source => source.country)).size, 195);
+  for (const source of sources) {
+    assert.ok(data[source.country], `Missing statistics for ${source.country}`);
+    for (const metric of ['population', 'gdp', 'gdpPerCapita', 'landArea']) {
+      if (source.country === 'Holy See' && ['gdp', 'gdpPerCapita'].includes(metric)) continue;
+      assert.ok(data[source.country][metric], `Missing ${metric} for ${source.country}`);
+    }
+    assert.ok(source.name === null && source.feed === null ||
+      typeof source.name === 'string' && /^https?:\/\//.test(source.feed), `Invalid source for ${source.country}`);
+  }
+});
+
+test('country data failure preserves stories and alphabetical sorting', async () => {
+  const stories = new Element('div');
+  const filter = new Element('input');
+  const continentFilter = new Element('fieldset');
+  const sortBy = new Element('select');
+  sortBy.value = 'population-desc';
+  const metricOption = new Element('option');
+  metricOption.dataMetric = true;
+  metricOption.disabled = true;
+  sortBy.append(metricOption);
+  const sortDataStatus = new Element('p');
+  const nodes = {
+    '#stories': stories, '#country-filter': filter, '#continent-filter': continentFilter,
+    '#filter-status': new Element('p'), '#select-all': new Element('button'),
+    '#select-none': new Element('button'), '#sort-by': sortBy, '#sort-data-status': sortDataStatus,
+    '#reset-filters': new Element('button')
+  };
+  const sources = ['India', 'Canada'].map(country => ({
+    country, name: country, continents: ['Asia'], feed: `https://example.com/${country}`
+  }));
+  const context = {
+    document: { querySelector: selector => nodes[selector], createElement: tag => new Element(tag) },
+    URL, Date, console: { error() {}, warn() {} }, setTimeout,
+    fetch: async url => url === 'country-data.json'
+      ? { ok: false, status: 404 }
+      : { ok: true, json: async () => url === 'sources.json' ? sources : { stories: {} } }
+  };
+  vm.runInNewContext(fs.readFileSync('app.js', 'utf8'), context);
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(stories.children.length, 2);
+  assert.equal(metricOption.disabled, true);
+  assert.equal(sortBy.value, 'name-asc');
+  assert.match(sortDataStatus.textContent, /unavailable/);
+  assert.equal(stories.children.map(section => section.dataset.country).join(', '), 'Canada, India');
+  sortBy.value = 'name-desc';
+  sortBy.change();
+  nodes['#reset-filters'].click();
+  assert.equal(sortBy.value, 'name-asc');
+  assert.equal(stories.children.map(section => section.dataset.country).join(', '), 'Canada, India');
+  assert.match(sortDataStatus.textContent, /unavailable/);
 });
 
 test('configured sources have valid continent assignments', () => {

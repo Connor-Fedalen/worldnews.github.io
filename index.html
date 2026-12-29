@@ -20,9 +20,11 @@
     .filters summary { color: #075e54; cursor: pointer; font-weight: 700; width: fit-content; }
     .filters-content { padding-top: 1rem; }
     .search { max-width: 24rem; }
-    .search label { display: block; font-size: .875rem; font-weight: 700; margin-bottom: .4rem; }
-    input[type="search"] { background: #fff; border: 1px solid #9aada9; border-radius: .4rem; color: inherit; font: inherit; padding: .7rem .85rem; width: 100%; }
-    input:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #c17826; outline-offset: 3px; }
+    .search label, .sort label { display: block; font-size: .875rem; font-weight: 700; margin-bottom: .4rem; }
+    input[type="search"], select { background: #fff; border: 1px solid #9aada9; border-radius: .4rem; color: inherit; font: inherit; padding: .7rem .85rem; width: 100%; }
+    input:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #c17826; outline-offset: 3px; }
+    .sort { margin-top: 1rem; max-width: 24rem; }
+    .sort-note { color: #4a625f; font-size: .8rem; margin: .5rem 0 0; }
     #filter-status { color: #4a625f; font-size: .875rem; margin: .2rem 0 0; }
     #continent-filter { border: 0; margin: 1rem 0 0; min-width: 0; padding: 0; }
     #continent-filter legend { font-size: .875rem; font-weight: 700; margin-bottom: .5rem; }
@@ -33,11 +35,12 @@
     .filter-actions button { background: #fff; border: 1px solid #9aada9; border-radius: .3rem; color: #075e54; cursor: pointer; font: inherit; font-size: .875rem; padding: .35rem .7rem; }
     .filter-actions button:hover { background: #eaf3ed; }
     .filter-actions button:disabled { cursor: not-allowed; opacity: .6; }
-    .filter-hint { color: #4a625f; font-size: .8rem; margin: .5rem 0 0; }
     #stories { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
     section { background: #fff; border: 1px solid #dce5df; border-radius: .6rem; padding: 1.4rem; }
     section h2 { align-items: center; border-bottom: 1px solid #e3ebe5; display: flex; font-size: 1.3rem; gap: .6rem; margin: 0 0 1rem; padding-bottom: .75rem; }
     .country-flag { border: 1px solid #dce5df; flex: none; height: 1.8rem; object-fit: cover; width: 2.4rem; }
+    .country-metric { color: #4a625f; font-size: .85rem; margin: 0 0 1rem; }
+    .country-metric:empty { display: none; }
     article + article { border-top: 1px solid #e3ebe5; margin-top: 1rem; padding-top: 1rem; }
     article h3 { color: #526963; font-size: .8rem; letter-spacing: .04em; margin: 0 0 .35rem; text-transform: uppercase; }
     article p { margin: 0; }
@@ -65,6 +68,23 @@
             <label for="country-filter">Find a country</label>
             <input id="country-filter" type="search" placeholder="Search countries" autocomplete="off" disabled>
           </div>
+          <div class="sort">
+            <label for="sort-by">Sort countries</label>
+            <select id="sort-by" disabled>
+              <option value="name-asc">Alphabetical (A–Z)</option>
+              <option value="name-desc">Alphabetical (Z–A)</option>
+              <option value="source">Source order</option>
+              <option value="population-desc" data-metric disabled>Population (high to low)</option>
+              <option value="population-asc" data-metric disabled>Population (low to high)</option>
+              <option value="gdp-desc" data-metric disabled>GDP (high to low)</option>
+              <option value="gdp-asc" data-metric disabled>GDP (low to high)</option>
+              <option value="gdpPerCapita-desc" data-metric disabled>GDP per capita (high to low)</option>
+              <option value="gdpPerCapita-asc" data-metric disabled>GDP per capita (low to high)</option>
+              <option value="landArea-desc" data-metric disabled>Land area (high to low)</option>
+              <option value="landArea-asc" data-metric disabled>Land area (low to high)</option>
+            </select>
+            <p id="sort-data-status" class="sort-note" role="status">Country data: World Bank, with attributed exceptions; observation years are shown where available.</p>
+          </div>
           <fieldset id="continent-filter" disabled>
             <legend>Filter by continent</legend>
             <div class="continent-options">
@@ -80,8 +100,10 @@
               <button id="select-all" type="button">Select all</button>
               <button id="select-none" type="button">Select none</button>
             </div>
-            <p class="filter-hint">Select one or more; leave all unchecked to show every continent.</p>
           </fieldset>
+          <div class="filter-actions">
+            <button id="reset-filters" type="button" disabled>Reset filters and sorting</button>
+          </div>
         </div>
       </details>
       <p id="filter-status" role="status"></p>

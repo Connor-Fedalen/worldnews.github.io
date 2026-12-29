@@ -2,7 +2,17 @@ const stories = document.querySelector('#stories');
 const countryFilter = document.querySelector('#country-filter');
 const continentFilter = document.querySelector('#continent-filter');
 const filterStatus = document.querySelector('#filter-status');
+const sortBy = document.querySelector('#sort-by');
+const sortDataStatus = document.querySelector('#sort-data-status');
+const resetFilters = document.querySelector('#reset-filters');
 const continents = new Set(['Africa', 'Antarctica', 'Asia', 'Europe', 'North America', 'Oceania', 'South America']);
+const metrics = {
+  population: { label: 'Population' },
+  gdp: { label: 'GDP', currency: true },
+  gdpPerCapita: { label: 'GDP per capita', currency: true },
+  landArea: { label: 'Land area', suffix: ' km²' }
+};
+let countryData = {};
 
 function safeLink(value) {
   try {
@@ -60,11 +70,67 @@ function showStory(story, result, status) {
   setTimeout(expire, maxAge - age);
 }
 
+function getMetric(section, key) {
+  const record = countryData[section.dataset.country]?.[key];
+  return record && typeof record.value === 'number' && Number.isFinite(record.value) &&
+    (record.year === null || Number.isInteger(record.year)) ? record : null;
+}
+
+function sortCountries() {
+  const [key, direction] = sortBy.value.split('-');
+  const sections = Array.from(stories.querySelectorAll('section'));
+  const definition = metrics[key];
+  for (const section of sections) {
+    const label = section.querySelector('.country-metric');
+    const record = definition && getMetric(section, key);
+    if (!definition) {
+      label.textContent = '';
+    } else if (!record) {
+      label.textContent = `${definition.label}: Data unavailable`;
+    } else {
+      const options = definition.currency
+        ? { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }
+        : { maximumFractionDigits: key === 'landArea' ? 2 : 0 };
+      const value = new Intl.NumberFormat(undefined, options).format(record.value);
+      const year = record.year === null ? 'year not stated' : record.year;
+      const source = record.source ? `; ${record.source}` : '';
+      label.textContent = `${definition.label}: ${value}${definition.suffix || ''} (${year}${source})`;
+    }
+  }
+
+  sections.sort((a, b) => {
+    if (key === 'source') return Number(a.dataset.sourceOrder) - Number(b.dataset.sourceOrder);
+    const nameOrder = a.dataset.country.localeCompare(b.dataset.country);
+    if (key === 'name') return direction === 'desc' ? -nameOrder : nameOrder;
+    const first = getMetric(a, key);
+    const second = getMetric(b, key);
+    if (!first || !second) return first ? -1 : second ? 1 : nameOrder;
+    const difference = first.value - second.value;
+    return (direction === 'desc' ? -difference : difference) || nameOrder;
+  });
+  stories.replaceChildren(...sections);
+}
+
+async function loadCountryData() {
+  try {
+    const response = await fetch('country-data.json');
+    if (!response.ok) throw new Error(`Country data request failed (HTTP ${response.status}).`);
+    const data = await response.json();
+    if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Invalid country data.');
+    return data;
+  } catch (error) {
+    console.error('Unable to load country data:', error);
+    sortDataStatus.textContent = 'Country data unavailable; only alphabetical sorting is available.';
+    return null;
+  }
+}
+
 async function loadSources() {
   try {
-    const [sourcesResponse, storiesResponse] = await Promise.all([
+    const [sourcesResponse, storiesResponse, data] = await Promise.all([
       fetch('sources.json'),
-      fetch('stories.json', { cache: 'no-cache' })
+      fetch('stories.json', { cache: 'no-cache' }),
+      loadCountryData()
     ]);
     if (!sourcesResponse.ok) throw new Error(`Sources request failed (HTTP ${sourcesResponse.status}).`);
     if (!storiesResponse.ok) throw new Error(`Stories request failed (HTTP ${storiesResponse.status}).`);
@@ -73,12 +139,19 @@ async function loadSources() {
     if (!cache || !cache.stories || typeof cache.stories !== 'object' || Array.isArray(cache.stories)) {
       throw new Error('Invalid story cache.');
     }
+    if (data) {
+      countryData = data;
+      for (const option of sortBy.querySelectorAll('[data-metric]')) option.disabled = false;
+    } else if (metrics[sortBy.value.split('-')[0]]) {
+      sortBy.value = 'name-asc';
+    }
 
     stories.replaceChildren();
     const countries = new Map();
     for (const source of sources) {
-      if (!source || typeof source.name !== 'string' || !source.name.trim() ||
-          typeof source.country !== 'string' || !source.country.trim() || !safeLink(source.feed)) {
+      const noFeed = source?.name === null && source?.feed === null;
+      if (!source || typeof source.country !== 'string' || !source.country.trim() ||
+          !noFeed && (typeof source.name !== 'string' || !source.name.trim() || !safeLink(source.feed))) {
         console.warn('Skipping invalid news source:', source);
         continue;
       }
@@ -88,6 +161,7 @@ async function loadSources() {
         const section = document.createElement('section');
         const heading = document.createElement('h2');
         section.dataset.country = country;
+        section.dataset.sourceOrder = String(countries.size);
         if (typeof source.flag === 'string' && /^[a-z]{2}(?:-[a-z0-9]{1,8})?$/.test(source.flag)) {
           const flag = document.createElement('img');
           flag.src = `flags/${source.flag}.svg`;
@@ -105,6 +179,9 @@ async function loadSources() {
         label.textContent = country;
         heading.append(label);
         section.append(heading);
+        const metric = document.createElement('p');
+        metric.className = 'country-metric';
+        section.append(metric);
         stories.append(section);
         countries.set(country, section);
       }
@@ -120,6 +197,13 @@ async function loadSources() {
       section.dataset.continents = [...countryContinents].join('|');
 
       const article = document.createElement('article');
+      if (noFeed) {
+        const result = document.createElement('p');
+        result.textContent = 'No verified local news feed is available.';
+        article.append(result);
+        section.append(article);
+        continue;
+      }
       const name = document.createElement('h3');
       const result = document.createElement('p');
       const status = document.createElement('p');
@@ -136,7 +220,10 @@ async function loadSources() {
     }
     countryFilter.disabled = false;
     continentFilter.disabled = false;
+    sortBy.disabled = false;
+    resetFilters.disabled = false;
     filterCountries();
+    sortCountries();
   } catch (error) {
     console.error('Unable to load news:', error);
     stories.textContent = 'Unable to load news. Please reload the page to try again.';
@@ -145,6 +232,7 @@ async function loadSources() {
 
 countryFilter.addEventListener('input', filterCountries);
 continentFilter.addEventListener('change', filterCountries);
+sortBy.addEventListener('change', sortCountries);
 document.querySelector('#select-all').addEventListener('click', () => {
   for (const input of continentFilter.querySelectorAll('input')) input.checked = true;
   filterCountries();
@@ -152,5 +240,12 @@ document.querySelector('#select-all').addEventListener('click', () => {
 document.querySelector('#select-none').addEventListener('click', () => {
   for (const input of continentFilter.querySelectorAll('input')) input.checked = false;
   filterCountries();
+});
+resetFilters.addEventListener('click', () => {
+  countryFilter.value = '';
+  for (const input of continentFilter.querySelectorAll('input')) input.checked = false;
+  sortBy.value = 'name-asc';
+  filterCountries();
+  sortCountries();
 });
 loadSources();

@@ -52,7 +52,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir _site
-          cp index.html app.js sources.json stories.json _site/
+          cp index.html app.js sources.json stories.json country-data.json README.md FEED-CATALOG-LICENSE _site/
           cp -r flags _site/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
