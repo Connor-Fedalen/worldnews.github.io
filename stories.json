@@ -1,361 +1,361 @@
 {
-  "generatedAt": "2026-12-29T20:46:13.001Z",
+  "generatedAt": "2026-12-29T22:43:40.452Z",
   "stories": {
     "https://feeds.bbci.co.uk/news/rss.xml": {
       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "checkedAt": "2026-12-29T20:45:45.576Z",
+      "checkedAt": "2026-12-29T22:43:04.861Z",
       "stale": false
     },
     "https://www.cbc.ca/webfeed/rss/rss-topstories": {
-      "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
-      "link": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232?cmp=rss",
-      "checkedAt": "2026-12-29T20:45:45.564Z",
+      "title": "Decades before Trump's strikes on Cuba, another U.S. operation ended in disaster",
+      "link": "https://www.cbc.ca/news/world/bay-of-pigs-cuba-9.7476236?cmp=rss",
+      "checkedAt": "2026-12-29T22:43:04.843Z",
       "stale": false
     },
     "https://www.abc.net.au/news/feed/51120/rss.xml": {
-      "title": "US and Cuba clash at UN as Britain says it 'can't support' strike",
-      "link": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
-      "checkedAt": "2026-12-29T20:45:45.681Z",
+      "title": "Sophisticated hacking tool found on Grazia website",
+      "link": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716",
+      "checkedAt": "2026-12-29T22:43:05.100Z",
       "stale": false
     },
     "https://feeds.npr.org/1001/rss.xml": {
-      "title": "Spacewalk to replace faulty pump on ISS successful",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
-      "checkedAt": "2026-12-29T20:45:45.608Z",
+      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+      "checkedAt": "2026-12-29T22:43:04.988Z",
       "stale": false
     },
     "https://www.france24.com/en/rss": {
-      "title": "In pictures: How France's youth movement sparked protests across Europe",
-      "link": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
-      "checkedAt": "2026-12-29T20:45:45.699Z",
+      "title": "Trump plans to ban money transfers from the US to Somalia",
+      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+      "checkedAt": "2026-12-29T22:43:04.924Z",
       "stale": false
     },
     "https://rss.dw.com/rdf/rss-en-all": {
-      "title": "After sweeping victories, Serbia's Student List must now get to work",
-      "link": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf",
-      "checkedAt": "2026-12-29T20:45:46.132Z",
+      "title": "Nigeria: ADC appeals ruling against presidential candidate",
+      "link": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
+      "checkedAt": "2026-12-29T22:43:05.393Z",
       "stale": false
     },
     "https://www.aljazeera.com/xml/rss/all.xml": {
-      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-      "link": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-      "checkedAt": "2026-12-29T20:45:45.707Z",
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "checkedAt": "2026-12-29T22:43:05.040Z",
       "stale": false
     },
     "https://www.rnz.co.nz/rss/national.xml": {
-      "title": "'Everyone likes a half-price iPhone': The business of auctioning stolen and found property",
-      "link": "https://www.rnz.co.nz/news/crime-and-justice/3382947/everyone-likes-a-half-price-iphone-the-business-of-auctioning-stolen-and-found-property",
-      "checkedAt": "2026-12-29T20:45:45.811Z",
+      "title": "The Asian New Zealanders who celebrate the Western new year",
+      "link": "https://www.rnz.co.nz/news/chinese-english/3383011/the-asian-new-zealanders-who-celebrate-the-western-new-year",
+      "checkedAt": "2026-12-29T22:43:05.110Z",
       "stale": false
     },
     "https://www.thehindu.com/news/national/feeder/default.rss": {
-      "title": "Former Kolkata Mayor and Bengal Minister Firhad Hakim appears before CBI",
-      "link": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
-      "checkedAt": "2026-12-29T20:45:45.914Z",
+      "title": "Telangana Mahila Samakhya State conference adopts 19 resolutions, seeks drought relief for women farm workers",
+      "link": "https://www.thehindu.com/news/national/telangana/telangana-mahila-samakhya-state-conference-adopts-19-resolutions-seeks-drought-relief-for-women-farm-workers/article71869679.ece",
+      "checkedAt": "2026-12-29T22:43:05.225Z",
       "stale": false
     },
     "https://www.philstar.com/rss/headlines": {
       "title": "DepEd shifts focus to school-level reforms after PISA gains",
       "link": "https://www.philstar.com/headlines/2026/12/30/2579897/deped-shifts-focus-school-level-reforms-after-pisa-gains",
-      "checkedAt": "2026-12-29T20:45:46.016Z",
+      "checkedAt": "2026-12-29T22:43:05.255Z",
       "stale": false
     },
     "https://8am.media/fa/feed/": {
-      "title": "دو جوان در بدخشان در آب غرق شدند",
-      "link": "https://8am.media/fa/two-young-men-drowned-in-badakhshan/",
-      "checkedAt": "2026-12-29T20:45:46.803Z",
+      "title": "دو فروند جنگنده اف-۱۶ امریکایی پس از برخورد باهم دچار آتش‌سوزی شدند",
+      "link": "https://8am.media/fa/two-american-f-16-fighter-jets-caught-fire-after-colliding-with-each-other/",
+      "checkedAt": "2026-12-29T22:43:06.126Z",
       "stale": false
     },
     "https://www.rtsh.al/feed/": {
-      "title": "Trump njofton marrëveshjen për shkëmbimin e 1,400 robërve të luftës mes Rusisë dhe Ukrainës",
-      "link": "https://rtsh.al/trump-njofton-marreveshjen-per-shkembimin-e-1400-roberve-te-luftes-mes-rusise-dhe-ukraines/",
-      "checkedAt": "2026-12-29T20:45:49.735Z",
+      "title": "KSHZ vendos masa administrative ndaj 89 partive politike për fondet e vitit 2025 dhe rrit me 20% shpërblimin e administratës zgjedhore",
+      "link": "https://rtsh.al/kshz-vendos-masa-administrative-ndaj-89-partive-politike-per-fondet-e-vitit-2025-dhe-rrit-me-20-shperblimin-e-administrates-zgjedhore/",
+      "checkedAt": "2026-12-29T22:43:08.989Z",
       "stale": false
     },
     "https://www.tsa-algerie.com/feed/": {
       "title": "Bordj Bou Arreridj : 6 morts dans une collision entre une voiture et un poids lourd",
       "link": "https://www.tsa-algerie.com/bordj-bou-arreridj-6-morts-dans-une-collision-entre-une-voiture-et-un-poids-lourd/",
-      "checkedAt": "2026-12-29T20:45:46.555Z",
+      "checkedAt": "2026-12-29T22:43:05.913Z",
       "stale": false
     },
     "https://www.diariandorra.ad/rss/home.xml": {
       "title": "Més facilitats per al reagrupament de les víctimes de maltractaments",
       "link": "https://www.diariandorra.ad/nacional/261229/mes-facilitats-per-reagrupament-les-victimes-maltractaments_211898.html",
-      "checkedAt": "2026-12-29T20:45:46.416Z",
+      "checkedAt": "2026-12-29T22:43:05.636Z",
       "stale": false
     },
     "https://www.jornalf8.net/feed/": {
-      "title": "MPLA, CUBANOS E RUSSOS LEVARAM PORRADA",
-      "link": "https://jornalf8.net/2026/mpla-cubanos-e-russos-levaram-porrada/",
-      "checkedAt": "2026-12-29T20:45:48.530Z",
+      "title": "DA VOZ FIRME DA ARGÉLIA SOBRE O POVO SAARAUÍ AO SILÊNCIO SOBRE CABINDA",
+      "link": "https://jornalf8.net/2026/da-voz-firme-de-argelia-sobre-o-povo-saaraui-ao-silencio-sobre-cabinda/",
+      "checkedAt": "2026-12-29T22:43:08.730Z",
       "stale": false
     },
     "https://www.abstvradio.com/feed/": {
       "title": "UN Security Council Holds Emergency Meeting to Discuss US Strike on Cuba",
       "link": "https://abstvradio.com/un-security-council-holds-emergency-meeting-to-discuss-us-strike-on-cuba/",
-      "checkedAt": "2026-12-29T20:45:48.005Z",
+      "checkedAt": "2026-12-29T22:43:13.973Z",
       "stale": false
     },
     "https://www.clarin.com/rss/lo-ultimo/": {
-      "title": "Crimen del empleado municipal en Mar del Plata: el menor de siete hermanos y una familia que reclama por la inseguridad",
-      "link": "https://www.clarin.com/policiales/crimen-empleado-municipal-mar-plata-menor-hermanos-familia-reclama-inseguridad_0_Z4IhGNVCid.html",
-      "checkedAt": "2026-12-29T20:45:46.522Z",
+      "title": "Protesta frente a la embajada de Estados Unidos: grupos de izquierda marcharon en repudio al ataque contra Cuba y quemaron un muñeco de Trump",
+      "link": "https://www.clarin.com/sociedad/protesta-frente-embajada-estados-unidos-agrupaciones-izquierda-marcharon-repudio-ataque-cuba-quemaron-muneco-trump_0_0ZdbzZtb48.html",
+      "checkedAt": "2026-12-29T22:43:05.779Z",
       "stale": false
     },
     "https://hetq.am/hy/rss": {
       "title": "«Ա1+»-ը տարածքն ազատում է հարկադրված. հեռուստաընկերության պատասխանը քաղաքապետարանին",
       "link": "https://hetq.am/hy/article/186619",
-      "checkedAt": "2026-12-29T20:45:47.118Z",
+      "checkedAt": "2026-12-29T22:43:06.500Z",
       "stale": false
     },
     "https://rss.orf.at/news.xml": {
-      "title": "Kaum Handhabe gegen Trumps Kuba-Angriff",
-      "link": "https://orf.at/stories/3452309/",
-      "checkedAt": "2026-12-29T20:45:47.592Z",
+      "title": "Westjordanland: Israelische Soldaten erschießen 16-Jährigen",
+      "link": "https://orf.at/stories/3452348/",
+      "checkedAt": "2026-12-29T22:43:07.304Z",
       "stale": false
     },
     "https://apa.az/rss": {
-      "title": "BMT TŞ-nin ABŞ-ın Kubaya zərbələri ilə bağlı iclası başa çatıb - YENİLƏNİB",
-      "link": "https://apa.az/america/bmt-ts-nin-abs-in-kubaya-zerbeleri-ile-bagli-iclasi-basa-catib-yenilenib-1027368",
-      "checkedAt": "2026-12-29T20:45:47.014Z",
+      "title": "Argentina investisiya yolu ilə vətəndaşlıq almaq şərtlərini sərtləşdirib",
+      "link": "https://apa.az/america/argentina-investisiya-yolu-ile-vetendasliq-almaq-sertlerini-sertlesdirib-1027384",
+      "checkedAt": "2026-12-29T22:43:06.633Z",
       "stale": false
     },
     "https://znsbahamas.com/feed/": {
       "title": "Grand Bahama Shipyard Extends Learning Beyond the Classroom for Sunland Students",
       "link": "https://znsbahamas.com/grand-bahama-shipyard-extends-learning-beyond-the-classroom-for-sunland-students/",
-      "checkedAt": "2026-12-29T20:45:46.758Z",
+      "checkedAt": "2026-12-29T22:43:06.157Z",
       "stale": false
     },
     "https://bahrainmirror.com/rss.xml": {
       "title": "المسار القضائي في ملفّ العلماء المعتقلين: مسرحية نزاهة فاشلة!",
       "link": "http://bahrainmirror.com/news/66044.html",
-      "checkedAt": "2026-12-29T20:45:47.303Z",
+      "checkedAt": "2026-12-29T22:43:06.815Z",
       "stale": false
     },
     "https://www.prothomalo.com/feed/": {
-      "title": "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা",
-      "link": "https://www.prothomalo.com/bangladesh/txdg8q7ps2",
-      "checkedAt": "2026-12-29T20:45:48.198Z",
+      "title": "সম্পর্ক ছিন্নের পর কিউবার প্রেসিডেন্ট বললেন, যুক্তরাষ্ট্র তাঁর দেশকে ‘নিশ্চিহ্ন’ করতে চায়",
+      "link": "https://www.prothomalo.com/world/azwwsu528m",
+      "checkedAt": "2026-12-29T22:43:07.165Z",
       "stale": false
     },
     "https://barbadostoday.bb/feed/": {
-      "title": "Educator honoured for decades of service",
-      "link": "https://barbadostoday.bb/2026/12/29/educator-honoured-for-decades-of-service/",
-      "checkedAt": "2026-12-29T20:45:47.230Z",
+      "title": "Legal protection sought for nurses",
+      "link": "https://barbadostoday.bb/2026/12/29/legal-protection-sought-for-nurses/",
+      "checkedAt": "2026-12-29T22:43:06.597Z",
       "stale": false
     },
     "https://reform.news/feed": {
       "title": "Барочны іканастас XVII стагоддзя, верагодна, не вернецца ва Успенскі сабор у Жыровічах",
       "link": "https://reform.news/barochny-ikanastas-xvii-stagoddzja-veragodna-ne-vernecca-va-uspenski-sabor-u-zhyrovichah/",
-      "checkedAt": "2026-12-29T20:45:54.385Z",
+      "checkedAt": "2026-12-29T22:43:13.791Z",
       "stale": false
     },
     "https://www.vrt.be/vrtnws/nl.rss.articles.xml": {
-      "title": "Onderzoek naar onduidelijk overlijden van vrouw (42) in Gent",
-      "link": "https://www.vrt.be/vrtnws/nl/2026/12/29/onderzoek-naar-onduidelijk-overlijden-van-vrouw-42-in-gent.rss.xml",
-      "checkedAt": "2026-12-29T20:45:47.703Z",
+      "title": "Voormalig Israëlisch premier Netanyahu weigert plaats te ruimen voor opvolger Eisenkot",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/29/netanyahu-weigert-residentie-eerste-minister-te-verlaten.rss.xml",
+      "checkedAt": "2026-12-29T22:43:06.802Z",
       "stale": false
     },
     "https://amandala.com.bz/news/feed/": {
       "title": "Amandala #3986 Friday , December 25, 2026",
       "link": "https://amandala.com.bz/news/amandala-3986-friday-december-25-2026/",
-      "checkedAt": "2026-12-29T20:45:47.595Z",
+      "checkedAt": "2026-12-29T22:43:07.194Z",
       "stale": false
     },
     "https://www.matinlibre.com/feed/": {
       "title": "Avis de consultation : Enabel recherche un prestataire pour un guide de procédure de poursuites et de recouvrement au profit de la DREF",
       "link": "https://matinlibre.com/2026/12/29/avis-de-consultation-enabel-recherche-un-prestataire-pour-un-guide-de-procedure-de-poursuites-et-de-recouvrement-au-profit-de-la-dref/",
-      "checkedAt": "2026-12-29T20:45:49.738Z",
+      "checkedAt": "2026-12-29T22:43:09.045Z",
       "stale": false
     },
     "https://www.bbs.bt/feed/": {
       "title": "National Assembly to withhold draft Money Bills from media until finalised",
       "link": "https://www.bbs.bt/250564/",
-      "checkedAt": "2026-12-29T20:45:48.629Z",
+      "checkedAt": "2026-12-29T22:43:07.915Z",
       "stale": false
     },
     "https://eldeber.com.bo/feed/": {
       "stale": true
     },
     "https://www.klix.ba/rss": {
-      "title": "Naša stranka: Povlačenje deviznih rezervi Centralne banke BiH udar je na državu, SDA pristaje na Dodikov plan",
-      "link": "https://www.klix.ba/vijesti/bih/nasa-stranka-povlacenje-deviznih-rezervi-centralne-banke-bih-udar-je-na-drzavu-sda-pristaje-na-dodikov-plan/261229304",
-      "checkedAt": "2026-12-29T20:45:48.391Z",
+      "title": "Studentski pokret traži ukidanje BIA-e u roku od godinu dana i otvaranje svih dosjea",
+      "link": "https://www.klix.ba/vijesti/regija/studentski-pokret-trazi-ukidanje-bia-e-u-roku-od-godinu-dana-i-otvaranje-svih-dosjea/261229288",
+      "checkedAt": "2026-12-29T22:43:07.346Z",
       "stale": false
     },
     "https://www.mmegi.bw/rssFeed/1": {
       "title": "Ten die in two Christmas Eve road accidents",
       "link": "https://www.mmegi.bw/news/ten-die-in-two-christmas-eve-road-accidents/news",
-      "checkedAt": "2026-12-29T20:45:48.528Z",
+      "checkedAt": "2026-12-29T22:43:07.709Z",
       "stale": false
     },
     "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml": {
-      "title": "Ataque dos EUA desata onda de repress�o em Cuba, dizem ONGs",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-desata-onda-de-repressao-em-cuba-dizem-ongs.shtml",
-      "checkedAt": "2026-12-29T20:45:49.438Z",
+      "title": "Susana Vieira deixa mans�o e se muda para apartamento na Barra da Tijuca",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/susana-vieira-deixa-mansao-e-se-muda-para-apartamento-na-barra-da-tijuca.shtml",
+      "checkedAt": "2026-12-29T22:43:08.371Z",
       "stale": false
     },
     "https://www.rtbnews.rtb.gov.bn/feed/": {
       "title": "Customs Case",
       "link": "https://www.rtbnews.rtb.gov.bn/customs-case/",
-      "checkedAt": "2026-12-29T20:45:50.010Z",
+      "checkedAt": "2026-12-29T22:43:08.972Z",
       "stale": false
     },
     "https://www.dnevnik.bg/rss/": {
       "title": "\"Гугъл\" съобщи, че хакери са откраднали кодове за нейни модели за изкуствен интелект",
       "link": "https://www.dnevnik.bg/izkustven-intelekt/2026/12/29/4996605_gugul_suobshti_che_hakeri_sa_otkradnali_kodove_za/?ref=rss",
-      "checkedAt": "2026-12-29T20:45:49.076Z",
+      "checkedAt": "2026-12-29T22:43:08.528Z",
       "stale": false
     },
     "https://www.sidwaya.info/feed/": {
       "title": "Aménagement paysager : 30 femmes formées pour conquérir leur autonomie économique",
       "link": "https://www.sidwaya.info/2026/12/29/amenagement-paysager-30-femmes-formees-pour-conquerir-leur-autonomie-economique/",
-      "checkedAt": "2026-12-29T20:23:43.610Z",
-      "stale": true
+      "checkedAt": "2026-12-29T22:43:08.593Z",
+      "stale": false
     },
     "https://www.iwacu-burundi.org/feed/": {
       "title": "Région Sud /Burunga : Près de neuf mille personnes infectées par le VIH-sida",
       "link": "https://www.iwacu-burundi.org/region-sud-burunga-pres-de-neuf-mille-personnes-infectees-par-le-vih-sida/",
-      "checkedAt": "2026-12-29T20:45:49.681Z",
+      "checkedAt": "2026-12-29T22:43:08.966Z",
       "stale": false
     },
     "https://expressodasilhas.cv/rss": {
       "title": "Governador do Banco de Cabo Verde apela ao bom-senso na discussão da proposta de alteração da orgânica do banco central",
       "link": "https://expressodasilhas.cv/economia/2026/12/29/governador-do-banco-de-cabo-verde-apela-ao-bom-senso-na-discussao-da-proposta-de-alteracao-da-organica-do-banco-central/106173",
-      "checkedAt": "2026-12-29T20:45:49.205Z",
+      "checkedAt": "2026-12-29T22:43:08.520Z",
       "stale": false
     },
     "https://kohsantepheapdaily.com.kh/feed": {
       "title": "រថយន្ត​កុងតឺន័រ​បើក​លឿន​គេច​យានយន្ត​ខាង​មុខ​បុក​ឡើង​សួន​ពុះ​ចែក​ទ្រូងផ្លូវ",
       "link": "https://kohsantepheapdaily.com.kh/article/2329572.html",
-      "checkedAt": "2026-12-29T20:45:49.722Z",
+      "checkedAt": "2026-12-29T22:43:09.038Z",
       "stale": false
     },
     "https://mimimefoinfos.com/feed/": {
       "title": "Tebo Evans Urges Cameroonians to Visit and Support Anglophone Detainees at Kondengui",
       "link": "https://mimimefoinfos.com/tebo-evans-anglophone-detainees-kondengui/",
-      "checkedAt": "2026-12-29T20:45:50.231Z",
+      "checkedAt": "2026-12-29T22:43:09.517Z",
       "stale": false
     },
     "https://www.radiondekeluka.org/feed/": {
       "title": "Centrafrique : l’armée annonce la neutralisation d’une quinzaine d’hommes armés dans le Nord-est",
       "link": "https://www.radiondekeluka.org/110437-centrafrique-larmee-annonce-la-neutralisation-dune-quinzaine-dhommes-armes-dans-le-nord-est",
-      "checkedAt": "2026-12-29T20:45:51.601Z",
+      "checkedAt": "2026-12-29T22:43:10.165Z",
       "stale": false
     },
     "https://www.alwihdainfo.com/rss/": {
-      "title": "Tchad : le RDP célèbre ses 35 ans entre devoir de mémoire et remobilisation",
-      "link": "https://www.alwihdainfo.com/tchad-le-rdp-celebre-ses-35-ans-entre-devoir-de-memoire-et-remobilisation/",
-      "checkedAt": "2026-12-29T20:45:49.659Z",
+      "title": "Tchad - Miss Reine du Mandoul 2026 : Chance Gotota couronnée reine de la troisième édition",
+      "link": "https://www.alwihdainfo.com/tchad-miss-reine-du-mandoul-2026-chance-gotota-couronnee-reine-de-la-troisieme-edition/",
+      "checkedAt": "2026-12-29T22:43:08.774Z",
       "stale": false
     },
     "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Bochorno en Imperio Ámsterdam: tribunal dicta sobreseimiento temporal por incumplimiento de la Fiscalía en entrega de escuchas",
-      "link": "https://www.latercera.com/nacional/noticia/bochorno-en-imperio-amsterdam-tribunal-dicta-sobreseimiento-temporal-por-incumplimiento-de-la-fiscalia-en-entrega-de-escuchas/",
-      "checkedAt": "2026-12-29T20:45:49.623Z",
+      "title": "Auditoría revela falta de coordinación entre Municipalidad de Lampa y Senapred para enfrentar incendios, anegamientos y aluviones",
+      "link": "https://www.latercera.com/nacional/noticia/auditoria-revela-falta-de-coordinacion-entre-municipalidad-de-lampa-y-senapred-para-enfrentar-incendios-anegamientos-y-aluviones/",
+      "checkedAt": "2026-12-29T22:43:08.820Z",
       "stale": false
     },
     "https://www.globaltimes.cn/rss/outbrain.xml": {
       "title": "From African classrooms to Egypt's medical app, China's open-source AI initiative trains Global South teachers in affordable computing to build local solutions",
       "link": "https://www.globaltimes.cn/page/202612/1375961.shtml",
-      "checkedAt": "2026-12-29T20:45:50.196Z",
+      "checkedAt": "2026-12-29T22:43:09.325Z",
       "stale": false
     },
     "https://www.eltiempo.com/rss/colombia.xml": {
-      "title": "Air-e detecta 24 irregularidades eléctricas en conjunto residencial de Alameda del Río en Barranquilla: estiman más de 16.000 kWh sin facturar al mes",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/air-e-detecta-24-irregularidades-electricas-en-conjunto-residencial-de-alameda-del-rio-en-barranquilla-estiman-mas-de-16-000-kwh-sin-facturar-al-mes-3612575",
-      "checkedAt": "2026-12-29T20:45:49.751Z",
+      "title": "Lo que se sabe del asesinato de docente en Pueblo Rico, Risaralda: denunciaba incursiones del Eln y ya había sobrevivido a un atentado",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/lo-que-se-sabe-del-asesinato-de-docente-en-pueblo-rico-risaralda-denunciaba-incursiones-del-eln-y-ya-habia-sobrevivido-a-un-atentado-3612618",
+      "checkedAt": "2026-12-29T22:43:08.904Z",
       "stale": false
     },
     "https://www.comoresinfos.net/feed/": {
       "title": "Université : les étudiants reparleraient d’une seule voix",
       "link": "https://www.comoresinfos.net/universite-les-etudiants-reparleraient-dune-seule-voix/",
-      "checkedAt": "2026-12-29T20:45:51.452Z",
+      "checkedAt": "2026-12-29T22:43:10.558Z",
       "stale": false
     },
     "https://www.adiac-congo.com/rss.xml": {
       "title": "edition_brazaville - 20261228",
       "link": "https://www.adiac-congo.com/content/editionbrazaville-20261228-172959",
-      "checkedAt": "2026-12-29T20:45:50.513Z",
+      "checkedAt": "2026-12-29T22:43:09.656Z",
       "stale": false
     },
     "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Anthropic admite que un código de Claude recopiló datos de dispositivos de usuarios sin informarles. Arrecian las críticas en redes sociales",
-      "link": "https://www.nacion.com/el-mundo/anthropic-admite-que-un-codigo-de-claude-recopilo/UZEYTCWIFBAS5AKDUMT4X5HNFM/story/",
-      "checkedAt": "2026-12-29T20:45:50.344Z",
+      "title": "Róger Rojas defiende a Jorge Benguché ante las críticas por su posible llegada a Alajuelense",
+      "link": "https://www.nacion.com/puro-deporte/roger-rojas-defiende-a-jorge-benguche-ante-las/EGMCKJTJUJB7DBAFXTQTZZFNNA/story/",
+      "checkedAt": "2026-12-29T22:43:09.475Z",
       "stale": false
     },
     "https://www.rti.info/feed/": {
       "title": "NISA 2026 : Mahoula Kané et Eva Guehi ont reçu leurs lots",
       "link": "https://rti.info/nisa-2026-mahoula-kane-et-eva-guehi-ont-recu-leurs-lots/",
-      "checkedAt": "2026-12-29T20:45:55.076Z",
+      "checkedAt": "2026-12-29T22:43:14.426Z",
       "stale": false
     },
     "https://www.index.hr/rss": {
-      "title": "UŽIVO Hrvatska se u C sastavu muči s Italijom",
-      "link": "https://www.index.hr/sport/clanak/uzivo-rukometasi-bez-najboljih-igraca-veceras-protiv-italije-u-porecu/2874010.aspx",
-      "checkedAt": "2026-12-29T20:45:50.482Z",
+      "title": "Samo dvije zemlje brane napad SAD-a. Trumpov čovjek: Napali smo Kubu jer nam je blizu",
+      "link": "https://www.index.hr/vijesti/clanak/trump-razmatra-nove-napade-na-kubu-danas-hitna-sjednica-una/2873852.aspx",
+      "checkedAt": "2026-12-29T22:43:09.670Z",
       "stale": false
     },
     "http://www.cubadebate.cu/feed/": {
-      "title": "No hace falta una amenaza inminente: El altercado a gritos que desnudó la doctrina de guerra de Rubio",
-      "link": "http://www.cubadebate.cu/noticias/2026/12/29/no-hace-falta-una-amenaza-inminente-el-altercado-a-gritos-que-desnudo-la-doctrina-de-guerra-de-rubio/",
-      "checkedAt": "2026-12-29T20:45:51.510Z",
+      "title": "Protestan en ciudades de Estados Unidos por ataque de Trump a Cuba",
+      "link": "http://www.cubadebate.cu/noticias/2026/12/29/protestan-en-ciudades-de-estados-unidos-por-ataque-de-trump-a-cuba/",
+      "checkedAt": "2026-12-29T22:43:11.480Z",
       "stale": false
     },
     "https://cyprus-mail.com/feed/": {
       "title": "Saudi airstrike kills 37 in Houthi stronghold",
       "link": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold",
-      "checkedAt": "2026-12-29T20:45:51.553Z",
+      "checkedAt": "2026-12-29T22:43:10.694Z",
       "stale": false
     },
     "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy": {
       "title": "Elektřina i plyn od nového roku zdraží, vyšší ceny čekají většinu domácností",
       "link": "https://ct24.ceskatelevize.cz/clanek/domaci/elektrina-i-plyn-od-noveho-roku-zdrazi-vyssi-ceny-cekaji-vetsinu-domacnosti-380825",
-      "checkedAt": "2026-12-29T20:45:52.229Z",
+      "checkedAt": "2026-12-29T22:43:11.549Z",
       "stale": false
     },
     "https://en.yna.co.kr/RSS/nk.xml": {
-      "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
-      "link": "https://en.yna.co.kr/view/AEN20261229007800315",
-      "checkedAt": "2026-12-29T20:45:51.536Z",
+      "title": "N. Korea's Kim slams U.S. strikes on Cuba as 'crossing red line' again",
+      "link": "https://en.yna.co.kr/view/AEN20261230001100315",
+      "checkedAt": "2026-12-29T22:43:10.711Z",
       "stale": false
     },
     "https://www.radiookapi.net/feed": {
       "title": "La crise persiste à l’assemblée provinciale de l’Équateur",
       "link": "https://www.radiookapi.net/2026/12/29/actualite/politique/la-crise-persiste-lassemblee-provinciale-de-lequateur",
-      "checkedAt": "2026-12-29T20:45:51.260Z",
+      "checkedAt": "2026-12-29T22:43:10.477Z",
       "stale": false
     },
     "https://politiken.dk/rss/senestenyt.rss": {
-      "title": "De fem største tech-ledere indkaldes til høring i Kongressen",
-      "link": "https://politiken.dk/viden/tech/art11114688/De-fem-st%C3%B8rste-tech-ledere-indkaldes-til-h%C3%B8ring-i-Kongressen",
-      "checkedAt": "2026-12-29T20:45:51.888Z",
+      "title": "Donnarummas afløser leverer stor redning i City-pointtab",
+      "link": "https://politiken.dk/sport/fodbold/art11114703/Donnarummas-afl%C3%B8ser-leverer-stor-redning-i-City-pointtab",
+      "checkedAt": "2026-12-29T22:43:10.969Z",
       "stale": false
     },
     "https://www.lanation.dj/feed/": {
       "title": "Tadjourah : le ministre de la Défense renouvelle ses liens avec sa région natale",
       "link": "https://www.lanation.dj/tadjourah-le-ministre-de-la-defense-renouvelle-ses-liens-avec-sa-region-natale/",
-      "checkedAt": "2026-12-29T20:45:52.593Z",
+      "checkedAt": "2026-12-29T22:43:12.527Z",
       "stale": false
     },
     "https://dominicanewsonline.com/news/feed/": {
-      "title": "UN Secretary-General condemns US strike on Cuba, urges prevention of added suffering of its people",
-      "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/un-secretary-general-condemns-us-strike-on-cuba-urges-prevention-of-added-suffering-of-its-people/",
-      "checkedAt": "2026-12-29T20:45:51.063Z",
+      "title": "Dominica’s calypso season heats up as quarterfinals set for January 2",
+      "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominicas-calypso-season-heats-up-as-quarterfinals-set-for-january-2/",
+      "checkedAt": "2026-12-29T22:43:10.295Z",
       "stale": false
     },
     "https://listindiario.com/rss/home.xml": {
       "title": "Embajador de Cuba insta a la ONU a \"impedir una nueva agresión\" de EEUU",
       "link": "https://listindiario.com/las-mundiales/20261229/embajador-cuba-insta-onu-impedir-nueva-agresion-eeuu_935426.html",
-      "checkedAt": "2026-12-29T20:45:51.040Z",
+      "checkedAt": "2026-12-29T22:43:10.314Z",
       "stale": false
     },
     "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "¿River Plate se interesa en Álex Arce, exgoleador de Liga de Quito?: esto dice la prensa argentina",
-      "link": "https://eluniverso.com/deportes/futbol/river-plate-se-interesa-en-alex-arce-exgoleador-de-liga-de-quito-esto-dice-la-prensa-argentina-nota/",
-      "checkedAt": "2026-12-29T20:45:51.398Z",
+      "title": "Daniel Noboa lideró sesión del COE Nacional y se insta a municipios a evacuar a población en 65 zonas de riesgo en el país",
+      "link": "https://eluniverso.com/politica/ejecutivo/daniel-noboa-lidero-sesion-del-coe-nacional-y-se-insta-a-municipios-a-evacuar-a-poblacion-en-65-zonas-de-riesgo-en-el-pais-nota/",
+      "checkedAt": "2026-12-29T22:43:10.515Z",
       "stale": false
     },
     "https://www.almasryalyoum.com/rss/rssfeeds": {
@@ -365,144 +365,144 @@
       "stale": true
     },
     "https://www.diariocolatino.com/feed/": {
-      "title": "La tecnología puede abrir puertas o cerrarlas",
-      "link": "https://www.diariocolatino.com/la-tecnologia-puede-abrir-puertas-o-cerrarlas/",
-      "checkedAt": "2026-12-29T20:45:52.128Z",
+      "title": "ONU condena ataque de EEUU a Cuba y pide evitar uso de la fuerza",
+      "link": "https://www.diariocolatino.com/onu-condena-ataque-eeuu-cuba-pide-evitar-uso-fuerza/",
+      "checkedAt": "2026-12-29T22:43:11.410Z",
       "stale": false
     },
     "https://ahoraeg.com/feed/": {
       "title": "Los pasajeros de Cronos Airlines reclaman la devolución de su dinero tras dos días de incertidumbre en Bata y Malabo",
       "link": "https://ahoraeg.com/sociedad/2026/12/29/los-pasajeros-de-cronos-airlines-reclaman-la-devolucion-de-su-dinero-tras-dos-dias-de-incertidumbre-en-bata-y-malabo/",
-      "checkedAt": "2026-12-29T20:45:51.700Z",
+      "checkedAt": "2026-12-29T22:43:10.914Z",
       "stale": false
     },
     "https://awate.com/feed/": {
       "title": "Freedom to Belong: Democracy, Migration and the Swedish Experience",
       "link": "https://awate.com/freedom-to-belong-democracy-migration-and-the-swedish-experience/",
-      "checkedAt": "2026-12-29T20:45:51.734Z",
+      "checkedAt": "2026-12-29T22:43:10.902Z",
       "stale": false
     },
     "https://www.postimees.ee/rss": {
-      "title": "Pärnumaal hukkus liiklusõnnetuses inimene",
-      "link": "https://www.postimees.ee/8609359/parnumaal-hukkus-liiklusonnetuses-inimene",
-      "checkedAt": "2026-12-29T20:45:52.600Z",
+      "title": "GALERII ⟩ Papiniidu sild 50 ehk Fotomeenutused läbi aegade",
+      "link": "https://parnu.postimees.ee/8607942/galerii-papiniidu-sild-50-ehk-fotomeenutused-labi-aegade",
+      "checkedAt": "2026-12-29T22:43:11.978Z",
       "stale": false
     },
     "https://www.independentnews.co.sz/feed.xml": {
       "title": "Every sexual engagement is rape until the man can prove consent for penetration.",
       "link": "https://www.independentnews.co.sz/news/africa/every-sexual-engagement-is-rape-until-the-man-can-prove-consent-for-penetration",
-      "checkedAt": "2026-12-29T20:45:53.204Z",
+      "checkedAt": "2026-12-29T22:43:12.953Z",
       "stale": false
     },
     "https://capitalethiopia.com/feed/": {
       "title": "CBE announces remittance recipients rewards",
       "link": "https://capitalethiopia.com/2026/12/29/cbe-announces-remittance-recipients-rewards/",
-      "checkedAt": "2026-12-29T20:45:51.756Z",
+      "checkedAt": "2026-12-29T22:43:11.547Z",
       "stale": false
     },
     "https://www.fbcnews.com.fj/feed/": {
-      "title": "PRB faces water and sewerage challenges",
-      "link": "https://www.fbcnews.com.fj/news/prb-faces-water-and-sewerage-challenges/",
-      "checkedAt": "2026-12-29T20:45:53.944Z",
+      "title": "New Fijiana 7s coach for Singapore and Perth",
+      "link": "https://www.fbcnews.com.fj/sports/rugby/new-fijiana-7s-coach-for-singapore-and-perth/",
+      "checkedAt": "2026-12-29T22:43:11.874Z",
       "stale": false
     },
     "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss": {
       "title": "Tämä kylätie järkytti turistit niin pahasti, että matkailuyrittäjän piti palauttaa rahaa – katso video",
       "link": "https://yle.fi/a/74-20264382?origin=rss",
-      "checkedAt": "2026-12-29T20:45:53.324Z",
+      "checkedAt": "2026-12-29T22:43:13.255Z",
       "stale": false
     },
     "https://www.gabonreview.com/feed/": {
       "title": "PASIG-1 : 53,71 % d’exécution, la route Ndendé-Doussala attendue pour juin 2027",
       "link": "https://www.gabonreview.com/pasig-1-5371-dexecution-la-route-ndende-doussala-attendue-pour-juin-2027/",
-      "checkedAt": "2026-12-29T20:45:53.897Z",
+      "checkedAt": "2026-12-29T22:43:13.307Z",
       "stale": false
     },
     "https://thepoint.gm/posts/rss/xml": {
       "title": "GBA demands hearing of Chief Justice suit, threatens court boycott",
       "link": "https://thepoint.gm/africa/gambia/headlines/gba-demands-hearing-of-chief-justice-suit-threatens-court-boycott",
-      "checkedAt": "2026-12-29T20:45:52.995Z",
+      "checkedAt": "2026-12-29T22:43:12.287Z",
       "stale": false
     },
     "https://netgazeti.ge/feed/": {
       "title": "ზელენსკი: დასტურდება დაზვერვის ინფორმაცია, რომ რუსეთი ახალ დარტყმას ამზადებს",
       "link": "https://netgazeti.ge/news/826817/",
-      "checkedAt": "2026-12-29T20:45:53.974Z",
+      "checkedAt": "2026-12-29T22:43:13.432Z",
       "stale": false
     },
     "https://www.myjoyonline.com/feed/": {
-      "title": "BHOBU supports Bishop Herman College with GH₵35,000 worth of equipment",
-      "link": "https://www.myjoyonline.com/bhobu-supports-bishop-herman-college-with-gh%e2%82%b535000-worth-of-equipment/",
-      "checkedAt": "2026-12-29T20:45:53.232Z",
+      "title": "Jordan Ayew scores as Sheffield Draw at Derby",
+      "link": "https://www.myjoyonline.com/jordan-ayew-scores-as-sheffield-draw-at-derby/",
+      "checkedAt": "2026-12-29T22:43:12.611Z",
       "stale": false
     },
     "https://www.ertnews.gr/feed/": {
-      "title": "Ζελένσκι: Κυνικό και εξωφρενικό η Ρωσία να διακηρύσσει αλληλεγγύη στην Κούβα ενώ ετοιμάζει επιθέσεις εναντίον της Ουκρανίας",
-      "link": "https://www.ertnews.gr/eidiseis/zelenski-kyniko-kai-eksofreniko-i-rosia-na-diakiryssei-allileggyi-stin-kouva-eno-etoimazei-epitheseis-enantion-tis-oukranias/",
-      "checkedAt": "2026-12-29T20:45:53.843Z",
+      "title": "ΗΠΑ: Δύο F-16 συγκρούστηκαν στην πίστα του αεροδρομίου της Τουσόν στην Αριζόνα",
+      "link": "https://www.ertnews.gr/eidiseis/ipa-dyo-f-16-sygkroustikan-stin-pista-tou-aerodromiou-tis-touson-stin-arizona/",
+      "checkedAt": "2026-12-29T22:43:13.199Z",
       "stale": false
     },
     "https://www.nowgrenada.com/feed/": {
       "stale": true
     },
     "https://www.prensalibre.com/feed/": {
-      "title": "¿Cuánto durará en su fase máxima el eclipse solar del 2027, uno de los más largos del siglo XXI?",
-      "link": "https://www.prensalibre.com/vida/ciencia/eclipse-solar-del-2027-cuanto-durara-cuando-ocurrira-y-en-que-paises-sera-visible/",
-      "checkedAt": "2026-12-29T20:45:57.347Z",
+      "title": "Caso Sean “Diddy” Combs: adelantan la fecha de su salida de prisión tras su traslado a otro centro penitenciario",
+      "link": "https://www.prensalibre.com/vida/escenario/caso-sean-diddy-combs-adelantan-la-fecha-de-su-salida-de-prision-tras-su-traslado-a-otro-centro-penitenciario/",
+      "checkedAt": "2026-12-29T22:43:16.473Z",
       "stale": false
     },
     "https://www.guineenews.org/feed/": {
-      "title": "Orpaillage en Guinée : 22 suspects écroués, l’AES face aux faits",
-      "link": "https://guineenews.org/2026/12/29/orpaillage-en-guinee-22-suspects-ecroues-laes-face-aux-faits/",
-      "checkedAt": "2026-12-29T20:45:54.246Z",
+      "title": "N’Zérékoré : Marc Niéba succombe à un coup de couteau lors d’une altercation avec son locataire à Samoé",
+      "link": "https://guineenews.org/2026/12/29/nzerekore-marc-nieba-succombe-a-un-coup-de-couteau-lors-dune-altercation-avec-son-locataire-a-samoe/",
+      "checkedAt": "2026-12-29T22:43:13.356Z",
       "stale": false
     },
     "http://www.odemocratagb.com/?feed=rss2": {
       "title": "ANÚNCIO DE VAGA – ASSISTENTE DO REPRESENTANTE DA FAO (PROGRAMA) | REQUISIÇÃO N.º 2602578",
       "link": "https://www.odemocratagb.com/?p=60629",
-      "checkedAt": "2026-12-29T20:45:53.845Z",
+      "checkedAt": "2026-12-29T22:43:13.294Z",
       "stale": false
     },
     "https://kaieteurnewsonline.com/feed/": {
-      "title": "U.S. attacks Cuba",
-      "link": "https://kaieteurnewsonline.com/2026/12/29/u-s-attacks-cuba/",
-      "checkedAt": "2026-12-29T20:45:53.473Z",
+      "title": "Fiery debate at UN Security Council over U.S. strikes on Cuba",
+      "link": "https://kaieteurnewsonline.com/2026/12/29/fiery-debate-at-un-security-council-over-u-s-strikes-on-cuba/",
+      "checkedAt": "2026-12-29T22:43:12.961Z",
       "stale": false
     },
     "https://lenouvelliste.com/feed": {
       "title": "The Provisional Electoral Council Continues the Examination of Candidacies for Deputies in 19 Constituencies",
       "link": "https://lenouvelliste.com/en/article/275331/the-provisional-electoral-council-continues-the-examination-of-candidacies-for-deputies-in-19-constituencies",
-      "checkedAt": "2026-12-29T20:45:54.217Z",
+      "checkedAt": "2026-12-29T22:43:13.647Z",
       "stale": false
     },
     "https://proceso.hn/feed/": {
       "title": "Sin vida hallan a mujer en estado de embarazo en Chamelecón",
       "link": "https://proceso.hn/sin-vida-hallan-a-mujer-en-estado-de-embarazo-en-chamelecon/",
-      "checkedAt": "2026-12-29T20:45:54.255Z",
+      "checkedAt": "2026-12-29T22:43:13.645Z",
       "stale": false
     },
     "https://telex.hu/rss": {
-      "title": "A bicikli megmentette a szegénységtől, aztán a látnoka lett",
-      "link": "https://telex.hu/sport/2026/12/29/meghalt-ernesto-colnago-kerekparepito",
-      "checkedAt": "2026-12-29T20:45:53.734Z",
+      "title": "Leszámolás Cannes-ban: az autójában lőtték le a korzikai maffia ismert alakját",
+      "link": "https://telex.hu/kulfold/2026/12/29/leszamolas-cannes-az-autojaban-lottek-le-a-korzikai-maffia-ismert-alakjat-joseph-menconi-franciaorszag-szervezett-bunozes",
+      "checkedAt": "2026-12-29T22:43:13.132Z",
       "stale": false
     },
     "https://www.ruv.is/rss/frettir": {
-      "title": "Búinn að vera í ísbíltúr í tæplega hálfa öld",
-      "link": "https://www.ruv.is/frettir/innlent/2026-12-29-buinn-ad-vera-i-isbiltur-i-taeplega-halfa-old-497208/",
-      "checkedAt": "2026-12-29T20:45:53.779Z",
+      "title": "Tindastóll og ÍR með sigur",
+      "link": "https://www.ruv.is/frettir/ithrottir/2026-12-29-tindastoll-og-ir-med-sigur-497256/",
+      "checkedAt": "2026-12-29T22:43:13.338Z",
       "stale": false
     },
     "https://www.antaranews.com/rss/terkini.xml": {
-      "title": "Bandara Hang Nadim buka penerbangan Batam-Shenzhen dua kali sepekan",
-      "link": "https://www.antaranews.com/video/5942108/bandara-hang-nadim-buka-penerbangan-batam-shenzhen-dua-kali-sepekan",
-      "checkedAt": "2026-12-29T20:45:54.340Z",
+      "title": "Manchester City bermain imbang tanpa gol kontra Everton",
+      "link": "https://www.antaranews.com/berita/5942126/manchester-city-bermain-imbang-tanpa-gol-kontra-everton",
+      "checkedAt": "2026-12-29T22:43:13.924Z",
       "stale": false
     },
     "https://www.irna.ir/rss": {
-      "title": "روسیه: کشورها علیه سناریوهای تجاوزکارانه آمریکا متحد شوند",
-      "link": "https://www.irna.ir/news/86363120/%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7-%D8%B9%D9%84%DB%8C%D9%87-%D8%B3%D9%86%D8%A7%D8%B1%DB%8C%D9%88%D9%87%D8%A7%DB%8C-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%DA%A9%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%85%D8%AA%D8%AD%D8%AF-%D8%B4%D9%88%D9%86%D8%AF",
-      "checkedAt": "2026-12-29T20:45:55.083Z",
+      "title": "هشدار بمب‌گذاری در یک پرواز شرکت فرانتیر ایرلاینز به مقصد نیویورک",
+      "link": "https://www.irna.ir/news/86363140/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%A8%D9%85%D8%A8-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%81%D8%B1%D8%A7%D9%86%D8%AA%DB%8C%D8%B1-%D8%A7%DB%8C%D8%B1%D9%84%D8%A7%DB%8C%D9%86%D8%B2-%D8%A8%D9%87-%D9%85%D9%82%D8%B5%D8%AF-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9",
+      "checkedAt": "2026-12-29T22:43:14.517Z",
       "stale": false
     },
     "https://almadapaper.net/rss": {
@@ -511,646 +511,646 @@
     "https://www.rte.ie/feeds/rss/?index=/news/": {
       "title": "Woman's body recovered from water in Co Mayo after search",
       "link": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",
-      "checkedAt": "2026-12-29T20:45:54.369Z",
+      "checkedAt": "2026-12-29T22:43:13.796Z",
       "stale": false
     },
     "https://www.ynet.co.il/Integration/StoryRss2.xml": {
-      "title": "גנבו לה 260 אלף שקל, ואת התרופות של ילדיה: \"במשטרה הציעו לי לעבור דירה\"",
-      "link": "https://www.ynet.co.il/news/article/r1mxvyzz7e",
-      "checkedAt": "2026-12-29T20:45:54.398Z",
+      "title": "חזיז ורע\"מ",
+      "link": "https://www.ynet.co.il/news/article/yokra15006394",
+      "checkedAt": "2026-12-29T22:43:13.932Z",
       "stale": false
     },
     "https://www.ansa.it/sito/ansait_rss.xml": {
       "title": "È morto Marley, il cane cieco con il brevetto da soccorritore di Protezione civile",
       "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/morto-il-cane-cieco-con-il-brevetto-da-soccorritore-di-protezione-civile_50dd9e2e-ae40-4ade-801d-08289df6771b.html",
-      "checkedAt": "2026-12-29T20:45:55.363Z",
+      "checkedAt": "2026-12-29T22:43:14.986Z",
       "stale": false
     },
     "https://jamaica-gleaner.com/feed/rss.xml": {
       "title": "Peace under fire - US strike on Cuba raises fears for Caribbean stability amid division in CARICOM",
       "link": "http://jamaica-gleaner.com/article/news/20261229/peace-under-fire-us-strike-cuba-raises-fears-caribbean-stability-amid",
-      "checkedAt": "2026-12-29T20:45:54.671Z",
+      "checkedAt": "2026-12-29T22:43:14.134Z",
       "stale": false
     },
     "https://mainichi.jp/rss/etc/mainichi-flash.rss": {
-      "title": "読む政治:林前総務相、総裁選へ着々も　非主流派の期待背に対立軸示せるか",
-      "link": "https://mainichi.jp/articles/20261229/k00/00m/010/098000c",
-      "checkedAt": "2026-12-29T20:45:54.945Z",
+      "title": "ガザの死者計7.5万人に　イスラエル新首相就任後も被害やまず",
+      "link": "https://mainichi.jp/articles/20261230/k00/00m/030/004000c",
+      "checkedAt": "2026-12-29T22:43:14.152Z",
       "stale": false
     },
     "https://almamlakatv.com/rss.xml": {
-      "title": "رويترز: المكسيك مستعدة لمنح مسؤولين كوبيين اللجوء للمساعدة في حل الأزمة مع واشنطن",
-      "link": "https://almamlakatv.com/ar/news/%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83-%D9%85%D8%B3%D8%AA%D8%B9%D8%AF%D8%A9-%D9%84%D9%85%D9%86%D8%AD-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D9%83%D9%88%D8%A8%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%84%D8%AC%D9%88%D8%A1-%D9%84%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D9%81%D9%8A-%D8%AD%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D9%85%D8%B9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
-      "checkedAt": "2026-12-29T20:45:55.439Z",
+      "title": "طقس بارد وماطر الأربعاء واستقرار تدريجي للأجواء الأيام المقبلة",
+      "link": "https://almamlakatv.com/ar/news/%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%88%D9%85%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D8%AF%D8%B1%D9%8A%D8%AC%D9%8A-%D9%84%D9%84%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
+      "checkedAt": "2026-12-29T22:43:14.677Z",
       "stale": false
     },
     "https://egemen.kz/rss": {
       "title": "Қазақстанда күндіз өндірілген электр энергиясын кешке пайдалануға мүмкіндік беретін станса ашылды",
       "link": "https://egemen.kz/news/qazaqstanda-kundiz-ondirilgen-elektr-energiyasyn-keshke-paydalanuga-mumkindik-beretin-stansa-ashyldy",
-      "checkedAt": "2026-12-29T20:45:55.680Z",
+      "checkedAt": "2026-12-29T22:43:14.990Z",
       "stale": false
     },
     "https://www.standardmedia.co.ke/rss/headlines.php": {
-      "title": "Supreme Court stops eviction of billionaire Peter Munga's school from Del Monte land",
-      "link": "https://www.standardmedia.co.ke/article/2001565082/supreme-court-stops-eviction-of-billionaire-peter-munga-s-school-from-del-monte-land",
-      "checkedAt": "2026-12-29T20:45:55.195Z",
+      "title": "Showdown looms as IEBC is cleared to procure Sh14.3b election technology",
+      "link": "https://www.standardmedia.co.ke/article/2001565087/showdown-looms-as-iebc-is-cleared-to-procure-sh14-3b-election-technology",
+      "checkedAt": "2026-12-29T22:43:15.349Z",
       "stale": false
     },
     "https://bpa.org.ki/feed/": {
       "title": "“All Is Well”",
       "link": "https://bpa.org.ki/all-is-well/",
-      "checkedAt": "2026-12-29T20:45:55.969Z",
+      "checkedAt": "2026-12-29T22:43:15.596Z",
       "stale": false
     },
     "https://www.alraimedia.com/rssFeed/0": {
       "title": "القصّة الكاملة لحظر السعودية والأردن وبنوك مصرية دخول التطبيقات المصرفية بشريحة اتصالات خارجية",
       "link": "https://www.alraimedia.com/article/10887452/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AF%D8%AE%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%A8%D8%B4%D8%B1%D9%8A%D8%AD%D8%A9-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9",
-      "checkedAt": "2026-12-29T20:45:55.259Z",
+      "checkedAt": "2026-12-29T22:43:15.304Z",
       "stale": false
     },
     "https://kabar.kg/rss.xml": {
       "title": "Мамлекеттик ипотека: Бардык батирлер 4% менен берилет",
       "link": "https://kabar.kg/news/2027-zhyldan-tarta-bardyk-mamlekettik-ipotekalar-4-menen-berilet/",
-      "checkedAt": "2026-12-29T20:45:56.662Z",
+      "checkedAt": "2026-12-29T22:43:16.651Z",
       "stale": false
     },
     "https://laotiantimes.com/feed/": {
       "title": "ShipAny Records Strongest Annual Growth in 2026, Accelerates AI Adoption to Drive Future Development",
       "link": "https://laotiantimes.com/2026/12/29/shipany-records-strongest-annual-growth-in-2026-accelerates-ai-adoption-to-drive-future-development/",
-      "checkedAt": "2026-12-29T20:45:56.210Z",
+      "checkedAt": "2026-12-29T22:43:15.878Z",
       "stale": false
     },
     "https://www.lsm.lv/rss/": {
-      "title": "«Rīgas zeļļi» noskaņojas svarīgai spēlei basketbola Eirokausā – jāuzvar Spānijas klubs",
-      "link": "https://www.lsm.lv/raksts/sports/basketbols/29.12.2026-rigas-zelli-noskanojas-svarigai-spelei-basketbola-eirokausa-jauzvar-spanijas-klubs.a678023/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "checkedAt": "2026-12-29T20:45:56.246Z",
+      "title": "Lidmašīnas katastrofā Nigērijā gājis bojā ukraiņu pilots un vēl trīs cilvēki",
+      "link": "https://www.lsm.lv/raksts/zinas/arzemes/29.12.2026-lidmasinas-katastrofa-nigerija-gajis-boja-ukrainu-pilots-un-vel-tris-cilveki.a678034/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "checkedAt": "2026-12-29T22:43:15.792Z",
       "stale": false
     },
     "https://www.annahar.com/rss": {
-      "title": "المكسيك منفتحة على منح اللجوء لمسؤولين كوبيين لحل الأزمة مع أميركا",
-      "link": "https://www.annahar.com/international/379433/%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83-%D9%85%D9%86%D9%81%D8%AA%D8%AD%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D9%84%D8%AC%D9%88-%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D9%83%D9%88%D8%A8%D9%8A%D9%8A%D9%86-%D9%84%D8%AD%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D9%85%D8%B9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
-      "checkedAt": "2026-12-29T20:45:56.096Z",
+      "title": "بيسنت: الحرس الثوري الإيراني يستخدم طائرات مدنية لنقل أسلحة",
+      "link": "https://www.annahar.com/international/iran/379453/%D8%A8%D9%8A%D8%B3%D9%86%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D9%84%D9%86%D9%82%D9%84-%D8%A3%D8%B3%D9%84%D8%AD%D8%A9",
+      "checkedAt": "2026-12-29T22:43:16.134Z",
       "stale": false
     },
     "https://www.lestimes.com/?feed=rss2": {
       "title": "Chinese businessman loses trafficking case",
       "link": "https://lestimes.com/?p=92292",
-      "checkedAt": "2026-12-29T20:45:59.313Z",
+      "checkedAt": "2026-12-29T22:43:21.816Z",
       "stale": false
     },
     "https://liberianinvestigator.com/feed/": {
-      "title": "Maritime Authority Carries Out Every Audit Recommendation, Scores 100%",
-      "link": "https://liberianinvestigator.com/maritime-authority-gac-audit-score/",
-      "checkedAt": "2026-12-29T20:45:56.379Z",
+      "title": "Key Co-Accused in Howard-Taylor Cocaine Case Says He Is in Guinea, Ready to Surrender",
+      "link": "https://liberianinvestigator.com/kante-guinea-ready-to-surrender/",
+      "checkedAt": "2026-12-29T22:43:16.252Z",
       "stale": false
     },
     "https://www.libyaherald.com/feed/": {
       "title": "NOC Chairman Suleiman: production forecasts must be based on actual exportable volumes, fiscal prudence needed",
       "link": "https://libyaherald.com/2026/12/noc-chairman-suleiman-production-forecasts-must-be-based-on-actual-exportable-volumes-fiscal-prudence-needed/",
-      "checkedAt": "2026-12-29T20:45:57.244Z",
+      "checkedAt": "2026-12-29T22:43:17.662Z",
       "stale": false
     },
     "https://www.lie-zeit.li/feed/": {
       "title": "Pioneers Feldkirch verlieren in Innsbruck",
       "link": "https://www.lie-zeit.li/2026/12/pioneers-feldkirch-verlieren-in-innsbruck/",
-      "checkedAt": "2026-12-29T20:45:57.186Z",
+      "checkedAt": "2026-12-29T22:43:16.934Z",
       "stale": false
     },
     "https://www.lrt.lt/?rss": {
-      "title": "Vilniaus kalėjimo pareigūnė įtariama kyšininkavimu ir ryšiais su nuteistuoju",
-      "link": "https://www.lrt.lt/naujienos/lietuvoje/2/3159382/vilniaus-kalejimo-pareigune-itariama-kysininkavimu-ir-rysiais-su-nuteistuoju",
-      "checkedAt": "2026-12-29T20:45:56.126Z",
+      "title": "Astafjeva: bandymas sutvarkyti sistemą dar apkraunant šeimos gydytojus nėra teisingas",
+      "link": "https://www.lrt.lt/naujienos/sveikata/682/3159397/astafjeva-bandymas-sutvarkyti-sistema-dar-apkraunant-seimos-gydytojus-nera-teisingas",
+      "checkedAt": "2026-12-29T22:43:15.877Z",
       "stale": false
     },
     "https://www.wort.lu/rss": {
       "title": "Israelischer Minister: Gewalt bei Anti-Regierungs-Protesten „Terror“",
       "link": "https://www.wort.lu/international/israelischer-minister-gewalt-bei-anti-regierungs-protesten-terror/138006191.html",
-      "checkedAt": "2026-12-29T20:45:57.250Z",
+      "checkedAt": "2026-12-29T22:43:16.835Z",
       "stale": false
     },
     "https://www.lexpress.mg/feeds/posts/default?alt=rss": {
       "title": "ÉDUCATION - L’Exécutif exige des sanctions fermes",
       "link": "https://www.lexpress.mg/2026/12/education-lexecutif-exige-des-sanctions.html",
-      "checkedAt": "2026-12-29T20:45:57.113Z",
+      "checkedAt": "2026-12-29T22:43:16.659Z",
       "stale": false
     },
     "https://www.nyasatimes.com/feed/": {
       "title": "Malawi’s rights coalition wants a live Mutharika, not a stage-managed one: Media physical presence demanded",
       "link": "https://www.nyasatimes.com/malawis-rights-coalition-wants-a-live-mutharika-not-a-stage-managed-one/?utm_source=rss&utm_medium=rss&utm_campaign=malawis-rights-coalition-wants-a-live-mutharika-not-a-stage-managed-one",
-      "checkedAt": "2026-12-29T20:45:56.786Z",
+      "checkedAt": "2026-12-29T22:43:16.480Z",
       "stale": false
     },
     "https://www.bharian.com.my/feed": {
-      "title": "Mangsa banjir di Terengganu berkurangan kepada 3,312 orang",
-      "link": "https://www.bharian.com.my/berita/nasional/2026/12/1781366/mangsa-banjir-di-terengganu-berkurangan-kepada-3312-orang",
-      "checkedAt": "2026-12-29T20:45:56.689Z",
+      "title": "Pochettino dedah insiden Balogun ganggu momentum AS",
+      "link": "https://www.bharian.com.my/sukan/bola/2026/12/1781386/pochettino-dedah-insiden-balogun-ganggu-momentum",
+      "checkedAt": "2026-12-29T22:43:16.405Z",
       "stale": false
     },
     "https://psmnews.mv/feed": {
       "title": "ދިވެހިރާއްޖޭގެ އަޑަށް 64 އަހަރު ފުރުން ފާހަގަކޮށް، މުވައްޒަފުންގެ އަގުވަޒަންކޮށްފި",
       "link": "https://psmnews.mv/195825",
-      "checkedAt": "2026-12-29T20:45:56.792Z",
+      "checkedAt": "2026-12-29T22:43:16.517Z",
       "stale": false
     },
     "https://malijet.com/feed": {
       "title": "Une fille de 16 ans tue son père lors d’une dispute téléphonique",
       "link": "https://malijet.com/insolite-kabako/313484-une-fille-de-16-ans-tue-son-pere-lors-dune-dispute-telephon.html",
-      "checkedAt": "2026-12-29T20:45:58.177Z",
+      "checkedAt": "2026-12-29T22:43:18.469Z",
       "stale": false
     },
     "https://newsbook.com.mt/feed/": {
       "title": "Il-pagi tal-Gvern se jidħlu b’mod normali l-Erbgħa",
       "link": "https://newsbook.com.mt/il-pagi-tal-gvern-se-jidhlu-bmod-normali-l-erbgha/",
-      "checkedAt": "2026-12-29T20:45:57.184Z",
+      "checkedAt": "2026-12-29T22:43:17.146Z",
       "stale": false
     },
     "https://marshallislandsjournal.com/feed/": {
       "title": "Shorts are for prostitutes",
       "link": "https://marshallislandsjournal.com/shorts-are-for-prostitutes/",
-      "checkedAt": "2026-12-29T20:45:56.899Z",
+      "checkedAt": "2026-12-29T22:43:16.556Z",
       "stale": false
     },
     "https://www.alakhbar.info/latest/rss/": {
       "title": "إعادة تأهيل محطة تحلية مياه في غـزة بتمويل من الرباط الوطني",
       "link": "https://www.alakhbar.info/6b33e79507b13b00017d1368/",
-      "checkedAt": "2026-12-29T20:45:57.240Z",
+      "checkedAt": "2026-12-29T22:43:16.808Z",
       "stale": false
     },
     "https://newsmoris.com/feed/": {
       "title": "Police Hunt 36-Year-Old Guard and Rs 5 Million after Abandoned Van Found",
       "link": "https://newsmoris.com/police-hunt-36-year-old-guard-and-rs-5-million-after-abandoned-van-found/",
-      "checkedAt": "2026-12-29T20:45:58.730Z",
+      "checkedAt": "2026-12-29T22:43:18.386Z",
       "stale": false
     },
     "https://www.jornada.com.mx/rss/edicion.xml?v=1": {
       "title": "Editorial:     Trump: la impotencia del poder",
       "link": "https://www.jornada.com.mx/2026/12/29/opinion/002a1edi?partner=rss",
-      "checkedAt": "2026-12-29T20:45:57.492Z",
+      "checkedAt": "2026-12-29T22:43:17.053Z",
       "stale": false
     },
     "https://www.rnz.co.nz/rss/pacific_federated-states-of-micronesia.xml": {
       "title": "Micronesian leaders urge people-first approach to US-China rivalry",
       "link": "https://www.rnz.co.nz/news/pacific/2292218/micronesian-leaders-urge-people-first-approach-to-us-china-rivalry",
-      "checkedAt": "2026-12-29T20:45:57.392Z",
+      "checkedAt": "2026-12-29T22:43:16.996Z",
       "stale": false
     },
     "https://monacolife.net/feed/": {
       "title": "Inside the making of Emily in Paris in Monaco",
       "link": "https://monacolife.net/inside-the-making-of-emily-in-paris-in-monaco/",
-      "checkedAt": "2026-12-29T20:45:59.259Z",
+      "checkedAt": "2026-12-29T22:43:18.960Z",
       "stale": false
     },
     "https://ikon.mn/rss": {
       "title": "\"Загасан нүдэн камер, гүний усны дрон ашиглаж, осолдсон нэрвэгдэгчдийг уснаас эрэн хайж байна\"",
       "link": "https://ikon.mn/n/3smx",
-      "checkedAt": "2026-12-29T20:45:59.423Z",
+      "checkedAt": "2026-12-29T22:43:19.202Z",
       "stale": false
     },
     "https://www.vijesti.me/rss": {
-      "title": "Zašto ne možemo da stanemo nakon nekoliko zalogaja? Evo šta...",
-      "link": "https://www.vijesti.me/lifestyle/zdravlje/843543/zasto-ne-mozemo-da-stanemo-nakon-nekoliko-zalogaja-evo-sta-grickalice-rade-nasem-mozgu",
-      "checkedAt": "2026-12-29T20:45:57.833Z",
+      "title": "Mladost nadvisila Budućnost",
+      "link": "https://sport.vijesti.me/odbojka/843842/mladost-nadvisila-buducnost",
+      "checkedAt": "2026-12-29T22:43:17.351Z",
       "stale": false
     },
     "https://www.hespress.com/feed": {
-      "title": "\"جهة طنجة\" تشدد الرقابة على الهجرة",
-      "link": "https://www.hespress.com/%d8%ac%d9%87%d8%a9-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%b4%d8%af%d8%af-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-1863550.html",
-      "checkedAt": "2026-12-29T20:45:57.696Z",
+      "title": "روسيا تؤكد ضرورة الحوار مع أمريكا",
+      "link": "https://www.hespress.com/%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d8%aa%d8%a4%d9%83%d8%af-%d8%b6%d8%b1%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d9%88%d8%a7%d8%b1-%d9%85%d8%b9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-1863809.html",
+      "checkedAt": "2026-12-29T22:43:17.319Z",
       "stale": false
     },
     "https://clubofmozambique.com/feed/": {
       "title": "Chissano says Mozambique had no alternative to IMF and World Bank prescriptions",
       "link": "https://clubofmozambique.com/news/chissano-says-mozambique-had-no-alternative-to-imf-and-world-bank-prescriptions/",
-      "checkedAt": "2026-12-29T20:45:58.498Z",
+      "checkedAt": "2026-12-29T22:43:18.383Z",
       "stale": false
     },
     "https://english.dvb.no/feed": {
       "title": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election",
       "link": "https://english.dvb.no/thailands-supreme-court-suspends-25-senators-over-alleged-vote-rigging-in-2024-senate-election/",
-      "checkedAt": "2026-12-29T20:46:00.042Z",
+      "checkedAt": "2026-12-29T22:43:18.881Z",
       "stale": false
     },
     "https://www.observer24.com.na/feed/": {
       "title": "Swapo condemns US military intervention against Cuba",
       "link": "https://observer24.com.na/swapo-condemns-us-military-intervention-against-cuba/",
-      "checkedAt": "2026-12-29T20:46:01.773Z",
+      "checkedAt": "2026-12-29T22:43:19.967Z",
       "stale": false
     },
     "https://www.rnz.co.nz/rss/pacific_nauru.xml": {
       "title": "Nauru Airlines accused of concealing safety concerns amid calls to ground flights",
       "link": "https://www.rnz.co.nz/news/pacific/3259789/nauru-airlines-accused-of-concealing-safety-concerns-amid-calls-to-ground-flights",
-      "checkedAt": "2026-12-29T20:45:58.305Z",
+      "checkedAt": "2026-12-29T22:43:18.429Z",
       "stale": false
     },
     "https://www.onlinekhabar.com/feed": {
       "title": "विशेष अधिवेशन अन्त्यबारे संसद्‌मै विरोध",
       "link": "https://www.onlinekhabar.com/2026/12/2087103/protests-in-parliament-over-end-of-special-session",
-      "checkedAt": "2026-12-29T20:45:58.211Z",
+      "checkedAt": "2026-12-29T22:43:18.028Z",
       "stale": false
     },
     "https://feeds.nos.nl/nosnieuwsalgemeen": {
-      "title": "Beiroet probeert feestdagen te redden terwijl dagelijks leven door blokkades is platgelegd",
-      "link": "https://nos.nl/l/2645799",
-      "checkedAt": "2026-12-29T20:45:58.918Z",
+      "title": "Na drie ruimtewandelingen is koeling ruimtestation ISS hersteld",
+      "link": "https://nos.nl/l/2645807",
+      "checkedAt": "2026-12-29T22:43:18.721Z",
       "stale": false
     },
     "https://confidencial.digital/feed/": {
-      "title": "Asamblea aprueba reforma que subordina al Fomav a la “rectoría” del MTI",
-      "link": "https://confidencial.digital/noticias/asamblea-aprueba-reforma-que-subordina-al-fomav-a-la-rectoria-del-mti/",
-      "checkedAt": "2026-12-29T20:45:59.165Z",
+      "title": "Secretario general de la ONU pide proteger a los cubanos de las consecuencias de la escalada con EE.UU.",
+      "link": "https://confidencial.digital/mundo/secretario-general-de-la-onu-pide-proteger-a-los-cubanos-de-las-consecuencias-de-la-escalada-con-ee-uu/",
+      "checkedAt": "2026-12-29T22:43:18.967Z",
       "stale": false
     },
     "https://www.lesahel.org/feed/": {
-      "title": "Refondation et autorités coutimières : Le ministre de la Refondation appelle la chefferie traditionnelle à s’impliquer davantage dans la mise en œuvre du PRR",
-      "link": "https://www.lesahel.org/refondation-et-autorites-coutimieres-le-ministre-de-la-refondation-appelle-la-chefferie-traditionnelle-a-simpliquer-davantage-dans-la-mise-en-oeuvre-du-prr/",
-      "checkedAt": "2026-12-29T20:46:00.117Z",
+      "title": "Lutte contre le trafic illicite de stupéfiant : À Gaya et Gothèye, l’OCRTIS procède à des saisies majeures de stupéfiants",
+      "link": "https://www.lesahel.org/lutte-contre-le-trafic-illicite-de-stupefiant-a-gaya-et-gotheye-locrtis-procede-a-des-saisies-majeures-de-stupefiants/",
+      "checkedAt": "2026-12-29T22:43:22.548Z",
       "stale": false
     },
     "https://punchng.com/feed/": {
-      "title": "Japanese politician poses in bra to win young voters",
-      "link": "https://punchng.com/japanese-politician-poses-in-bra-to-win-young-voters/?utm_source=rss.punchng.com&utm_medium=web",
-      "checkedAt": "2026-12-29T20:46:00.784Z",
+      "title": "Arsenal boosted as Man City, Brighton drop points in EPL draws",
+      "link": "https://punchng.com/arsenal-boosted-as-man-city-brighton-drop-points-in-epl-draws/?utm_source=rss.punchng.com&utm_medium=web",
+      "checkedAt": "2026-12-29T22:43:20.007Z",
       "stale": false
     },
     "https://mia.mk/feed/": {
-      "title": "Шошкиќ за Тајмс: Можно е Русија да се приклучи во истрагата за експлозиите во Барич",
-      "link": "https://mia.mk/story/%D1%88%D0%BE%D1%88%D0%BA%D0%B8%D1%9C-%D0%B7%D0%B0-%D1%82%D0%B0%D1%98%D0%BC%D1%81-%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%B5-%D1%80%D1%83%D1%81%D0%B8%D1%98%D0%B0-%D0%B4%D0%B0-%D1%81%D0%B5-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%B8-%D0%B2%D0%BE-%D0%B8%D1%81%D1%82%D1%80%D0%B0%D0%B3%D0%B0%D1%82%D0%B0-%D0%B7%D0%B0-%D0%B5%D0%BA%D1%81%D0%BF%D0%BB%D0%BE%D0%B7%D0%B8%D0%B8%D1%82%D0%B5-%D0%B2%D0%BE-%D0%B1%D0%B0%D1%80%D0%B8%D1%87",
-      "checkedAt": "2026-12-29T20:46:00.913Z",
+      "title": "Вонредната седница на Советот за безбедност на ОН за Куба заврши без да се донесе одлука",
+      "link": "https://mia.mk/story/%D0%B2%D0%BE%D0%BD%D1%80%D0%B5%D0%B4%D0%BD%D0%B0%D1%82%D0%B0-%D1%81%D0%B5%D0%B4%D0%BD%D0%B8%D1%86%D0%B0-%D0%BD%D0%B0-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%BE%D1%82-%D0%B7%D0%B0-%D0%B1%D0%B5%D0%B7%D0%B1%D0%B5%D0%B4%D0%BD%D0%BE%D1%81%D1%82-%D0%BD%D0%B0-%D0%BE%D0%BD-%D0%B7%D0%B0-%D0%BA%D1%83%D0%B1%D0%B0-%D0%B7%D0%B0%D0%B2%D1%80%D1%88%D0%B8-%D0%B1%D0%B5%D0%B7-%D0%B4%D0%B0-%D1%81%D0%B5-%D0%B4%D0%BE%D0%BD%D0%B5%D1%81%D0%B5-%D0%BE%D0%B4%D0%BB%D1%83%D0%BA%D0%B0Jow",
+      "checkedAt": "2026-12-29T22:43:20.234Z",
       "stale": false
     },
     "https://www.vg.no/rss/feed/": {
-      "title": "Sørloth rammet av sykdom – comebacket forsinket",
-      "link": "https://www.vg.no/sport/i/z0rqqb/soerloth-rammet-av-sykdom-comebacket-forsinket?utm_medium=rss",
-      "checkedAt": "2026-12-29T20:46:02.361Z",
+      "title": "Everton rystet Manchester City: Kledde av Haaland",
+      "link": "https://www.vg.no/sport/i/aGWVX2/haaland-scoret-ikke-i-sin-kamp-nummer-150-i-premier-league?utm_medium=rss",
+      "checkedAt": "2026-12-29T22:43:20.489Z",
       "stale": false
     },
     "https://www.omanobserver.om/rssFeed/0": {
       "title": "Call to ease border tensions between Sudan and Ethiopia",
       "link": "https://www.omanobserver.om/article/1201826/oman/call-to-ease-border-tensions-between-sudan-and-ethiopia",
-      "checkedAt": "2026-12-29T20:46:01.153Z",
+      "checkedAt": "2026-12-29T22:43:20.042Z",
       "stale": false
     },
     "https://www.dawn.com/feeds/home": {
       "title": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
       "link": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
-      "checkedAt": "2026-12-29T20:46:00.165Z",
+      "checkedAt": "2026-12-29T22:43:19.695Z",
       "stale": false
     },
     "https://islandtimes.org/feed/": {
       "title": "Palau-Japan joint postage stamps feature popular anime film Peleliu: Guernica of Paradise",
       "link": "https://islandtimes.org/palau-japan-joint-postage-stamps-feature-popular-anime-film-peleliu-guernica-of-paradise/",
-      "checkedAt": "2026-12-29T20:46:00.219Z",
+      "checkedAt": "2026-12-29T22:43:19.660Z",
       "stale": false
     },
     "https://www.tvn-2.com/rss/": {
       "title": "Panamá insta a EEUU y Cuba a retomar el diálogo; alerta sobre consecuencias económicas y humanitarias",
       "link": "https://www.tvn-2.com/nacionales/ataque-eeuu-cuba-panama-pide-derecho-internacional-riesgos-humanitarios-comerciales_1_2277388.html",
-      "checkedAt": "2026-12-29T20:46:00.376Z",
+      "checkedAt": "2026-12-29T22:43:19.873Z",
       "stale": false
     },
     "https://www.postcourier.com.pg/feed/": {
       "title": "END THE CRYING",
       "link": "https://www.postcourier.com.pg/end-the-crying/",
-      "checkedAt": "2026-12-29T20:46:00.876Z",
+      "checkedAt": "2026-12-29T22:43:20.327Z",
       "stale": false
     },
     "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Akhomach: “Braulio confía en mí y he de devolverle esa confianza”",
-      "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/29/akhomach-braulio-confia-en-mi-y-he-de-devolverle-esa-confianza/",
-      "checkedAt": "2026-12-29T20:46:01.206Z",
+      "title": "TSJE: joven denuncia trabas para actualizar su domicilio y que le objetaron su short",
+      "link": "https://www.abc.com.py/politica/2026/12/29/tsje-joven-denuncia-trabas-para-actualizar-su-domicilio-y-que-le-objetaron-su-short/",
+      "checkedAt": "2026-12-29T22:43:20.364Z",
       "stale": false
     },
     "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml": {
       "title": "Estados Unidos ataca Cuba: ¿Qué países apoyan y cuáles condenan la ofensiva? Entérate en este mapa interactivo",
       "link": "https://elcomercio.pe/ecdata/estados-unidos-cuba-mapa-interactivo-que-paises-condenan-respaldan-o-piden-desescalada-tras-el-ataque-de-estados-unidos-a-cuba-y-cual-es-la-postura-del-peru-noticia/",
-      "checkedAt": "2026-12-29T20:46:00.986Z",
+      "checkedAt": "2026-12-29T22:43:20.478Z",
       "stale": false
     },
     "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.htm": {
       "title": "Rada Bezpieczeństwa ONZ obradowała o amerykańskim ataku na Kubę. Potępili, ale nic ponadto",
       "link": "https://wyborcza.pl/7,75399,33197662,rada-bezpieczenstwa-onz-obradowala-o-amerykanskim-ataku-na-kube.html",
-      "checkedAt": "2026-12-29T20:46:03.693Z",
+      "checkedAt": "2026-12-29T22:43:23.647Z",
       "stale": false
     },
     "https://feeds.feedburner.com/PublicoRSS": {
-      "title": "Acampada do Porto quer ficar na Praça D. João I até 31 de Janeiro e câmara adia obras",
-      "link": "https://www.publico.pt/2026/12/29/sociedade/noticia/acampada-porto-quer-ficar-praca-d-joao-i-ate-31-janeiro-camara-adia-obras-2199758",
-      "checkedAt": "2026-12-29T20:46:01.032Z",
+      "title": "A “geringonça” espanhola",
+      "link": "https://www.publico.pt/2026/12/29/opiniao/editorial/geringonca-espanhola-2199751",
+      "checkedAt": "2026-12-29T22:43:20.401Z",
       "stale": false
     },
     "https://www.yna.co.kr/rss/news.xml": {
-      "title": "전북 출근길 영하권 강추위…낮 최고 4∼7도",
-      "link": "https://www.yna.co.kr/view/AKR20261230007200055",
-      "checkedAt": "2026-12-29T20:46:02.323Z",
+      "title": "영동서 음주운전 차량이 변압기 들이받아…일대 정전",
+      "link": "https://www.yna.co.kr/view/AKR20261230016700064",
+      "checkedAt": "2026-12-29T22:43:21.652Z",
       "stale": false
     },
     "https://www.zdg.md/feed/": {
       "title": "Alertă de minare la Aeroportul Internațional „Eugen Doga” – Chișinău",
       "link": "https://www.zdg.md/stiri/1-alerta-de-minare-la-aeroportul-international-eugen-doga-chisinau/",
-      "checkedAt": "2026-12-29T20:46:02.094Z",
+      "checkedAt": "2026-12-29T22:43:21.124Z",
       "stale": false
     },
     "https://www.digi24.ro/rss": {
-      "title": "SUA, izolate la ONU după atacul asupra Cubei. Franța și Marea Britanie se distanțează de Washington",
-      "link": "https://www.digi24.ro/stiri/externe/sua-izolate-la-onu-dupa-atacul-asupra-cubei-franta-si-marea-britanie-se-distanteaza-de-washington-4099483",
-      "checkedAt": "2026-12-29T20:46:03.782Z",
+      "title": "JD Vance nu a participat în mod semnificativ la planurile de atacare a Cubei, dezvăluie presa americană",
+      "link": "https://www.digi24.ro/stiri/externe/jd-vance-nu-a-participat-in-mod-semnificativ-la-planurile-de-atacare-a-cubei-dezvaluie-presa-americana-4099557",
+      "checkedAt": "2026-12-29T22:43:22.460Z",
       "stale": false
     },
     "https://www.interfax.ru/rss.asp": {
-      "title": "Еще в четырех российских аэропортах введены временные ограничения",
-      "link": "https://www.interfax.ru/russia/1139683",
-      "checkedAt": "2026-12-29T20:46:04.679Z",
+      "title": "Временные ограничения сняты в семи аэропортах Поволжья",
+      "link": "https://www.interfax.ru/russia/1139689",
+      "checkedAt": "2026-12-29T22:43:24.610Z",
       "stale": false
     },
     "https://ktpress.rw/feed/": {
       "title": "Cristiano Ronaldo’s Greatest Wish and the Promise for Rwanda’s Next Generation",
       "link": "https://www.ktpress.rw/2026/12/cristiano-ronaldos-greatest-wish-and-the-promise-for-rwandas-next-generation/",
-      "checkedAt": "2026-12-29T20:46:05.222Z",
+      "checkedAt": "2026-12-29T22:43:25.305Z",
       "stale": false
     },
     "https://zizonline.com/feed/": {
       "title": "Abhijith Srinivasan and Greyson Burrell Represent St. Kitts and Nevis at International Youth Sailing Regatta in Miami",
       "link": "https://zizonline.com/abhijith-srinivasan-and-greyson-burrell-represent-st-kitts-and-nevis-at-international-youth-sailing-regatta-in-miami/",
-      "checkedAt": "2026-12-29T20:46:03.458Z",
+      "checkedAt": "2026-12-29T22:43:22.832Z",
       "stale": false
     },
     "https://stluciatimes.com/feed/": {
-      "title": "Saint Lucia records tumble in 2026",
-      "link": "https://stluciatimes.com/187090/2026/12/saint-lucia-records-tumble-in-2026/",
-      "checkedAt": "2026-12-29T20:46:02.936Z",
+      "title": "Saint Lucian students face one-day delay in Cuba evacuation",
+      "link": "https://stluciatimes.com/187094/2026/12/saint-lucian-students-face-one-day-delay-in-cuba-evacuation/",
+      "checkedAt": "2026-12-29T22:43:22.329Z",
       "stale": false
     },
     "https://www.iwnsvg.com/feed/": {
-      "title": "Defence counsel suggests registry for sex offenders",
-      "link": "https://www.iwnsvg.com/2026/12/29/defence-counsel-urges-state-to-consider-sex-offenders-registry/",
-      "checkedAt": "2026-12-29T20:46:03.556Z",
+      "title": "Cane Garden man charged with manslaughter in Sion Hill death",
+      "link": "https://www.iwnsvg.com/2026/12/29/cane-garden-man-charged-with-manslaughter-in-sion-hill-death/",
+      "checkedAt": "2026-12-29T22:43:22.882Z",
       "stale": false
     },
     "https://talamua.com/?feed=rss2": {
       "title": "CHRISTMAS MESSAGE FROM HIS HIGHNESS THE HEAD OF STATE",
       "link": "https://talamua.com/?p=63711",
-      "checkedAt": "2026-12-29T20:46:03.288Z",
+      "checkedAt": "2026-12-29T22:43:25.688Z",
       "stale": false
     },
     "https://www.libertas.sm/feed/": {
       "title": "Un anno di Governo, dieci Segreterie al lavoro: il 2027 sarà l’anno delle riforme da realizzare",
       "link": "https://www.libertas.sm/un-anno-di-governo-dieci-segreterie-al-lavoro-il-2027-sara-lanno-delle-riforme-da-realizzare/",
-      "checkedAt": "2026-12-29T20:46:03.767Z",
+      "checkedAt": "2026-12-29T22:43:23.121Z",
       "stale": false
     },
     "https://www.telanon.info/feed/": {
       "title": "As Parcerias Económicas Globais em Expansão da Índia: Oportunidades de Crescimento e Prosperidade Partilhada",
       "link": "https://www.telanon.info/economia/2026/12/29/55391/as-parcerias-economicas-globais-em-expansao-da-india-oportunidades-de-crescimento-e-prosperidade-partilhada/",
-      "checkedAt": "2026-12-29T20:46:04.646Z",
+      "checkedAt": "2026-12-29T22:43:23.868Z",
       "stale": false
     },
     "https://www.okaz.com.sa/rssFeed/0": {
       "title": "رئيس ديوان المظالم: إستراتيجية تطوير المرفق العدلي تؤسس لمرحلةٍ جديدةٍ من التطوير القضائي",
       "link": "https://www.okaz.com.sa/local/saudi-arabia/2283356",
-      "checkedAt": "2026-12-29T20:46:03.223Z",
+      "checkedAt": "2026-12-29T22:43:23.205Z",
       "stale": false
     },
     "https://lesoleil.sn/feed/": {
-      "title": "Polygamie à bord (Le billet de Samba Oumar FALL)",
-      "link": "https://lesoleil.sn/le-decodeur/billet/polygamie-a-bord-le-billet-de-samba-oumar-fall/",
-      "checkedAt": "2026-12-29T20:46:04.364Z",
+      "title": "Sans Nobel Mendy, Hull City coule à domicile et concède sa première défaite",
+      "link": "https://lesoleil.sn/actualites/sports/sans-nobel-mendy-hull-city-coule-a-domicile-et-concede-sa-premiere-defaite/",
+      "checkedAt": "2026-12-29T22:43:24.228Z",
       "stale": false
     },
     "https://www.politika.rs/rss/": {
-      "title": "Гробари послали оштру поруку Студентској листи и Марини Петровић Јилих",
-      "link": "https://www.politika.rs/scc/clanak/815556/grobari-poslali-ostru-poruku-studentskoj-listi-i-marini-petrovic-jilih",
-      "checkedAt": "2026-12-29T20:46:04.098Z",
+      "title": "Варшава чека одлуку Вашингтона о сталној америчкој бази",
+      "link": "https://www.politika.rs/scc/clanak/815587/varsava-ceka-odluku-vasingtona-o-stalnoj-americkoj-bazi",
+      "checkedAt": "2026-12-29T22:43:23.463Z",
       "stale": false
     },
     "https://tourism.gov.sc/?feed=rss2": {
       "title": "Seychelles and the People’s Republic of China to Boost Tourism and Cultural Cooperation in 2027 following Ministerial Visit",
       "link": "https://tourism.gov.sc/?p=9528",
-      "checkedAt": "2026-12-29T20:46:04.816Z",
+      "checkedAt": "2026-12-29T22:43:24.195Z",
       "stale": false
     },
     "https://sierraloaded.sl/feed/": {
-      "title": "Chinese Ambassador Visits Kori Chiefdom in Moyamba",
-      "link": "https://sierraloaded.sl/news/chinese-ambassador-yong-visit-taiama-kori/",
-      "checkedAt": "2026-12-29T20:46:04.463Z",
+      "title": "EPA Dismantles Eight Illegal Mining Dredges Along Moa River",
+      "link": "https://sierraloaded.sl/news/epa-dismantles-illegal-dredges/",
+      "checkedAt": "2026-12-29T22:43:23.913Z",
       "stale": false
     },
     "https://www.straitstimes.com/news/singapore/rss.xml": {
-      "title": "From building new ties to seeing things differently: What young S’poreans took away from this leadership programme",
-      "link": "https://www.straitstimes.com/singapore/new-perspectives-connections-our-singapore-leadership-programme-national-youth-council",
-      "checkedAt": "2026-12-29T20:46:04.460Z",
+      "title": "Beyond policies, Singapore’s marriage and parenthood reset faces a harder task ahead",
+      "link": "https://www.straitstimes.com/singapore/beyond-policies-singapores-marriage-and-parenthood-reset-faces-a-harder-task-ahead",
+      "checkedAt": "2026-12-29T22:43:23.887Z",
       "stale": false
     },
     "https://spravy.rtvs.sk/feed/": {
       "title": "Úrad vlády SR sa stal terčom kybernetického útoku",
       "link": "https://spravy.stvr.sk/2026/12/urad-vlady-sr-sa-stal-tercom-kybernetickeho-utoku/",
-      "checkedAt": "2026-12-29T20:46:08.145Z",
+      "checkedAt": "2026-12-29T22:43:27.461Z",
       "stale": false
     },
     "https://img.rtvslo.si/feeds/00.xml": {
-      "title": "Anthony Davis naj bi se iz Washingtona preselil v Golden State",
-      "link": "https://www.rtvslo.si/sport/kosarka/liga-nba/anthony-davis-naj-bi-se-iz-washingtona-preselil-v-golden-state/804675",
-      "checkedAt": "2026-12-29T20:46:05.694Z",
+      "title": "Gorščak: Še vedno niso povedali, kaj moramo dokazati. Smo v primežu države.",
+      "link": "https://www.rtvslo.si/slovenija/gorscak-se-vedno-niso-povedali-kaj-moramo-dokazati-smo-v-primezu-drzave/804678",
+      "checkedAt": "2026-12-29T22:43:24.612Z",
       "stale": false
     },
     "https://www.sibconline.com.sb/feed/": {
       "title": "MEHRD Processes First School Grant Payments as Free Education Policy Implementation Gains Momentum",
       "link": "https://www.sibconline.com.sb/mehrd-processes-first-school-grant-payments-as-free-education-policy-implementation-gains-momentum/",
-      "checkedAt": "2026-12-29T20:46:06.407Z",
+      "checkedAt": "2026-12-29T22:43:25.199Z",
       "stale": false
     },
     "https://shabellemedia.com/feed/": {
       "title": "Somalia, China Discuss Expanded Cooperation as Beijing Eases Visa Services for Somalis",
       "link": "https://shabellemedia.com/somalia-china-discuss-expanded-cooperation-as-beijing-eases-visa-services-for-somalis/",
-      "checkedAt": "2026-12-29T20:46:05.537Z",
+      "checkedAt": "2026-12-29T22:43:27.244Z",
       "stale": false
     },
     "https://www.dailymaverick.co.za/dmrss/": {
       "title": "FOLLOW THE MONEY: Clutching at cobalt – Economic undercurrents of Trump’s attack on Cuba",
       "link": "https://www.dailymaverick.co.za/article/2026-12-29-clutching-at-cobalt-economic-undercurrents-of-trumps-attack-on-cuba/",
-      "checkedAt": "2026-12-29T20:46:05.478Z",
+      "checkedAt": "2026-12-29T22:43:24.591Z",
       "stale": false
     },
     "https://www.radiotamazuj.org/en/feed": {
-      "title": "Op-Ed| Ending assistance without accountability in South Sudan",
-      "link": "https://www.radiotamazuj.org/en/news/article/op-ed-ending-assistance-without-accountability-in-south-sudan",
-      "checkedAt": "2026-12-29T20:46:07.345Z",
+      "title": "Two Warrap voter centres withhold forms over unpaid wages",
+      "link": "https://www.radiotamazuj.org/en/news/article/two-warrap-voter-centres-withhold-forms-over-unpaid-wages",
+      "checkedAt": "2026-12-29T22:43:26.506Z",
       "stale": false
     },
     "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada": {
       "title": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
       "link": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-      "checkedAt": "2026-12-29T20:46:05.804Z",
+      "checkedAt": "2026-12-29T22:43:26.590Z",
       "stale": false
     },
     "https://www.newswire.lk/feed/": {
-      "title": "Rare sight as two wild elephants clash in the middle of a road in Sri Lanka (Video)",
-      "link": "https://www.newswire.lk/2026/12/30/rare-sight-as-two-wild-elephants-clash-in-the-middle-of-a-road-in-sri-lanka-video/",
-      "checkedAt": "2026-12-29T20:46:05.901Z",
+      "title": "Former England cricketer could face sexual assault and drink-spiking charges",
+      "link": "https://www.newswire.lk/2026/12/30/former-england-cricketer-could-face-sexual-assault-and-drink-spiking-charges/",
+      "checkedAt": "2026-12-29T22:43:25.450Z",
       "stale": false
     },
     "https://www.altaghyeer.info/ar/feed/": {
       "title": "السودان.. حرب دولية ببيادق وطنية",
       "link": "https://www.altaghyeer.info/ar/2026/12/29/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%ad%d8%b1%d8%a8-%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%a8%d8%a8%d9%8a%d8%a7%d8%af%d9%82-%d9%88%d8%b7%d9%86%d9%8a%d8%a9/",
-      "checkedAt": "2026-12-29T20:46:06.155Z",
+      "checkedAt": "2026-12-29T22:43:26.496Z",
       "stale": false
     },
     "https://www.dwtonline.com/feed/": {
       "title": "Trio op heterdaad betrapt tijdens diefstal",
       "link": "https://dwtonline.com/trio-op-heterdaad-betrapt-tijdens-diefstal/",
       "checkedAt": "2026-12-29T20:46:10.129Z",
-      "stale": false
+      "stale": true
     },
     "https://api.sr.se/api/rss/program/83": {
-      "title": "Det här är Monroedoktrinen",
-      "link": "https://www.sverigesradio.se/artikel/9373186",
-      "checkedAt": "2026-12-29T20:46:06.770Z",
+      "title": "Så blir snöläget på populära skidorterna",
+      "link": "https://www.sverigesradio.se/artikel/9373234",
+      "checkedAt": "2026-12-29T22:43:26.426Z",
       "stale": false
     },
     "https://www.srf.ch/news/bnf/rss/1646": {
-      "title": "Russische Rakete über Finnland – Warum sich Putin bei Finnland entschuldigt – und zugleich droht",
-      "link": "https://www.srf.ch/news/international/russische-rakete-ueber-finnland-warum-sich-putin-bei-finnland-entschuldigt-und-zugleich-droht",
-      "checkedAt": "2026-12-29T20:46:06.456Z",
+      "title": "Konflikt zwischen USA und Kuba – Hunderte demonstrieren in Lausanne und Bern gegen US-Angriff",
+      "link": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-hunderte-demonstrieren-in-lausanne-und-bern-gegen-us-angriff",
+      "checkedAt": "2026-12-29T22:43:25.644Z",
       "stale": false
     },
     "https://www.syria.tv/rss.xml": {
-      "title": "المركزي السوري يكشف تفاصيل سحب العملة القديمة ويعلن عن فئة نقدية جديدة",
-      "link": "https://www.syria.tv/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D9%88%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D9%81%D8%A6%D8%A9-%D9%86%D9%82%D8%AF%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-      "checkedAt": "2026-12-29T20:46:09.198Z",
+      "title": "إنقاذ شخصين سوريين من الغرق أثناء عبور النهر الكبير في لبنان",
+      "link": "https://www.syria.tv/%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%B4%D8%AE%D8%B5%D9%8A%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D8%B1%D9%82-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D9%84%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+      "checkedAt": "2026-12-29T22:43:27.309Z",
       "stale": false
     },
     "https://khovar.tj/feed/": {
       "title": "Имрӯз иҷлосияи ҳаштуми Маҷлиси вакилони халқи шаҳри Душанбе, даъвати ҳафтум доир шуд",
       "link": "https://khovar.tj/2026/12/imr-z-i-losiyai-ashtumi-ma-lisi-vakiloni-hal-i-sha-ri-dushanbe-davati-aftum-doir-shud/",
-      "checkedAt": "2026-12-29T20:46:07.619Z",
+      "checkedAt": "2026-12-29T22:43:27.511Z",
       "stale": false
     },
     "https://www.khaosod.co.th/feed": {
-      "title": "สกู๊ปบันเทิง – ปิดตำนาน‘ข่าวสด’หนังสือพิมพ์ ‘คนบันเทิง’สงกำลังใจลุยออนไลน์",
-      "link": "https://www.khaosod.co.th/entertainment/news_10516664",
-      "checkedAt": "2026-12-29T20:46:06.708Z",
+      "title": "แมนฯ ซิตี้ บุกเจ๊า เอฟเวอร์ตัน ไร้สกอร์ – ลีดส์ ไล่ถล่ม ฮัลล์ ซิตี้ ขาดลอย",
+      "link": "https://www.khaosod.co.th/sports/news_10517167",
+      "checkedAt": "2026-12-29T22:43:26.490Z",
       "stale": false
     },
     "https://rttlep.tl/feed/": {
       "title": "Timor-Leste e província de Hunan assinam acordo para fortalecer setor geológico e formação técnica",
       "link": "https://rttlep.tl/timor-leste-e-provincia-de-hunan-assinam-acordo-para-fortalecer-setor-geologico-e-formacao-tecnica/",
-      "checkedAt": "2026-12-29T20:46:10.852Z",
+      "checkedAt": "2026-12-29T22:43:31.258Z",
       "stale": false
     },
     "https://www.icilome.com/feed/": {
       "title": "Déclaration de l´ANC pour une mobilisation: un document de travail encore vague, à préciser avec toute l´opposition",
       "link": "https://icilome.com/2026/12/declaration-de-lanc-pour-une-mobilisation-un-document-de-travail-encore-vague-a-preciser-avec-toute-lopposition/",
-      "checkedAt": "2026-12-29T20:46:08.742Z",
+      "checkedAt": "2026-12-29T22:43:28.895Z",
       "stale": false
     },
     "https://talanoaotonga.to/feed/": {
       "title": "Inflation climbs over 15% as local prices increase 20%",
       "link": "https://talanoaotonga.to/inflation-climbs-over-15-as-local-prices-increase-20/",
-      "checkedAt": "2026-12-29T20:46:07.436Z",
+      "checkedAt": "2026-12-29T22:43:27.007Z",
       "stale": false
     },
     "https://ttt.live/feed/": {
       "title": "Hazardous Sea Alert Keeps Beachgoers On Shore In Tobago",
       "link": "https://www.ttt.live/hazardous-sea-alert-keeps-beachgoers-on-shore-in-tobago/?utm_source=rss&utm_medium=rss&utm_campaign=hazardous-sea-alert-keeps-beachgoers-on-shore-in-tobago",
       "checkedAt": "2026-12-29T20:46:13.001Z",
-      "stale": false
+      "stale": true
     },
     "https://www.mosaiquefm.net/ar/rss": {
-      "title": "المصادقة على 22 عملية استثمار في القطاع الفلاحي والصيد البحري",
-      "link": "https://www.mosaiquefm.net/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%A7%D9%84-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%AA%D9%88%D9%86%D8%B3/1541992/%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D9%82%D8%A9-%D8%B9%D9%84%D9%89-22-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%AD%D9%8A-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D8%AF-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A",
-      "checkedAt": "2026-12-29T20:46:07.052Z",
+      "title": "ترامب: الانقسام الداخلي في أمريكا يمنح إيران أملا",
+      "link": "https://www.mosaiquefm.net/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/1541996/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-%D9%81%D9%8A-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D9%8A%D9%85%D9%86%D8%AD-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D9%85%D9%84%D8%A7",
+      "checkedAt": "2026-12-29T22:43:26.800Z",
       "stale": false
     },
     "https://www.hurriyet.com.tr/rss/anasayfa": {
       "title": "Emirden darbeye 32 dakika: ABD Küba’ya anbean işte böyle saldırdı",
       "link": "https://www.hurriyet.com.tr/dunya/emirden-darbeye-32-dakika-abd-kubaya-anbean-iste-boyle-saldirdi-43430327",
-      "checkedAt": "2026-12-29T20:46:08.172Z",
+      "checkedAt": "2026-12-29T22:43:27.899Z",
       "stale": false
     },
     "https://www.atavatan-turkmenistan.com/feed/": {
       "title": "Türkmenistanyň Prezidenti Aşgabat şäheriniň prokurorynyň orunbasaryny wezipesinden boşatdy",
       "link": "https://atavatan-turkmenistan.com/turkmenistanyn-prezidenti-asgabat-saherinin-prokurorynyn-orunbasaryny-wezipesinden-bosatdy/",
-      "checkedAt": "2026-12-29T20:46:12.936Z",
+      "checkedAt": "2026-12-29T22:43:33.313Z",
       "stale": false
     },
     "https://www.rnz.co.nz/rss/pacific_tuvalu.xml": {
       "title": "Tuvalu faces fossil fuel dilemma in management of its national investment fund",
       "link": "https://www.rnz.co.nz/news/pacific/2237267/tuvalu-faces-fossil-fuel-dilemma-in-management-of-its-national-investment-fund",
-      "checkedAt": "2026-12-29T20:46:08.577Z",
+      "checkedAt": "2026-12-29T22:43:28.635Z",
       "stale": false
     },
     "https://nilepost.co.ug/feed/": {
       "stale": true
     },
     "https://www.ukrinform.ua/rss/block-lastnews": {
-      "title": "Російська армія зазнає масштабних втрат на Донеччині - перехоплення ГУР",
-      "link": "https://www.ukrinform.ua/rubric-ato/4200071-rosijska-armia-zaznae-masstabnih-vtrat-na-doneccini-perehoplenna-gur.html",
-      "checkedAt": "2026-12-29T20:46:09.838Z",
+      "title": "У двох районах столиці зафіксовані наслідки ракетної атаки - Кличко",
+      "link": "https://www.ukrinform.ua/rubric-regions/4200131-u-dvoh-rajonah-stolici-zafiksovani-naslidki-raketnoi-ataki-klicko.html",
+      "checkedAt": "2026-12-29T22:43:29.366Z",
       "stale": false
     },
     "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Cuba rejects US threats and has 'absolutely no fear of them', UN ambassador says",
-      "link": "https://www.thenationalnews.com/news/us/2026/12/29/cuba-rejects-us-threats-and-has-absolutely-no-fear-of-them-un-ambassador-says/",
-      "checkedAt": "2026-12-29T20:46:08.643Z",
+      "title": "Iraqi PM meets Kataib Hezbollah chief in bid to defuse stand-off with government",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/29/iraqi-pm-meets-kataib-hezbollah-chief-in-bid-to-defuse-stand-off-with-government/",
+      "checkedAt": "2026-12-29T22:43:28.971Z",
       "stale": false
     },
     "https://habarileo.co.tz/feed/": {
       "title": "Makonda atoa somo la maisha kwa watoto",
       "link": "https://habarileo.co.tz/makonda-atoa-somo-la-maisha-kwa-watoto/?utm_source=rss&utm_medium=rss&utm_campaign=makonda-atoa-somo-la-maisha-kwa-watoto",
-      "checkedAt": "2026-12-29T20:46:11.610Z",
+      "checkedAt": "2026-12-29T22:43:31.823Z",
       "stale": false
     },
     "https://www.elobservador.com.uy/rss/pages/home.xml": {
-      "title": "UTE: la tarifa de Consumo Básico Residencial aumentará casi 11% desde enero",
-      "link": "https://www.elobservador.com.uy/economia-y-empresas/ute-la-tarifa-consumo-basico-residencial-aumentara-casi-11-enero-n6068605",
-      "checkedAt": "2026-12-29T20:46:09.552Z",
+      "title": "Cientos de personas se manifiestan frente a la Embajada de Estados Unidos en Montevideo en apoyo a Cuba",
+      "link": "https://www.elobservador.com.uy/nacional/cientos-personas-se-manifiestan-frente-la-embajada-estados-unidos-montevideo-apoyo-cuba-n6068639",
+      "checkedAt": "2026-12-29T22:43:30.890Z",
       "stale": false
     },
     "https://kun.uz/news/rss": {
       "title": "Prezident Toşkent şahrini rivojlantiriş böyiça vazifalarni belgiladi",
       "link": "https://kun.uz/news/2026/12/29/prezident-toshkent-shahrini-rivojlantirish-boyicha-vazifalarni-belgiladi-67027",
-      "checkedAt": "2026-12-29T20:46:09.812Z",
+      "checkedAt": "2026-12-29T22:43:29.664Z",
       "stale": false
     },
     "https://vbtc.vu/feed/": {
       "title": "Disease Cases Drop in Sanma",
       "link": "https://vbtc.vu/disease-cases-drop-in-sanma/?utm_source=rss&utm_medium=rss&utm_campaign=disease-cases-drop-in-sanma",
-      "checkedAt": "2026-12-29T20:46:09.757Z",
+      "checkedAt": "2026-12-29T22:43:29.880Z",
       "stale": false
     },
     "https://www.elnacional.com/feed/": {
-      "title": "¿Qué le espera ahora a Cuba tras el ataque de EE UU?",
-      "link": "https://www.elnacional.com/2026/12/que-le-espera-ahora-a-cuba-tras-el-ataque-de-ee-uu/",
-      "checkedAt": "2026-12-29T20:46:10.065Z",
+      "title": "Trump busca respaldo regional tras ofensiva estadounidense contra Cuba con una cumbre en Mar-a-Lago",
+      "link": "https://www.elnacional.com/2026/12/trump-busca-respaldo-regional-tras-ofensiva-estadounidense-contra-cuba-con-una-cumbre-en-mar-a-lago/",
+      "checkedAt": "2026-12-29T22:43:30.273Z",
       "stale": false
     },
     "https://vnexpress.net/rss/tin-moi-nhat.rss": {
       "title": "'Emily in Paris' hụt hơi mùa cuối",
       "link": "https://vnexpress.net/emily-in-paris-hut-hoi-mua-cuoi-5161219.html",
-      "checkedAt": "2026-12-29T20:46:11.177Z",
+      "checkedAt": "2026-12-29T22:43:32.005Z",
       "stale": false
     },
     "https://www.newsyemen.net/feed": {
       "title": "وزير الأوقاف: الحوثيون وظفوا الفتاوى لتسويق مشروعهم الطائفي وتدمير الدولة",
       "link": "https://www.newsyemen.net/news107231.html",
-      "checkedAt": "2026-12-29T20:46:11.243Z",
+      "checkedAt": "2026-12-29T22:43:31.856Z",
       "stale": false
     },
     "https://www.lusakatimes.com/feed/": {
       "title": "“22 Million People Can Never Be Agreed 100%,” Hichilema Says in Appeal for Respect",
       "link": "https://www.lusakatimes.com/2026/12/29/22-million-people-can-never-be-agreed-100-hichilema-says-in-appeal-for-respect/",
-      "checkedAt": "2026-12-29T20:46:10.334Z",
+      "checkedAt": "2026-12-29T22:43:31.440Z",
       "stale": false
     },
     "https://www.newsday.co.zw/feed/": {
       "title": "Two Danish nationals denied entry into Zimbabwe, face deportation",
       "link": "https://newsday.co.zw/article/two-danish-nationals-denied-entry-into-zimbabwe-face-deportation",
-      "checkedAt": "2026-12-29T20:46:10.323Z",
+      "checkedAt": "2026-12-29T22:43:31.427Z",
       "stale": false
     },
     "https://www.vaticannews.va/it.rss.xml": {
       "title": "Usa-Cuba, Guterres: astenersi da qualsiasi ulteriore azione militare",
       "link": "https://www.vaticannews.va/it/mondo/news/2026-12/usa-cuba-attacco-onu-guterres-nessuna-altra-azione-militare.html",
-      "checkedAt": "2026-12-29T20:46:11.284Z",
+      "checkedAt": "2026-12-29T22:43:32.067Z",
       "stale": false
     },
     "https://www.alquds.com/feed": {
