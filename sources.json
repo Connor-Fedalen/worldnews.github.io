@@ -1,0 +1,17 @@
+[
+  {
+    "name": "BBC News",
+    "country": "United Kingdom",
+    "feed": "https://feeds.bbci.co.uk/news/rss.xml"
+  },
+  {
+    "name": "CBC News",
+    "country": "Canada",
+    "feed": "https://www.cbc.ca/webfeed/rss/rss-topstories"
+  },
+  {
+    "name": "ABC News",
+    "country": "Australia",
+    "feed": "https://www.abc.net.au/news/feed/51120/rss.xml"
+  }
+]
