@@ -13,5 +13,35 @@
     "name": "ABC News",
     "country": "Australia",
     "feed": "https://www.abc.net.au/news/feed/51120/rss.xml"
+  },
+  {
+    "name": "NPR",
+    "country": "United States",
+    "feed": "https://feeds.npr.org/1001/rss.xml"
+  },
+  {
+    "name": "France 24",
+    "country": "France",
+    "feed": "https://www.france24.com/en/rss"
+  },
+  {
+    "name": "DW",
+    "country": "Germany",
+    "feed": "https://rss.dw.com/rdf/rss-en-all"
+  },
+  {
+    "name": "Al Jazeera",
+    "country": "Qatar",
+    "feed": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "name": "RNZ",
+    "country": "New Zealand",
+    "feed": "https://www.rnz.co.nz/rss/national.xml"
+  },
+  {
+    "name": "The Hindu",
+    "country": "India",
+    "feed": "https://www.thehindu.com/news/national/feeder/default.rss"
   }
 ]

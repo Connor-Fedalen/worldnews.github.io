@@ -1,0 +1,11 @@
+{
+  "name": "world-news",
+  "private": true,
+  "scripts": {
+    "update": "node update-feeds.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2"
+  }
+}
