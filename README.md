@@ -1,4 +1,4 @@
-# worldnews.github.io
+# News of the World
 This page aggregates top stories from configured news sources and groups them by country.
 
 ## Running
