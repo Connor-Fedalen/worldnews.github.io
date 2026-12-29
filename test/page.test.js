@@ -10,18 +10,32 @@ class Element {
     this.dataset = {};
     this.hidden = false;
     this.value = '';
+    this.style = {};
   }
   set textContent(value) { this.text = value; this.children = []; }
   get textContent() { return this.text; }
   append(...children) { this.children.push(...children); }
   replaceChildren(...children) { this.children = children; }
   addEventListener(type, handler) { this[type] = handler; }
+  setAttribute(name, value) { this[name] = value; }
   remove() { this.removed = true; }
   querySelectorAll(tag) {
     if (tag === '[data-metric]') return this.children.filter(child => child.dataMetric);
+    if (tag === 'article a') {
+      return this.children.filter(child => child.tag === 'article')
+        .flatMap(article => article.children.flatMap(child => child.children.filter(item => item.tag === 'a')));
+    }
     return this.children.filter(child => child.tag === tag);
   }
   querySelector(selector) { return this.children.find(child => `.${child.className}` === selector); }
+}
+
+function addCloudNodes(nodes) {
+  nodes['#word-cloud-toggle'] = new Element('button');
+  nodes['#word-cloud-panel'] = new Element('section');
+  nodes['#word-cloud-panel'].hidden = true;
+  nodes['#word-cloud-status'] = new Element('p');
+  nodes['#word-cloud'] = new Element('div');
 }
 
 test('shows cached stories for less than seven days and filters countries', async () => {
@@ -52,6 +66,7 @@ test('shows cached stories for less than seven days and filters countries', asyn
     '#filter-status': status, '#select-all': selectAll, '#select-none': selectNone,
     '#sort-by': sortBy, '#sort-data-status': sortDataStatus, '#reset-filters': reset
   };
+  addCloudNodes(nodes);
   const sources = ['Canada', 'France', 'India'].map(country => ({
     country, name: country, feed: `https://example.com/${country}`
   }));
@@ -206,6 +221,7 @@ test('renders countries without feeds and displays attributed undated statistics
     '#select-all': new Element('button'), '#select-none': new Element('button'),
     '#sort-by': sortBy, '#sort-data-status': new Element('p'), '#reset-filters': new Element('button')
   };
+  addCloudNodes(nodes);
   const sources = [{ country: 'Example', name: null, feed: null, continents: ['Europe'], flag: 'va' }];
   const data = { Example: { landArea: { value: 0.44, year: null, source: 'Surface area' } } };
   const context = {
@@ -256,6 +272,7 @@ test('country data failure preserves stories and alphabetical sorting', async ()
     '#select-none': new Element('button'), '#sort-by': sortBy, '#sort-data-status': sortDataStatus,
     '#reset-filters': new Element('button')
   };
+  addCloudNodes(nodes);
   const sources = ['India', 'Canada'].map(country => ({
     country, name: country, continents: ['Asia'], feed: `https://example.com/${country}`
   }));
@@ -279,6 +296,70 @@ test('country data failure preserves stories and alphabetical sorting', async ()
   assert.equal(sortBy.value, 'name-asc');
   assert.equal(stories.children.map(section => section.dataset.country).join(', '), 'Canada, India');
   assert.match(sortDataStatus.textContent, /unavailable/);
+});
+
+test('word cloud counts matching headlines only after opt-in and follows filters and expiry', async () => {
+  const stories = new Element('div');
+  const filter = new Element('input');
+  const sortBy = new Element('select');
+  sortBy.value = 'name-asc';
+  const nodes = {
+    '#stories': stories, '#country-filter': filter, '#continent-filter': new Element('fieldset'),
+    '#filter-status': new Element('p'), '#select-all': new Element('button'),
+    '#select-none': new Element('button'), '#sort-by': sortBy,
+    '#sort-data-status': new Element('p'), '#reset-filters': new Element('button')
+  };
+  addCloudNodes(nodes);
+  const sources = ['Alpha', 'Beta', 'Expired'].map(country => ({
+    country, name: country, continents: ['Europe'], feed: `https://example.com/${country}`
+  }));
+  const extraWords = Array.from({ length: 30 }, (_, index) => `topic${index}`).join(' ');
+  const cache = { stories: {
+    [sources[0].feed]: { title: `The Ocean ocean climate ${extraWords}`, link: 'https://example.com/a', checkedAt: '2026-01-07T00:00:00.000Z' },
+    [sources[1].feed]: { title: 'OCEAN climate and green', link: 'https://example.com/b', checkedAt: '2026-01-06T00:00:00.000Z' },
+    [sources[2].feed]: { title: 'ocean ocean ocean expired', link: 'https://example.com/c', checkedAt: '2025-12-01T00:00:00.000Z' }
+  } };
+  class Clock extends Date { static now() { return Date.parse('2026-01-08T00:00:00.000Z'); } }
+  const timers = [];
+  let csvRequests = 0;
+  const context = {
+    document: { querySelector: selector => nodes[selector], createElement: tag => new Element(tag) },
+    URL, Date: Clock, console: { ...console, error() {} },
+    setTimeout: callback => timers.push(callback),
+    fetch: async url => {
+      if (url === 'frequent_words.csv') {
+        csvRequests++;
+        if (csvRequests === 1) return { ok: false, status: 404 };
+        return { ok: true, text: async () => 'The, and\nof' };
+      }
+      return { ok: true, json: async () => url === 'sources.json' ? sources : url === 'country-data.json' ? {} : cache };
+    }
+  };
+  vm.runInNewContext(fs.readFileSync('app.js', 'utf8'), context);
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(csvRequests, 0);
+  await nodes['#word-cloud-toggle'].click();
+  assert.match(nodes['#word-cloud-status'].textContent, /Unable to load/);
+  await nodes['#word-cloud-toggle'].click();
+  assert.equal(csvRequests, 2);
+  assert.equal(nodes['#word-cloud'].children.length, 25);
+  assert.equal(nodes['#word-cloud'].children[0]['aria-label'], 'ocean: 3 occurrences');
+  assert.ok(!nodes['#word-cloud'].children.some(child => ['the', 'and', 'expired'].includes(child.textContent)));
+  assert.ok(parseFloat(nodes['#word-cloud'].children[0].style.fontSize) >
+    parseFloat(nodes['#word-cloud'].children[1].style.fontSize));
+  filter.value = 'Alpha';
+  filter.input();
+  assert.equal(nodes['#word-cloud'].children[0]['aria-label'], 'ocean: 2 occurrences');
+  timers[0]();
+  assert.equal(nodes['#word-cloud'].children.length, 0);
+  assert.match(nodes['#word-cloud-status'].textContent, /No words/);
+  filter.value = '';
+  filter.input();
+  assert.equal(nodes['#word-cloud'].children.find(child => child.textContent === 'ocean')['aria-label'], 'ocean: 1 occurrences');
+  await nodes['#word-cloud-toggle'].click();
+  assert.equal(nodes['#word-cloud-panel'].hidden, true);
+  await nodes['#word-cloud-toggle'].click();
+  assert.equal(csvRequests, 2);
 });
 
 test('configured sources have valid continent assignments', () => {

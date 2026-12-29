@@ -15,6 +15,11 @@ Countries are sorted alphabetically by default. **Reset filters and sorting**
 clears the search and continent selections and restores alphabetical order.
 The data is bundled, not automatically refreshed.
 
+After searching or filtering, select **Show word cloud** to see up to 25 common
+words from the matching headlines, sized by frequency. The cloud updates as
+filters change. Words listed in `frequent_words.csv` are excluded; edit that
+file to change the list. The list is loaded only when the cloud is opened.
+
 The country list covers the 193 UN member states and the two UN observer
 states, Palestine and the Holy See. The figures in `country-data.json` were
 retrieved on 2026-12-29, primarily from the World Bank:

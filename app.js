@@ -5,6 +5,10 @@ const filterStatus = document.querySelector('#filter-status');
 const sortBy = document.querySelector('#sort-by');
 const sortDataStatus = document.querySelector('#sort-data-status');
 const resetFilters = document.querySelector('#reset-filters');
+const cloudToggle = document.querySelector('#word-cloud-toggle');
+const cloudPanel = document.querySelector('#word-cloud-panel');
+const cloudStatus = document.querySelector('#word-cloud-status');
+const cloud = document.querySelector('#word-cloud');
 const continents = new Set(['Africa', 'Antarctica', 'Asia', 'Europe', 'North America', 'Oceania', 'South America']);
 const metrics = {
   population: { label: 'Population' },
@@ -13,6 +17,7 @@ const metrics = {
   landArea: { label: 'Land area', suffix: ' km²' }
 };
 let countryData = {};
+let cloudExclusions = null;
 
 function safeLink(value) {
   try {
@@ -42,6 +47,44 @@ function filterCountries() {
   filterStatus.textContent = visible
     ? `Showing ${visible} of ${sections.length} countries.`
     : 'No countries match your filters.';
+  if (!cloudPanel.hidden && cloudExclusions) renderCloud();
+}
+
+function renderCloud() {
+  const counts = new Map();
+  const segmenter = typeof Intl.Segmenter === 'function'
+    ? new Intl.Segmenter(undefined, { granularity: 'word' }) : null;
+  for (const section of stories.querySelectorAll('section')) {
+    if (section.hidden) continue;
+    for (const link of section.querySelectorAll('article a')) {
+      const title = link.textContent.normalize('NFC').toLowerCase();
+      const words = segmenter
+        ? Array.from(segmenter.segment(title)).filter(part => part.isWordLike).map(part => part.segment)
+        : title.match(/[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)*/gu) || [];
+      for (const word of words) {
+        if (/\p{L}/u.test(word) && !cloudExclusions.has(word)) {
+          counts.set(word, (counts.get(word) || 0) + 1);
+        }
+      }
+    }
+  }
+  const words = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 25);
+  cloud.replaceChildren();
+  if (!words.length) {
+    cloudStatus.textContent = 'No words to show for the matching headlines.';
+    return;
+  }
+  const largest = words[0][1];
+  const smallest = words[words.length - 1][1];
+  for (const [word, count] of words) {
+    const item = document.createElement('span');
+    item.textContent = word;
+    item.style.fontSize = `${largest === smallest ? 1.5 : 1 + 1.5 * (count - smallest) / (largest - smallest)}rem`;
+    item.setAttribute('aria-label', `${word}: ${count} occurrences`);
+    item.title = `${count} occurrences`;
+    cloud.append(item);
+  }
+  cloudStatus.textContent = `Showing ${words.length} words from matching headlines.`;
 }
 
 function showStory(story, result, status) {
@@ -56,6 +99,7 @@ function showStory(story, result, status) {
   const expire = () => {
     result.textContent = 'Story unavailable. The last update is at least seven days old.';
     status.textContent = '';
+    if (!cloudPanel.hidden && cloudExclusions) renderCloud();
   };
   if (age >= maxAge) {
     expire();
@@ -222,6 +266,7 @@ async function loadSources() {
     continentFilter.disabled = false;
     sortBy.disabled = false;
     resetFilters.disabled = false;
+    cloudToggle.disabled = false;
     filterCountries();
     sortCountries();
   } catch (error) {
@@ -233,6 +278,40 @@ async function loadSources() {
 countryFilter.addEventListener('input', filterCountries);
 continentFilter.addEventListener('change', filterCountries);
 sortBy.addEventListener('change', sortCountries);
+cloudToggle.addEventListener('click', async () => {
+  if (!cloudPanel.hidden && cloudExclusions) {
+    cloudPanel.hidden = true;
+    cloudToggle.textContent = 'Show word cloud';
+    cloudToggle.setAttribute('aria-expanded', 'false');
+    return;
+  }
+  cloudPanel.hidden = false;
+  cloudToggle.setAttribute('aria-expanded', 'true');
+  if (!cloudExclusions) {
+    cloudStatus.textContent = 'Loading word exclusions…';
+    cloudToggle.disabled = true;
+    try {
+      const response = await fetch('frequent_words.csv');
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const csv = await response.text();
+      cloudExclusions = new Set(csv.replace(/^\uFEFF/, '').split(/[\r\n,]+/)
+        .map(word => word.trim().normalize('NFC').toLowerCase()).filter(Boolean));
+      if (!cloudExclusions.size) {
+        cloudExclusions = null;
+        throw new Error('Word exclusion list is empty');
+      }
+    } catch (error) {
+      console.error('Unable to load word exclusions:', error);
+      cloudStatus.textContent = 'Unable to load word exclusions. Please try again.';
+      cloudToggle.textContent = 'Retry word cloud';
+      return;
+    } finally {
+      cloudToggle.disabled = false;
+    }
+  }
+  cloudToggle.textContent = 'Hide word cloud';
+  renderCloud();
+});
 document.querySelector('#select-all').addEventListener('click', () => {
   for (const input of continentFilter.querySelectorAll('input')) input.checked = true;
   filterCountries();

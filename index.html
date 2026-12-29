@@ -35,6 +35,10 @@
     .filter-actions button { background: #fff; border: 1px solid #9aada9; border-radius: .3rem; color: #075e54; cursor: pointer; font: inherit; font-size: .875rem; padding: .35rem .7rem; }
     .filter-actions button:hover { background: #eaf3ed; }
     .filter-actions button:disabled { cursor: not-allowed; opacity: .6; }
+    #word-cloud-panel { margin-bottom: 1rem; }
+    #word-cloud-status { color: #4a625f; font-size: .875rem; }
+    #word-cloud { align-items: baseline; display: flex; flex-wrap: wrap; gap: .4rem .8rem; line-height: 1.2; }
+    #word-cloud span { color: #075e54; overflow-wrap: anywhere; }
     #stories { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
     section { background: #fff; border: 1px solid #dce5df; border-radius: .6rem; padding: 1.4rem; }
     section h2 { align-items: center; border-bottom: 1px solid #e3ebe5; display: flex; font-size: 1.3rem; gap: .6rem; margin: 0 0 1rem; padding-bottom: .75rem; }
@@ -107,7 +111,15 @@
         </div>
       </details>
       <p id="filter-status" role="status"></p>
+      <div class="filter-actions">
+        <button id="word-cloud-toggle" type="button" aria-expanded="false" aria-controls="word-cloud-panel" disabled>Show word cloud</button>
+      </div>
     </div>
+    <section id="word-cloud-panel" aria-labelledby="word-cloud-heading" hidden>
+      <h2 id="word-cloud-heading">Word cloud</h2>
+      <p id="word-cloud-status" role="status"></p>
+      <div id="word-cloud"></div>
+    </section>
     <div id="stories">
       <p>Loading sources…</p>
     </div>
