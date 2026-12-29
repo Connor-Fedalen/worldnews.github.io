@@ -316,7 +316,7 @@ test('word cloud counts matching headlines only after opt-in and follows filters
   const extraWords = Array.from({ length: 30 }, (_, index) => `topic${index}`).join(' ');
   const cache = { stories: {
     [sources[0].feed]: { title: `The Ocean ocean climate ${extraWords}`, link: 'https://example.com/a', checkedAt: '2026-01-07T00:00:00.000Z' },
-    [sources[1].feed]: { title: 'OCEAN climate and green', link: 'https://example.com/b', checkedAt: '2026-01-06T00:00:00.000Z' },
+    [sources[1].feed]: { title: "OCEAN climate and green sun sun sun abc1 d'oh ééé éééé tree", link: 'https://example.com/b', checkedAt: '2026-01-06T00:00:00.000Z' },
     [sources[2].feed]: { title: 'ocean ocean ocean expired', link: 'https://example.com/c', checkedAt: '2025-12-01T00:00:00.000Z' }
   } };
   class Clock extends Date { static now() { return Date.parse('2026-01-08T00:00:00.000Z'); } }
@@ -350,6 +350,14 @@ test('word cloud counts matching headlines only after opt-in and follows filters
   filter.value = 'Alpha';
   filter.input();
   assert.equal(nodes['#word-cloud'].children[0]['aria-label'], 'ocean: 2 occurrences');
+  filter.value = 'Beta';
+  filter.input();
+  const betaWords = nodes['#word-cloud'].children.map(child => child.textContent);
+  assert.ok(betaWords.includes('tree'));
+  assert.ok(betaWords.includes('éééé'));
+  assert.ok(!betaWords.some(word => ['sun', 'abc1', "d'oh", 'ééé'].includes(word)));
+  filter.value = 'Alpha';
+  filter.input();
   timers[0]();
   assert.equal(nodes['#word-cloud'].children.length, 0);
   assert.match(nodes['#word-cloud-status'].textContent, /No words/);

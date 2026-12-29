@@ -62,7 +62,7 @@ function renderCloud() {
         ? Array.from(segmenter.segment(title)).filter(part => part.isWordLike).map(part => part.segment)
         : title.match(/[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)*/gu) || [];
       for (const word of words) {
-        if (/\p{L}/u.test(word) && !cloudExclusions.has(word)) {
+        if ((word.match(/\p{L}/gu) || []).length > 3 && !cloudExclusions.has(word)) {
           counts.set(word, (counts.get(word) || 0) + 1);
         }
       }
