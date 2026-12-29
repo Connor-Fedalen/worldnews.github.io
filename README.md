@@ -1,8 +1,10 @@
 # News of the World
 
 This page aggregates the first story from configured news feeds, grouped by the
-country of the source (not necessarily where the story took place). Use the
-country search to filter the displayed sources.
+country of the source (not necessarily where the story took place). Filter by
+country name and/or select multiple continents using **Search & filters**. Use
+**Select all** or **Select none** to change all continent selections at once.
+With no continents selected, all continents are shown.
 
 ## Publishing
 
@@ -26,8 +28,21 @@ contain feed errors. If the entire job fails, the previous site remains
 published and the next run retries.
 
 Edit `sources.json` to add or change sources. Each entry has a display `name`,
-a `country`, and a `feed` URL pointing to an RSS, RDF, or Atom feed. Changing
-the feed URL starts a new cache entry.
+a `country`, a `continents` array, and a `feed` URL pointing to an RSS, RDF, or
+Atom feed. Use one or more of `Africa`, `Antarctica`, `Asia`, `Europe`,
+`North America`, `Oceania`, and `South America`; list multiple continents for
+transcontinental countries. Sources with the same country are shown when any
+of their configured continents matches. Changing the feed URL starts a new
+cache entry.
+
+The optional `flag` field names an SVG in `flags/` (for example, `gb` uses
+`flags/gb.svg`). Specify the appropriate country, territory, or regional flag
+explicitly and bundle its SVG; do not infer it from the country name. Sources
+grouped under the same country should use the same flag code. If the code or
+image is missing, the country name remains visible without a flag.
+
+The bundled flags are from [flag-icons](https://github.com/lipis/flag-icons)
+(version 7.5.0), distributed under the MIT license in `flags/LICENSE`.
 
 ## Running locally
 

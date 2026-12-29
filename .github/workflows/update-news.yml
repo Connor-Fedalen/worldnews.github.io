@@ -53,6 +53,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html app.js sources.json stories.json _site/
+          cp -r flags _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

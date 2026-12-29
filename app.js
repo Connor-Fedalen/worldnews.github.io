@@ -1,6 +1,8 @@
 const stories = document.querySelector('#stories');
 const countryFilter = document.querySelector('#country-filter');
+const continentFilter = document.querySelector('#continent-filter');
 const filterStatus = document.querySelector('#filter-status');
+const continents = new Set(['Africa', 'Antarctica', 'Asia', 'Europe', 'North America', 'Oceania', 'South America']);
 
 function safeLink(value) {
   try {
@@ -13,18 +15,23 @@ function safeLink(value) {
 
 function filterCountries() {
   const query = countryFilter.value.trim().toLocaleLowerCase();
+  const inputs = Array.from(continentFilter.querySelectorAll('input'));
+  const selected = inputs.filter(input => input.checked).map(input => input.value);
   const sections = stories.querySelectorAll('section');
   let visible = 0;
 
   for (const section of sections) {
-    const matches = section.dataset.country.toLocaleLowerCase().includes(query);
+    const matchesCountry = section.dataset.country.toLocaleLowerCase().includes(query);
+    const matchesContinent = !selected.length || selected.length === inputs.length ||
+      selected.some(continent => section.dataset.continents.split('|').includes(continent));
+    const matches = matchesCountry && matchesContinent;
     section.hidden = !matches;
     if (matches) visible++;
   }
 
   filterStatus.textContent = visible
     ? `Showing ${visible} of ${sections.length} countries.`
-    : 'No countries match your search.';
+    : 'No countries match your filters.';
 }
 
 function showStory(story, result, status) {
@@ -81,11 +88,36 @@ async function loadSources() {
         const section = document.createElement('section');
         const heading = document.createElement('h2');
         section.dataset.country = country;
-        heading.textContent = country;
+        if (typeof source.flag === 'string' && /^[a-z]{2}(?:-[a-z0-9]{1,8})?$/.test(source.flag)) {
+          const flag = document.createElement('img');
+          flag.src = `flags/${source.flag}.svg`;
+          flag.alt = '';
+          flag.className = 'country-flag';
+          flag.addEventListener('error', () => {
+            console.warn(`Flag image unavailable for ${country}: ${source.flag}`);
+            flag.remove();
+          });
+          heading.append(flag);
+        } else if (source.flag !== undefined) {
+          console.warn(`Invalid flag code for ${country}:`, source.flag);
+        }
+        const label = document.createElement('span');
+        label.textContent = country;
+        heading.append(label);
         section.append(heading);
         stories.append(section);
         countries.set(country, section);
       }
+
+      const section = countries.get(country);
+      const sourceContinents = Array.isArray(source.continents)
+        ? source.continents.filter(continent => continents.has(continent)) : [];
+      if (!sourceContinents.length || sourceContinents.length !== source.continents.length) {
+        console.warn(`Invalid or missing continents for ${source.name}:`, source.continents);
+      }
+      const countryContinents = new Set((section.dataset.continents || '').split('|').filter(Boolean));
+      for (const continent of sourceContinents) countryContinents.add(continent);
+      section.dataset.continents = [...countryContinents].join('|');
 
       const article = document.createElement('article');
       const name = document.createElement('h3');
@@ -94,7 +126,7 @@ async function loadSources() {
       name.textContent = source.name;
       status.className = 'story-status';
       article.append(name, result, status);
-      countries.get(country).append(article);
+      section.append(article);
       showStory(cache.stories[source.feed], result, status);
     }
 
@@ -103,6 +135,7 @@ async function loadSources() {
       return;
     }
     countryFilter.disabled = false;
+    continentFilter.disabled = false;
     filterCountries();
   } catch (error) {
     console.error('Unable to load news:', error);
@@ -111,4 +144,13 @@ async function loadSources() {
 }
 
 countryFilter.addEventListener('input', filterCountries);
+continentFilter.addEventListener('change', filterCountries);
+document.querySelector('#select-all').addEventListener('click', () => {
+  for (const input of continentFilter.querySelectorAll('input')) input.checked = true;
+  filterCountries();
+});
+document.querySelector('#select-none').addEventListener('click', () => {
+  for (const input of continentFilter.querySelectorAll('input')) input.checked = false;
+  filterCountries();
+});
 loadSources();

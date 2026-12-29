@@ -2,46 +2,71 @@
   {
     "name": "BBC News",
     "country": "United Kingdom",
+    "continents": ["Europe"],
+    "flag": "gb",
     "feed": "https://feeds.bbci.co.uk/news/rss.xml"
   },
   {
     "name": "CBC News",
     "country": "Canada",
+    "continents": ["North America"],
+    "flag": "ca",
     "feed": "https://www.cbc.ca/webfeed/rss/rss-topstories"
   },
   {
     "name": "ABC News",
     "country": "Australia",
+    "continents": ["Oceania"],
+    "flag": "au",
     "feed": "https://www.abc.net.au/news/feed/51120/rss.xml"
   },
   {
     "name": "NPR",
     "country": "United States",
+    "continents": ["North America"],
+    "flag": "us",
     "feed": "https://feeds.npr.org/1001/rss.xml"
   },
   {
     "name": "France 24",
     "country": "France",
+    "continents": ["Europe"],
+    "flag": "fr",
     "feed": "https://www.france24.com/en/rss"
   },
   {
     "name": "DW",
     "country": "Germany",
+    "continents": ["Europe"],
+    "flag": "de",
     "feed": "https://rss.dw.com/rdf/rss-en-all"
   },
   {
     "name": "Al Jazeera",
     "country": "Qatar",
+    "continents": ["Asia"],
+    "flag": "qa",
     "feed": "https://www.aljazeera.com/xml/rss/all.xml"
   },
   {
     "name": "RNZ",
     "country": "New Zealand",
+    "continents": ["Oceania"],
+    "flag": "nz",
     "feed": "https://www.rnz.co.nz/rss/national.xml"
   },
   {
     "name": "The Hindu",
     "country": "India",
+    "continents": ["Asia"],
+    "flag": "in",
     "feed": "https://www.thehindu.com/news/national/feeder/default.rss"
+  },
+  {
+    "name": "The Philippine Star",
+    "country": "Philippines",
+    "continents": ["Asia"],
+    "flag": "ph",
+    "feed": "https://www.philstar.com/rss/headlines"
   }
 ]
