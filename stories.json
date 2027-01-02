@@ -1,427 +1,427 @@
 {
-  "generatedAt": "2027-01-02T01:59:24.690Z",
+  "generatedAt": "2027-01-02T09:09:02.533Z",
   "stories": {
     "https://feeds.bbci.co.uk/news/rss.xml": {
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "checkedAt": "2027-01-02T01:58:56.865Z",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "checkedAt": "2027-01-02T09:08:39.206Z",
       "stale": false
     },
     "https://www.cbc.ca/webfeed/rss/rss-topstories": {
-      "title": "Tehran fires retaliatory strikes after U.S., Israel renew strikes against Iran",
+      "title": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
       "link": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss",
-      "checkedAt": "2027-01-02T01:58:56.857Z",
+      "checkedAt": "2027-01-02T09:08:39.082Z",
       "stale": false
     },
     "https://www.abc.net.au/news/feed/51120/rss.xml": {
-      "title": "Police at scene of incident in Adelaide's north-east",
-      "link": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
-      "checkedAt": "2027-01-02T01:58:56.903Z",
+      "title": "Iran's Supreme Leader targeted in fresh attacks, US President says",
+      "link": "https://www.abc.net.au/news/2027-01-02/us-israel-attack-on-iran-targets-supreme-leader/107551406",
+      "checkedAt": "2027-01-02T09:08:39.321Z",
       "stale": false
     },
     "https://feeds.npr.org/1001/rss.xml": {
-      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
-      "checkedAt": "2027-01-02T01:58:56.937Z",
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+      "checkedAt": "2027-01-02T09:08:39.352Z",
       "stale": false
     },
     "https://www.france24.com/en/rss": {
-      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-      "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-      "checkedAt": "2027-01-02T01:58:56.964Z",
+      "title": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+      "link": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+      "checkedAt": "2027-01-02T09:08:39.248Z",
       "stale": false
     },
     "https://rss.dw.com/rdf/rss-en-all": {
-      "title": "US, Israel launch new strikes on Iran",
-      "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
-      "checkedAt": "2027-01-02T01:58:57.246Z",
+      "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "link": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-all-1573-rdf",
+      "checkedAt": "2027-01-02T09:08:41.232Z",
       "stale": false
     },
     "https://www.aljazeera.com/xml/rss/all.xml": {
-      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "checkedAt": "2027-01-02T01:58:57.072Z",
+      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+      "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+      "checkedAt": "2027-01-02T09:08:39.359Z",
       "stale": false
     },
     "https://www.rnz.co.nz/rss/national.xml": {
-      "title": "New Zealanders unable to leave Iran urged to shelter in place",
-      "link": "https://www.rnz.co.nz/news/emergency/3404459/new-zealanders-unable-to-leave-iran-urged-to-shelter-in-place",
-      "checkedAt": "2027-01-02T01:58:57.054Z",
+      "title": "Lower Hutt to 'assess damage' after heavy rain",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3406032/lower-hutt-to-assess-damage-after-heavy-rain",
+      "checkedAt": "2027-01-02T09:08:39.404Z",
       "stale": false
     },
     "https://www.thehindu.com/news/national/feeder/default.rss": {
-      "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
-      "checkedAt": "2027-01-02T01:58:57.117Z",
+      "title": "Keralam govt suspends 3 officials after row over inclusion of Ayodhya consecration day in State calendar",
+      "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-suspends-3-officials-after-row-over-inclusion-of-ayodhya-consecration-day-in-state-calendar/article71883032.ece",
+      "checkedAt": "2027-01-02T09:08:39.467Z",
       "stale": false
     },
     "https://www.philstar.com/rss/headlines": {
-      "title": "Ombudsman filed 81 cases amid flood control probe in 2026",
-      "link": "https://www.philstar.com/headlines/2027/01/02/2580408/ombudsman-filed-81-cases-amid-flood-control-probe-2026",
-      "checkedAt": "2027-01-02T01:58:57.409Z",
+      "title": "Over 73,000 fake overseas job ads removed in 2026 — DMW",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580539/over-73000-fake-overseas-job-ads-removed-2026-dmw",
+      "checkedAt": "2027-01-02T09:08:39.539Z",
       "stale": false
     },
     "https://8am.media/fa/feed/": {
-      "title": "منابع ایرانی از آغاز موج نخست حملات موشکی علیه اسراییل و امریکا خبر دادند",
-      "link": "https://8am.media/fa/iranian-sources-reported-the-commencement-of-the-first-wave-of-missile-attacks-against-israel-and-the-united-states/",
-      "checkedAt": "2027-01-02T01:58:57.676Z",
+      "title": "طالبان چهار تن را به اتهام دزدی در هلمند کشتند",
+      "link": "https://8am.media/fa/the-taliban-killed-four-people-in-helmand-on-charges-of-theft/",
+      "checkedAt": "2027-01-02T09:08:39.781Z",
       "stale": false
     },
     "https://www.rtsh.al/feed/": {
-      "title": "I dënuar përjetë për vrasjen e dy vëllezërve,  arrestohet në Laç Roland Pula",
-      "link": "https://rtsh.al/i-denuar-perjete-per-vrasjen-e-dy-vellezerve-arrestohet-ne-lac-roland-pula/",
-      "checkedAt": "2027-01-02T01:59:00.615Z",
+      "title": "Khamenei mund të jetë vrarë? Trump: Ka 50-70% mundësi të ketë ndodhur! Irani kërcënon me hakmarrje",
+      "link": "https://rtsh.al/khamenei-mund-te-jete-vrare-trump-ka-50-70-mundesi-te-kete-ndodhur-irani-kercenon-me-hakmarrje/",
+      "checkedAt": "2027-01-02T09:08:42.754Z",
       "stale": false
     },
     "https://www.tsa-algerie.com/feed/": {
-      "title": "L’Algérie généralise l’apostille à tous les ministères à partir du 1er janvier 2027",
-      "link": "https://www.tsa-algerie.com/lalgerie-generalise-lapostille-a-tous-les-ministeres-a-partir-du-1er-janvier-2027/",
-      "checkedAt": "2027-01-02T01:58:57.536Z",
+      "title": "Grippe en Algérie : un pic attendu en janvier 2027, le Covid-19 reste faible",
+      "link": "https://www.tsa-algerie.com/grippe-en-algerie-un-pic-attendu-en-janvier-2027-le-covid-19-reste-faible/",
+      "checkedAt": "2027-01-02T09:08:39.916Z",
       "stale": false
     },
     "https://www.diariandorra.ad/rss/home.xml": {
       "title": "Espot reivindica l'obra de Govern en el seu darrer missatge de Cap d'Any",
       "link": "https://www.diariandorra.ad/nacional/261231/espot-reivindica-l-obra-govern-seu-darrer-missatge-cap-d-any_212062.html",
-      "checkedAt": "2027-01-02T01:58:57.505Z",
+      "checkedAt": "2027-01-02T09:08:39.972Z",
       "stale": false
     },
     "https://www.jornalf8.net/feed/": {
       "title": "MAIS CRIMES… HOMICÍDIOS, AFOGAMENTOS E ACIDENTES",
       "link": "https://jornalf8.net/2027/mais-crimes-homicidios-afogamentos-e-acidentes/",
-      "checkedAt": "2027-01-02T01:58:59.906Z",
+      "checkedAt": "2027-01-02T09:08:42.499Z",
       "stale": false
     },
     "https://www.abstvradio.com/feed/": {
       "title": "Hafsah Abdulsalam Departs as Liat Air CEO",
       "link": "https://abstvradio.com/hafsah-abdulsalam-departs-as-liat-air-ceo/",
-      "checkedAt": "2027-01-02T01:59:02.215Z",
+      "checkedAt": "2027-01-02T09:08:42.683Z",
       "stale": false
     },
     "https://www.clarin.com/rss/lo-ultimo/": {
-      "title": "Daphna Shohamy, neurocientífica de Columbia, explica por qué estudiar la memoria es uno de los grandes desafíos: \"Eso es lo que sucede cuando tenemos que usar el cerebro para estudiar el cerebro\"",
-      "link": "https://www.clarin.com/estados-unidos/daphna-shohamy-neurocientifica-columbia-explica-estudiar-memoria-grandes-desafios-sucede-usar-cerebro-estudiar-cerebro_0_SWJJlYW6o2.html",
-      "checkedAt": "2027-01-02T01:58:57.619Z",
+      "title": "Thelma Biral, a los 85: la enfermedad que la alejó, sus diferencias con Norma Aleandro y el aguante a Darthés",
+      "link": "https://www.clarin.com/espectaculos/thelma-biral-85-enfermedad-alejo-diferencias-norma-aleandro-aguante-darthes_0_GrVtNSsU59.html",
+      "checkedAt": "2027-01-02T09:08:40.327Z",
       "stale": false
     },
     "https://hetq.am/hy/rss": {
-      "title": "Արտակ Բեգլարյանը ՔՊ-ական Արմեն Խաչատրյանից պահանջում է 5 մլն դրամ՝ վիրավորանքի և զրպարտության համար",
-      "link": "https://hetq.am/hy/article/186648",
-      "checkedAt": "2027-01-02T01:58:58.033Z",
+      "title": "«Վտանգավոր և աղետալի էսկալացիա». ինչպես է աշխարհն արձագանքում Իրանի վրա Իսրայելի և ԱՄՆ-ի նոր հարձակմանը",
+      "link": "https://hetq.am/hy/article/186654",
+      "checkedAt": "2027-01-02T09:08:40.658Z",
       "stale": false
     },
     "https://rss.orf.at/news.xml": {
-      "title": "Israels Armee warnt Hisbollah vor Angriffen",
-      "link": "https://orf.at/stories/3452597/",
-      "checkedAt": "2027-01-02T01:58:58.699Z",
+      "title": "Autobahnmaut in Italien teurer",
+      "link": "https://orf.at/stories/3452622/",
+      "checkedAt": "2027-01-02T09:08:41.868Z",
       "stale": false
     },
     "https://apa.az/rss": {
-      "title": "İran ordusu ABŞ-ın regiondakı hərbi bazalarına qarşı “Sübh” əməliyyatına başladığını açıqlayıb",
-      "link": "https://apa.az/asia/iran-ordusu-abs-in-regiondaki-herbi-bazalarina-qarsi-subh-emeliyyatina-basladigini-aciqlayib-1028081",
-      "checkedAt": "2027-01-02T01:58:58.293Z",
+      "title": "Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb",
+      "link": "https://apa.az/america/tramp-irana-endirilen-zerbelerin-yerlerini-gosteren-xerite-yayimlayib-1028163",
+      "checkedAt": "2027-01-02T09:08:41.547Z",
       "stale": false
     },
     "https://znsbahamas.com/feed/": {
       "title": "One Family Demands Accountability and Adherence to Junkanoo Rules",
       "link": "https://znsbahamas.com/one-family-demands-accountability-and-adherence-to-junkanoo-rules/",
-      "checkedAt": "2027-01-02T01:58:57.937Z",
+      "checkedAt": "2027-01-02T09:08:41.318Z",
       "stale": false
     },
     "https://bahrainmirror.com/rss.xml": {
       "title": "كيف بدأنا 2026 في البحرين.. وكيف انتهينا؟",
       "link": "http://bahrainmirror.com/news/66050.html",
-      "checkedAt": "2027-01-02T01:58:58.386Z",
+      "checkedAt": "2027-01-02T09:08:41.795Z",
       "stale": false
     },
     "https://www.prothomalo.com/feed/": {
-      "title": "নিউ ইয়ার কামব্যাক ২০২৭!",
-      "link": "https://www.prothomalo.com/fun/bocyd5uxnm",
-      "checkedAt": "2027-01-02T01:58:58.858Z",
+      "title": "এক আসন থেকে গিয়ে অন্য আসন নাড়াচাড়া করছিলেন যাত্রী, পাওয়া গেল ৬ কোটি টাকার সোনা",
+      "link": "https://www.prothomalo.com/bangladesh/nwv73gn9zz",
+      "checkedAt": "2027-01-02T09:08:42.311Z",
       "stale": false
     },
     "https://barbadostoday.bb/feed/": {
       "title": "Dream boat lost in New Year’s Day fire",
       "link": "https://barbadostoday.bb/2027/01/01/dream-boat-lost-in-new-years-day-fire/",
-      "checkedAt": "2027-01-02T01:58:58.247Z",
+      "checkedAt": "2027-01-02T09:08:41.656Z",
       "stale": false
     },
     "https://reform.news/feed": {
-      "title": "Міхаіл Баярын запусціў Corpus Ruthenicum — лічбавую бібліятэку старадрукаў з адноўленымі шрыфтамі",
-      "link": "https://reform.news/mihail-bayaryn-zapusczi-corpus-ruthenicum-lichbavuyu-bibliyateku-staradruka-z-adno-lenymi-shryftami/",
-      "checkedAt": "2027-01-02T01:59:04.831Z",
+      "title": "Водитель погиб в ДТП в Осиповичском районе, его супруга в реанимации",
+      "link": "https://reform.news/voditel-pogib-v-dtp-v-osipovichskom-rajone-ego-supruga-v-reanimacii/",
+      "checkedAt": "2027-01-02T09:08:47.568Z",
       "stale": false
     },
     "https://www.vrt.be/vrtnws/nl.rss.articles.xml": {
-      "title": "VS en Israël  lanceren nieuwe luchtaanvallen tegen Iran, Iran opent tegenaanval tegen Israël",
-      "link": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-nieuwe-luchtaanvallen-tegen-iran-iran-op~1798846105276.rss.xml",
-      "checkedAt": "2027-01-02T01:58:58.422Z",
+      "title": "VS en Israël vallen Iran aan met 'moeder aller bommen', Iran slaat terug in hele Golfregio",
+      "link": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-vallen-iran-aan-met-moeder-aller-bommen-iran-sla~1798846105276.rss.xml",
+      "checkedAt": "2027-01-02T09:08:41.890Z",
       "stale": false
     },
     "https://amandala.com.bz/news/feed/": {
       "title": "Amandala #3986 Friday , December 25, 2026",
       "link": "https://amandala.com.bz/news/amandala-3986-friday-december-25-2026/",
-      "checkedAt": "2027-01-02T01:58:58.470Z",
+      "checkedAt": "2027-01-02T09:08:41.892Z",
       "stale": false
     },
     "https://www.matinlibre.com/feed/": {
       "title": "RÉHABILITATION DES ACTIFS INDUSTRIELS DORMANTS : UN ATOUT POUR LE DÉVELOPPEMENT DES PÔLES TERRITORIAUX DU BÉNIN",
       "link": "https://matinlibre.com/2026/12/31/rehabilitation-des-actifs-industriels-dormants-un-atout-pour-le-developpement-des-poles-territoriaux-du-benin/",
-      "checkedAt": "2027-01-02T01:58:59.726Z",
+      "checkedAt": "2027-01-02T09:08:43.506Z",
       "stale": false
     },
     "https://www.bbs.bt/feed/": {
       "title": "New NCHM centre improves life in Lunana",
       "link": "https://www.bbs.bt/250680/",
-      "checkedAt": "2027-01-02T01:58:59.678Z",
+      "checkedAt": "2027-01-02T09:08:43.147Z",
       "stale": false
     },
     "https://eldeber.com.bo/feed/": {
       "stale": true
     },
     "https://www.klix.ba/rss": {
-      "title": "Izrael objavio snimak polijetanja aviona koji učestvuju u napadu na Iran: \"Sve opcije su na stolu\"",
-      "link": "https://www.klix.ba/vijesti/svijet/izrael-objavio-snimak-polijetanja-aviona-koji-ucestvuju-u-napadu-na-iran-sve-opcije-su-na-stolu/270102012",
-      "checkedAt": "2027-01-02T01:58:58.972Z",
+      "title": "Banjalučke Eko toplane od danas redukovale rad zbog finansijskih problema sistema grijanja",
+      "link": "https://www.klix.ba/vijesti/bih/banjalucke-eko-toplane-od-danas-redukovale-rad-zbog-finansijskih-problema-sistema-grijanja/270102088",
+      "checkedAt": "2027-01-02T09:08:42.392Z",
       "stale": false
     },
     "https://www.mmegi.bw/rssFeed/1": {
-      "title": "Ten die in two Christmas Eve road accidents",
-      "link": "https://www.mmegi.bw/news/ten-die-in-two-christmas-eve-road-accidents/news",
-      "checkedAt": "2027-01-02T01:58:58.872Z",
+      "title": "Police investigate suspected murder-suicide in Letlhakane",
+      "link": "https://www.mmegi.bw/news/police-investigate-suspected-murder-suicide-in-letlhakane/news",
+      "checkedAt": "2027-01-02T09:08:42.502Z",
       "stale": false
     },
     "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml": {
-      "title": "Anderson Cooper, da CNN, encontra ref�gio em casa no sul da Bahia",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2027/01/anderson-cooper-da-cnn-encontra-refugio-em-casa-no-sul-da-bahia.shtml",
-      "checkedAt": "2027-01-02T01:58:59.700Z",
+      "title": "J�lia Zanatta quer derrubar portaria do MEC sobre composi��o de F�rum de Educa��o",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/julia-zanatta-quer-derrubar-portaria-do-mec-sobre-composicao-de-forum-de-educacao.shtml",
+      "checkedAt": "2027-01-02T09:08:43.559Z",
       "stale": false
     },
     "https://www.rtbnews.rtb.gov.bn/feed/": {
       "title": "Temporary Road Closures",
       "link": "https://www.rtbnews.rtb.gov.bn/temporary-road-closures/",
-      "checkedAt": "2027-01-02T01:59:00.540Z",
+      "checkedAt": "2027-01-02T09:08:44.056Z",
       "stale": false
     },
     "https://www.dnevnik.bg/rss/": {
-      "title": "Тръмп може да реши до часове да удари ли отново Иран",
-      "link": "https://www.dnevnik.bg/sviat/2027/01/01/4997084_reshenie_da_ima_li_udari_sreshtu_iran_e_vuzmojno_do/?ref=rss",
-      "checkedAt": "2027-01-02T01:58:59.449Z",
+      "title": "Москва и Киев съобщиха за нарушения в примирието, но експертите са оптимистични",
+      "link": "https://www.dnevnik.bg/sviat/voinata_v_ukraina/2027/01/02/4997121_moskva_i_kiev_suobshtiha_za_narusheniia_v_primirieto/?ref=rss",
+      "checkedAt": "2027-01-02T09:08:43.339Z",
       "stale": false
     },
     "https://www.sidwaya.info/feed/": {
-      "title": "Le gouvernement a adopté un projet de loi pour encadrer les réseaux sociaux et les plateformes numériques",
-      "link": "https://www.sidwaya.info/2026/12/31/le-gouvernement-a-adopte-un-projet-de-loi-pour-encadrer-les-reseaux-sociaux-et-les-plateformes-numeriques/",
-      "checkedAt": "2027-01-02T01:58:59.749Z",
+      "title": "Réveillon du nouvel an à Dédougou : La nation reste aux côtés de ses héros blessés",
+      "link": "https://www.sidwaya.info/2027/01/02/reveillon-du-nouvel-an-a-dedougou-la-nation-reste-aux-cotes-de-ses-heros-blesses/",
+      "checkedAt": "2027-01-02T09:08:43.843Z",
       "stale": false
     },
     "https://www.iwacu-burundi.org/feed/": {
       "title": "Punching-ball",
       "link": "https://www.iwacu-burundi.org/punching-ball/",
-      "checkedAt": "2027-01-02T01:58:59.824Z",
+      "checkedAt": "2027-01-02T09:08:43.535Z",
       "stale": false
     },
     "https://expressodasilhas.cv/rss": {
       "title": "Cidade da Praia: Acidente de viação em Quebra Canela marca primeiras horas de 2027",
       "link": "https://expressodasilhas.cv/pais/2027/01/01/cidade-da-praia-acidente-de-viacao-em-quebra-canela-marca-primeiras-horas-de-2027/106202",
-      "checkedAt": "2027-01-02T01:58:59.659Z",
+      "checkedAt": "2027-01-02T09:08:43.259Z",
       "stale": false
     },
     "https://kohsantepheapdaily.com.kh/feed": {
       "title": "គេងមិនលក់មែនទេ? សាកល្បងវិធីសមាធិ ៣យ៉ាងនេះ មុនចូលគេង",
       "link": "https://kohsantepheapdaily.com.kh/article/2331237.html",
-      "checkedAt": "2027-01-02T01:59:00.530Z",
+      "checkedAt": "2027-01-02T09:08:43.403Z",
       "stale": false
     },
     "https://mimimefoinfos.com/feed/": {
       "title": "FACT CHECK: How a Six-Year-Old Conviction of Cameroon’s Sports Minister’s Cook Became News Again in 2026",
       "link": "https://mimimefoinfos.com/fact-check-mouelle-kombi-cook-theft-conviction-2020-not-2026/",
-      "checkedAt": "2027-01-02T01:59:00.621Z",
+      "checkedAt": "2027-01-02T09:08:44.199Z",
       "stale": false
     },
     "https://www.radiondekeluka.org/feed/": {
       "title": "Bangui : le Nouvel An célébré par les ménages selon leurs moyens, dans l’espoir d’une meilleure année",
       "link": "https://www.radiondekeluka.org/110566-bangui-le-nouvel-an-celebre-par-les-menages-selon-leurs-moyens-dans-lespoir-dune-meilleure-annee",
-      "checkedAt": "2027-01-02T01:59:01.457Z",
+      "checkedAt": "2027-01-02T09:08:45.226Z",
       "stale": false
     },
     "https://www.alwihdainfo.com/rss/": {
-      "title": "Trafic de migrants en Libye : quatre interpellations après la mort d'une jeune Syrienne",
-      "link": "https://www.alwihdainfo.com/trafic-de-migrants-en-libye-quatre-interpellations-apres-la-mort-dune-jeune-syrienne/",
-      "checkedAt": "2027-01-02T01:58:59.879Z",
+      "title": "Tchad : Mahamat Idriss Déby insiste sur le respect du quota d’emplois publics réservé aux personnes en situation de handicap",
+      "link": "https://www.alwihdainfo.com/tchad-mahamat-idriss-deby-insiste-sur-le-respect-du-quota-demplois-publics-reserve-aux-personnes-en-situation-de-handicap/",
+      "checkedAt": "2027-01-02T09:08:43.400Z",
       "stale": false
     },
     "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Legisladores demócratas critican ofensiva contra Irán y afirman que limitarán poderes militares de Trump",
-      "link": "https://www.latercera.com/mundo/noticia/legisladores-democratas-critican-ofensiva-contra-iran-y-afirman-que-limitaran-poderes-militares-de-trump/",
-      "checkedAt": "2027-01-02T01:59:00.002Z",
+      "title": "Rodrigo Rojas: “Nunca fui una promesa, nadie creía en mí y hoy soy número uno del mundo; mucha gente se habría retirado”",
+      "link": "https://www.latercera.com/el-deportivo/noticia/rodrigo-rojas-nunca-fui-una-promesa-nadie-creia-en-mi-y-hoy-soy-numero-uno-del-mundo-mucha-gente-se-habria-retirado/",
+      "checkedAt": "2027-01-02T09:08:43.617Z",
       "stale": false
     },
     "https://www.globaltimes.cn/rss/outbrain.xml": {
       "title": "From African classrooms to Egypt's medical app, China's open-source AI initiative trains Global South teachers in affordable computing to build local solutions",
       "link": "https://www.globaltimes.cn/page/202612/1375961.shtml",
-      "checkedAt": "2027-01-02T01:59:00.573Z",
+      "checkedAt": "2027-01-02T09:08:43.872Z",
       "stale": false
     },
     "https://www.eltiempo.com/rss/colombia.xml": {
-      "title": "El preocupante perfil de los 101 quemados con pólvora en Nariño: casi todos son hombres y 40 estaban ebrios; las medidas de las autoridades",
-      "link": "https://www.eltiempo.com/colombia/cali/el-preocupante-perfil-de-los-101-quemados-con-polvora-en-narino-casi-todos-son-hombres-y-40-estaban-ebrios-las-medidas-de-las-autoridades-3613177",
-      "checkedAt": "2027-01-02T01:59:00.575Z",
+      "title": "Dos explosivistas de ‘Iván ‘Mordisco’ murieron al activarse carro bomba en Puerto Gaitán, Meta",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/dos-explosivistas-de-ivan-mordisco-murieron-al-activarse-carro-bomba-en-puerto-gaitan-meta-3613196",
+      "checkedAt": "2027-01-02T09:08:43.685Z",
       "stale": false
     },
     "https://www.comoresinfos.net/feed/": {
-      "title": "Anjouan et Mohéli : un décret redéfinit l’organisation des services de l’État dans les îles",
-      "link": "https://www.comoresinfos.net/anjouan-et-moheli-un-decret-redefinit-lorganisation-des-services-de-letat-dans-les-iles/",
-      "checkedAt": "2027-01-02T01:59:02.329Z",
+      "title": "Drame en mer à Anjouan : un mort et 17 disparus dans une embarcation à destination de Mayotte",
+      "link": "https://www.comoresinfos.net/drame-en-mer-a-anjouan-un-mort-et-17-disparus-dans-une-embarcation-a-destination-de-mayotte/",
+      "checkedAt": "2027-01-02T09:08:45.152Z",
       "stale": false
     },
     "https://www.adiac-congo.com/rss.xml": {
       "title": "edition_brazaville - 20261230",
       "link": "https://www.adiac-congo.com/content/editionbrazaville-20261230-172994",
-      "checkedAt": "2027-01-02T01:59:01.287Z",
+      "checkedAt": "2027-01-02T09:08:44.273Z",
       "stale": false
     },
     "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Ataque conjunto de EE. UU. e Israel contra Irán en vivo: confirman explosiones en la ciudad que alberga las principales instalaciones nucleares iraníes",
-      "link": "https://www.nacion.com/el-mundo/ataque-conjunto-de-ee-uu-e-israel-contra-iran-en/7LXDF24CP5F6NAPNR4ZMS7VW2M/story/",
-      "checkedAt": "2027-01-02T01:59:00.763Z",
+      "title": "Conozca el salario del alcalde de su cantón",
+      "link": "https://www.nacion.com/el-pais/conozca-el-salario-del-alcalde-de-su-canton/OGUZ5DEN5NFWHKCOQKLBPRLV4E/story/",
+      "checkedAt": "2027-01-02T09:08:44.070Z",
       "stale": false
     },
     "https://www.rti.info/feed/": {
-      "title": "Adresse à la Nation : Alassane Ouattara annonce un treizième mois pour les fonctionnaires et retraités et revalorise le SMIG à 82 500 FCFA",
-      "link": "https://rti.info/adresse-a-la-nation-alassane-ouattara-annonce-un-treizieme-mois-pour-les-fonctionnaires-et-retraites-et-revalorise-le-smig-a-82-500-fcfa-2/",
-      "checkedAt": "2027-01-02T01:59:05.264Z",
+      "title": "Cachemire indien : le bilan des avalanches s’alourdit à 72 morts, dix personnes portées disparues",
+      "link": "https://rti.info/cachemire-indien-le-bilan-des-avalanches-salourdit-a-72-morts-dix-personnes-portees-disparues/",
+      "checkedAt": "2027-01-02T09:08:48.554Z",
       "stale": false
     },
     "https://www.index.hr/rss": {
-      "title": "Amerika silovito napala Iran",
-      "link": "https://www.index.hr/vijesti/clanak/amerika-silovito-napala-iran/2875117.aspx",
-      "checkedAt": "2027-01-02T01:59:01.037Z",
+      "title": "UŽIVO Zubčić nastupa u veleslalomu",
+      "link": "https://www.index.hr/sport/clanak/od-1000-zubcic-nastupa-u-veleslalomu/2875155.aspx",
+      "checkedAt": "2027-01-02T09:08:44.181Z",
       "stale": false
     },
     "http://www.cubadebate.cu/feed/": {
-      "title": "Trump y las mentiras del poder",
-      "link": "http://www.cubadebate.cu/opinion/2027/01/01/trump-y-las-mentiras-del-poder/",
-      "checkedAt": "2027-01-02T01:59:01.579Z",
+      "title": "­“No tenemos otra opción”: Legislador impulsará destitución del presidente Donald Trump el 3 de enero",
+      "link": "http://www.cubadebate.cu/noticias/2027/01/01/no-tenemos-otra-opcion-legislador-impulsara-destitucion-del-presidente-donald-trump-el-3-de-enero/",
+      "checkedAt": "2027-01-02T09:08:44.927Z",
       "stale": false
     },
     "https://cyprus-mail.com/feed/": {
-      "title": "Music of Hans Zimmer returns to Cyprus this January",
-      "link": "https://cyprus-mail.com/2027/01/01/music-of-hans-zimmer-returns-to-cyprus-this-january",
-      "checkedAt": "2027-01-02T01:59:01.469Z",
+      "title": "Cyprus recommends against all travel to all Middle East, Gulf countries",
+      "link": "https://cyprus-mail.com/2027/01/02/cyprus-recommends-against-all-travel-to-all-middle-east-gulf-countries",
+      "checkedAt": "2027-01-02T09:08:44.685Z",
       "stale": false
     },
     "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy": {
       "title": "Macron zanechá zemi v těžké ekonomické situaci, boj o jeho nástupce je otevřený",
       "link": "https://ct24.ceskatelevize.cz/clanek/svet/macron-zanecha-zemi-v-tezke-ekonomicke-situaci-boj-o-jeho-nastupce-je-otevreny-380889",
-      "checkedAt": "2027-01-02T01:59:03.045Z",
+      "checkedAt": "2027-01-02T09:08:45.348Z",
       "stale": false
     },
     "https://en.yna.co.kr/RSS/nk.xml": {
-      "title": "(LEAD) N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day",
-      "link": "https://en.yna.co.kr/view/AEN20270102000251315",
-      "checkedAt": "2027-01-02T01:59:02.554Z",
+      "title": "Today in Korean history",
+      "link": "https://en.yna.co.kr/view/AEN20270102001000315",
+      "checkedAt": "2027-01-02T09:08:45.308Z",
       "stale": false
     },
     "https://www.radiookapi.net/feed": {
-      "title": "Kisangani : 53 détenus préventifs libérés à l&#039;occasion du Nouvel An",
-      "link": "https://www.radiookapi.net/2027/01/02/actualite/justice/kisangani-53-detenus-preventifs-liberes-loccasion-du-nouvel",
-      "checkedAt": "2027-01-02T01:59:01.695Z",
+      "title": "Nord-Kivu : près de 50 victimes d’abus et d’exploitation sexuels accompagnées vers leur réinsertion socioéconomique",
+      "link": "https://www.radiookapi.net/2027/01/02/actualite/societe/nord-kivu-pres-de-50-victimes-dabus-et-dexploitation-sexuels",
+      "checkedAt": "2027-01-02T09:08:44.559Z",
       "stale": false
     },
     "https://politiken.dk/rss/senestenyt.rss": {
-      "title": "Demokrater vil bruge flertal til at stoppe Trumps krig mod Iran",
-      "link": "https://politiken.dk/internationalt/art11116045/Demokrater-vil-bruge-flertal-til-at-stoppe-Trumps-krig-mod-Iran",
-      "checkedAt": "2027-01-02T01:59:01.682Z",
+      "title": "3.000 boligejere har fejlagtigt fået fjernet deres skattestop",
+      "link": "https://politiken.dk/danmark/art11113070/3.000-boligejere-har-fejlagtigt-f%C3%A5et-fjernet-deres-skattestop",
+      "checkedAt": "2027-01-02T09:08:44.483Z",
       "stale": false
     },
     "https://www.lanation.dj/feed/": {
       "title": "Le Président Guelleh exprime ses meilleurs vœux à ses compatriotes, à l’approche du nouvel An 2027",
       "link": "https://www.lanation.dj/le-president-guelleh-exprime-ses-meilleurs-voeux-a-ses-compatriotes-a-lapproche-du-nouvel-an-2027/",
-      "checkedAt": "2027-01-02T01:59:03.366Z",
+      "checkedAt": "2027-01-02T09:08:49.229Z",
       "stale": false
     },
     "https://dominicanewsonline.com/news/feed/": {
       "title": "PUBLIC SERVICE ANNOUNCEMENT: Traffic Thursday",
       "link": "https://dominicanewsonline.com/news/homepage/public-service-announcement-traffic-thursday/",
-      "checkedAt": "2027-01-02T01:59:01.803Z",
+      "checkedAt": "2027-01-02T09:08:44.761Z",
       "stale": false
     },
     "https://listindiario.com/rss/home.xml": {
-      "title": "Trump da sus razones para nuevo ataque a Irán y le advierte que les iría peor si responden",
+      "title": "Trump da sus razones sobre nuevo ataque a Irán; advierte que les iría peor si responden",
       "link": "https://listindiario.com/las-mundiales/ee-uu/20270101/trump-da-razones-nuevo-ataque-iran-le-advierte-les-iria-peor-responden_935825.html",
-      "checkedAt": "2027-01-02T01:59:01.801Z",
+      "checkedAt": "2027-01-02T09:08:44.622Z",
       "stale": false
     },
     "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Así fue el inicio del ataque de EE. UU. e Israel contra Irán",
-      "link": "https://eluniverso.com/internacional/asia/asi-fue-el-inicio-del-ataque-de-ee-uu-e-israel-contra-iran-nota/",
-      "checkedAt": "2027-01-02T01:59:01.969Z",
+      "title": "Confirman muerte de importante político iraní por ataque de EE. UU. e Israel",
+      "link": "https://eluniverso.com/internacional/asia/confirman-muerte-de-importante-politico-irani-por-ataque-de-ee-uu-e-israel-nota/",
+      "checkedAt": "2027-01-02T09:08:44.731Z",
       "stale": false
     },
     "https://www.almasryalyoum.com/rss/rssfeeds": {
       "title": "لماذا نعشق «جلد النمر»؟ «نقشة الحيوانات».. اتجاه يستمر للأبد",
       "link": "https://www.almasryalyoum.com/news/details/2109351",
-      "checkedAt": "2027-01-02T01:59:01.938Z",
+      "checkedAt": "2027-01-02T09:08:44.769Z",
       "stale": false
     },
     "https://www.diariocolatino.com/feed/": {
-      "title": "El iraní Jamenei y el comandante de la Guardia Revolucionaria Islámica, alcanzados en un búnker",
-      "link": "https://www.diariocolatino.com/el-irani-jamenei-y-el-comandante-de-la-guardia-revolucionaria-islamica-alcanzados-en-un-bunker/",
-      "checkedAt": "2027-01-02T01:59:02.482Z",
+      "title": "Ampliación: Estados Unidos e Israel lanzan nuevos ataques contra Irán",
+      "link": "https://www.diariocolatino.com/ampliacion-estados-unidos-e-israel-lanzan-nuevos-ataques-contra-iran/",
+      "checkedAt": "2027-01-02T09:08:45.274Z",
       "stale": false
     },
     "https://ahoraeg.com/feed/": {
-      "title": "Rescatan a un bebé de dos meses abandonado en una vivienda en Kogo durante la noche de Año Nuevo",
-      "link": "https://ahoraeg.com/sociedad/sucesos/2027/01/01/rescatan-a-un-bebe-de-dos-meses-abandonado-en-una-vivienda-en-kogo-durante-la-noche-de-ano-nuevo/",
-      "checkedAt": "2027-01-02T01:59:02.095Z",
+      "title": "Asaltan el juzgado de Añisok y se llevan un saco de marihuana custodiada",
+      "link": "https://ahoraeg.com/sociedad/2027/01/02/asaltan-el-juzgado-de-anisok-y-se-llevan-un-saco-de-marihuana-custodiada/",
+      "checkedAt": "2027-01-02T09:08:44.956Z",
       "stale": false
     },
     "https://awate.com/feed/": {
       "title": "The Demons of the Horn of Africa",
       "link": "https://awate.com/the-demons-of-the-horn-of-africa/",
-      "checkedAt": "2027-01-02T01:59:02.099Z",
+      "checkedAt": "2027-01-02T09:08:44.883Z",
       "stale": false
     },
     "https://www.postimees.ee/rss": {
-      "title": "President: Colombia sõjavägi tappis rünnakus narkojõugule 31 inimest",
-      "link": "https://maailm.postimees.ee/8610860/president-colombia-sojavagi-tappis-runnakus-narkojougule-31-inimest",
-      "checkedAt": "2027-01-02T01:59:02.882Z",
+      "title": "Kerdo Mölder teatas, et ansambel Respekt paneb pillid kotti ja läheb pikemale puhkusele: toss on väljas ja vaim on murdunud!",
+      "link": "https://elu24.postimees.ee/8610796/kerdo-molder-teatas-et-ansambel-respekt-paneb-pillid-kotti-ja-laheb-pikemale-puhkusele-toss-on-valjas-ja-vaim-on-murdunud",
+      "checkedAt": "2027-01-02T09:08:46.131Z",
       "stale": false
     },
     "https://www.independentnews.co.sz/feed.xml": {
       "title": "Every sexual engagement is rape until the man can prove consent for penetration.",
       "link": "https://www.independentnews.co.sz/news/africa/every-sexual-engagement-is-rape-until-the-man-can-prove-consent-for-penetration",
-      "checkedAt": "2027-01-02T01:59:09.440Z",
+      "checkedAt": "2027-01-02T09:08:52.073Z",
       "stale": false
     },
     "https://capitalethiopia.com/feed/": {
       "title": "National Bank records 90.7 billion birr gold revaluation loss in 2025/26",
       "link": "https://capitalethiopia.com/2026/12/31/national-bank-records-90-7-billion-birr-gold-revaluation-loss-in-2025-26/",
-      "checkedAt": "2027-01-02T01:59:02.603Z",
+      "checkedAt": "2027-01-02T09:08:45.116Z",
       "stale": false
     },
     "https://www.fbcnews.com.fj/feed/": {
-      "title": "Ranveer Singh to reunite with Aditya Dhar",
-      "link": "https://www.fbcnews.com.fj/entertainment/ranveer-singh-to-reunite-with-aditya-dhar/",
-      "checkedAt": "2027-01-02T01:59:03.583Z",
+      "title": "Lana Del Rey announces two new albums, ‘Stove’ and ‘You’ve Got a Friend’",
+      "link": "https://www.fbcnews.com.fj/entertainment/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend/",
+      "checkedAt": "2027-01-02T09:08:55.155Z",
       "stale": false
     },
     "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss": {
-      "title": "Trump: Yhdysvallat iski Iraniin",
+      "title": "Yhdysvaltain suurlähetystöihin Riadissa ja Bagdadissa isketty",
       "link": "https://yle.fi/a/74-20212869?origin=rss",
-      "checkedAt": "2027-01-02T01:59:03.776Z",
+      "checkedAt": "2027-01-02T09:08:46.304Z",
       "stale": false
     },
     "https://www.gabonreview.com/feed/": {
       "title": "Carburant, immigration, effort : les vœux sans fard d’Oligui Nguema à la Nation",
       "link": "https://www.gabonreview.com/carburant-immigration-effort-les-voeux-sans-fard-doligui-nguema-a-la-nation/",
-      "checkedAt": "2027-01-02T01:59:03.982Z",
+      "checkedAt": "2027-01-02T09:08:46.341Z",
       "stale": false
     },
     "https://thepoint.gm/posts/rss/xml": {
       "title": "Presidential Media Dinner: Barrow calls for positive image as GPU demands progress",
       "link": "https://thepoint.gm/africa/gambia/headlines/presidential-media-dinner-barrow-calls-for-positive-image-as-gpu-demands-progress",
-      "checkedAt": "2027-01-02T01:59:03.438Z",
+      "checkedAt": "2027-01-02T09:08:45.947Z",
       "stale": false
     },
     "https://netgazeti.ge/feed/": {
@@ -431,561 +431,561 @@
       "stale": true
     },
     "https://www.myjoyonline.com/feed/": {
-      "title": "Bawumia: Private sector, not government, should fund new power plants",
-      "link": "https://www.myjoyonline.com/bawumia-private-sector-not-government-should-fund-new-power-plants/",
-      "checkedAt": "2027-01-02T01:59:03.625Z",
+      "title": "Inusah Fuseini explains why Mills-era constitutional review recommendations were not implemented",
+      "link": "https://www.myjoyonline.com/inusah-fuseini-explains-why-mills-era-constitutional-review-recommendations-were-not-implemented/",
+      "checkedAt": "2027-01-02T09:08:46.115Z",
       "stale": false
     },
     "https://www.ertnews.gr/feed/": {
-      "title": "Τραμπ: Συνέντευξη Τύπου σήμερα για τις νέες επιθέσεις στο Ιράν",
-      "link": "https://www.ertnews.gr/eidiseis/tramp-synenteyksi-typou-simera-gia-tis-nees-epitheseis-sto-iran/",
-      "checkedAt": "2027-01-02T01:59:04.078Z",
+      "title": "Μαρτυρία Έλληνα από τη Ντόχα στο ΕΡΤnews: Ξυπνήσαμε στις 4 τα ξημερώματα από τον συναγερμό, είμαστε σε ετοιμότητα",
+      "link": "https://www.ertnews.gr/eidiseis/martyria-ellina-apo-ti-ntoxa-sto-ertnews-ksypnisame-stis-4-ta-ksimeromata-apo-ton-synagermo-eimaste-se-etoimotita/",
+      "checkedAt": "2027-01-02T09:08:46.617Z",
       "stale": false
     },
     "https://www.nowgrenada.com/feed/": {
       "stale": true
     },
     "https://www.prensalibre.com/feed/": {
-      "title": "Comunicaciones cierra otro año para el olvido y vuelve a mirar de reojo el descenso",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/comunicaciones-cierra-otro-ano-para-el-olvido-y-vuelve-a-mirar-de-reojo-el-descenso-breaking/",
-      "checkedAt": "2027-01-02T01:59:03.770Z",
+      "title": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-trump-vuelve-a-ordenar-un-ataque-contra-iran-y-por-que-ahora-dias-despues-del-ataque-contra-cuba/",
+      "checkedAt": "2027-01-02T09:08:49.551Z",
       "stale": false
     },
     "https://www.guineenews.org/feed/": {
       "title": "Axe Boffa-Boké: deux jeunes tués et deux autres grièvement blessés dans un accident",
       "link": "https://guineenews.org/2027/01/02/axe-boffa-boke-deux-jeunes-tues-et-deux-autres-grievement-blesses-dans-un-accident/",
-      "checkedAt": "2027-01-02T01:59:04.649Z",
+      "checkedAt": "2027-01-02T09:08:46.915Z",
       "stale": false
     },
     "http://www.odemocratagb.com/?feed=rss2": {
       "title": "PASSAGEM DE ANO: Autoridades reforçam segurança e definem quatro locais para fogos de artifício em Bissau",
       "link": "https://www.odemocratagb.com/?p=60693",
-      "checkedAt": "2027-01-02T01:59:04.133Z",
+      "checkedAt": "2027-01-02T09:08:46.805Z",
       "stale": false
     },
     "https://kaieteurnewsonline.com/feed/": {
       "title": "Eagles United hunt glory, Riddim Squad chase K&S history tonight",
       "link": "https://kaieteurnewsonline.com/2027/01/01/eagles-united-hunt-glory-riddim-squad-chase-ks-history-tonight/",
-      "checkedAt": "2027-01-02T01:59:03.810Z",
+      "checkedAt": "2027-01-02T09:08:46.520Z",
       "stale": false
     },
     "https://lenouvelliste.com/feed": {
       "title": "Commemoration of the 223rd Anniversary of Independence at the National Palace",
       "link": "https://lenouvelliste.com/en/article/275430/commemoration-of-the-223rd-anniversary-of-independence-at-the-national-palace",
-      "checkedAt": "2027-01-02T01:59:04.643Z",
+      "checkedAt": "2027-01-02T09:08:47.131Z",
       "stale": false
     },
     "https://proceso.hn/feed/": {
-      "title": "En marzo podría ampliarse la distribución de agua potable en la capital, según la Alcaldía",
-      "link": "https://proceso.hn/en-marzo-podria-ampliarse-la-distribucion-de-agua-potable-en-la-capital-segun-la-alcaldia/",
-      "checkedAt": "2027-01-02T01:59:04.489Z",
+      "title": "Trump dice que los ataques en Irán tomarán «mucho tiempo; lo que sea necesario»",
+      "link": "https://proceso.hn/trump-dice-que-los-ataques-en-iran-tomaran-mucho-tiempo-lo-que-sea-necesario/",
+      "checkedAt": "2027-01-02T09:08:47.118Z",
       "stale": false
     },
     "https://telex.hu/rss": {
-      "title": "Sokan idén sem tartották be a tűzijátékozás szabályait, a rendőrök 40 emberrel szemben intézkedtek",
-      "link": "https://telex.hu/belfold/2027/01/01/rendorseg-pirotechnikai-eszkozok-intezkedesek",
-      "checkedAt": "2027-01-01T12:49:38.966Z",
-      "stale": true
+      "title": "Montenegróban 13 év alatt nem használhatják a közösségi médiát a gyerekek",
+      "link": "https://telex.hu/techtud/2027/01/02/montenegro-kozossegi-media-hasznalat-gyerekek",
+      "checkedAt": "2027-01-02T09:08:46.716Z",
+      "stale": false
     },
     "https://www.ruv.is/rss/frettir": {
-      "title": "Banda­rík­in og Ísrael gera loft­árás­ir á Íran",
-      "link": "https://www.ruv.is/frettir/innlent/2027-01-01-bandarikin-og-israel-gera-loftarasir-a-iran-497459/",
-      "checkedAt": "2027-01-02T01:59:04.320Z",
+      "title": "Skaupið 2026: „Helvíti gott“",
+      "link": "https://www.ruv.is/frettir/innlent/2027-01-02-skaupid-2026-helviti-gott-497479/",
+      "checkedAt": "2027-01-02T09:08:46.849Z",
       "stale": false
     },
     "https://www.antaranews.com/rss/terkini.xml": {
-      "title": "Layanan SIM Keliling pada Sabtu tersedia di lima lokasi di Jakarta",
-      "link": "https://www.antaranews.com/berita/5946787/layanan-sim-keliling-pada-sabtu-tersedia-di-lima-lokasi-di-jakarta",
-      "checkedAt": "2027-01-02T01:59:05.003Z",
+      "title": "Kemenpar lakukan penyambutan wisatawan perdana 2027 di 3 pintu masuk",
+      "link": "https://www.antaranews.com/berita/5947311/kemenpar-lakukan-penyambutan-wisatawan-perdana-2027-di-3-pintu-masuk",
+      "checkedAt": "2027-01-02T09:08:47.803Z",
       "stale": false
     },
     "https://www.irna.ir/rss": {
       "title": "انجام عملیات گسترده پهپادی ارتش علیه دشمن متجاوز",
       "link": "https://www.irna.ir/news/86365584/%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B1%D8%AA%D8%B4-%D8%B9%D9%84%DB%8C%D9%87-%D8%AF%D8%B4%D9%85%D9%86-%D9%85%D8%AA%D8%AC%D8%A7%D9%88%D8%B2",
       "checkedAt": "2027-01-02T01:59:05.150Z",
-      "stale": false
+      "stale": true
     },
     "https://almadapaper.net/rss": {
       "stale": true
     },
     "https://www.rte.ie/feeds/rss/?index=/news/": {
-      "title": "Trump confirms Iran strikes, warns against retaliation",
-      "link": "https://www.rte.ie/news/world/2027/0101/1604484-us-iran-israel/",
-      "checkedAt": "2027-01-02T01:59:04.627Z",
+      "title": "Trump warns strikes on Iran not finished 'by a long shot'",
+      "link": "https://www.rte.ie/news/2027/0102/1604489-iran-middle-east/",
+      "checkedAt": "2027-01-02T09:08:47.271Z",
       "stale": false
     },
     "https://www.ynet.co.il/Integration/StoryRss2.xml": {
-      "title": "לראשונה באיראן, ובפעם השנייה אי פעם: ארה\"ב השתמשה ב\"אם כל הפצצות\"",
-      "link": "https://www.ynet.co.il/news/article/hkmo2abfml",
-      "checkedAt": "2027-01-02T01:59:04.757Z",
+      "title": "שני פצועים בזירת נפילה במזרח ירושלים, כל המקומות הקדושים נסגרו למתפללים",
+      "link": "https://www.ynet.co.il/news/article/rkbbi4uf7g",
+      "checkedAt": "2027-01-02T09:08:47.280Z",
       "stale": false
     },
     "https://www.ansa.it/sito/ansait_rss.xml": {
       "title": "Ivan Graziani, 30 anni senza il talento incompreso del rock",
       "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/31/ivan-graziani-30-anni-senza-il-talento-incompreso-del-rock_6043022a-603a-4ae9-b3d4-a45d15adf778.html",
-      "checkedAt": "2027-01-02T01:59:05.634Z",
+      "checkedAt": "2027-01-02T09:08:48.146Z",
       "stale": false
     },
     "https://jamaica-gleaner.com/feed/rss.xml": {
       "title": "Cops seal wage deal - Agreement includes $80,000 performance payment, one-off grant and 5 per cent increases",
       "link": "http://jamaica-gleaner.com/article/news/20270101/cops-seal-wage-deal-agreement-includes-80000-performance-payment-one-grant",
-      "checkedAt": "2027-01-02T01:59:04.857Z",
+      "checkedAt": "2027-01-02T09:08:47.656Z",
       "stale": false
     },
     "https://mainichi.jp/rss/etc/mainichi-flash.rss": {
-      "title": "天皇陛下「安らかでよい年に。世界の人々の幸せ祈る」　一般参賀",
-      "link": "https://mainichi.jp/articles/20270102/k00/00m/040/022000c",
-      "checkedAt": "2027-01-02T01:59:05.115Z",
+      "title": "読む政治:「対話の扉、強引に開いた」言論NPO工藤代表に聞く日中関係",
+      "link": "https://mainichi.jp/articles/20261230/k00/00m/010/260000c",
+      "checkedAt": "2027-01-02T09:08:47.738Z",
       "stale": false
     },
     "https://almamlakatv.com/rss.xml": {
-      "title": "السعودية والإمارات والكويت تتصدى لتهديدات جوية إيرانية",
-      "link": "https://almamlakatv.com/ar/news/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AA%D8%B5%D8%AF%D9%89-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
-      "checkedAt": "2027-01-02T01:59:05.195Z",
+      "title": "خبير عسكري: استخدام \"أم القنابل\" يحمل رسائل تدميرية ونفسية ويستهدف إحداث صدمة واسعة",
+      "link": "https://almamlakatv.com/ar/news/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D9%8A%D8%AD%D9%85%D9%84-%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1%D9%8A%D8%A9-%D9%88%D9%86%D9%81%D8%B3%D9%8A%D8%A9-%D9%88%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A5%D8%AD%D8%AF%D8%A7%D8%AB-%D8%B5%D8%AF%D9%85%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9",
+      "checkedAt": "2027-01-02T09:08:47.956Z",
       "stale": false
     },
     "https://egemen.kz/rss": {
-      "title": "Дастан Сатпаев тағы да «Бернли» сапынан тыс қалды",
-      "link": "https://egemen.kz/news/dastan-satpaev-tagy-da-bernli-sapynan-tys-qaldy",
-      "checkedAt": "2027-01-02T01:59:06.875Z",
+      "title": "Бүгін шетелдік валюта бағамы қандай?",
+      "link": "https://egemen.kz/news/bugin-sheteldik-valyuta-bagamy-qanday",
+      "checkedAt": "2027-01-02T09:08:48.707Z",
       "stale": false
     },
     "https://www.standardmedia.co.ke/rss/headlines.php": {
-      "title": "Inside Ruto's tense New Year's Eve interview with journalists",
-      "link": "https://www.standardmedia.co.ke/article/2001565217/inside-ruto-s-tense-new-year-s-eve-interview-with-journalists",
-      "checkedAt": "2027-01-02T01:59:05.535Z",
+      "title": "Resetting your finances after an expensive December",
+      "link": "https://www.standardmedia.co.ke/article/2001565224/resetting-your-finances-after-an-expensive-december",
+      "checkedAt": "2027-01-02T09:08:48.165Z",
       "stale": false
     },
     "https://bpa.org.ki/feed/": {
       "title": "“All Is Well”",
       "link": "https://bpa.org.ki/all-is-well/",
-      "checkedAt": "2027-01-02T01:59:06.560Z",
+      "checkedAt": "2027-01-02T09:08:49.561Z",
       "stale": false
     },
     "https://www.alraimedia.com/rssFeed/0": {
-      "title": "«رويترز»: دوي 3 انفجارات في مشهد شمال شرق إيران",
-      "link": "https://www.alraimedia.com/article/10887696/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D8%AF%D9%88%D9%8A-3-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B4%D9%87%D8%AF-%D8%B4%D9%85%D8%A7%D9%84-%D8%B4%D8%B1%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-      "checkedAt": "2027-01-02T01:59:05.593Z",
+      "title": "البديوي يدين الاعتداءات الإيرانية على دول «التعاون»: استباحة سيادة الدول وترويع الآمنين أعمال مشينة لا تسوغها أي ذرائع",
+      "link": "https://www.alraimedia.com/article/10887714/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%A8%D8%AF%D9%8A%D9%88%D9%8A-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D8%A8%D8%A7%D8%AD%D8%A9-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D9%88%D8%AA%D8%B1%D9%88%D9%8A%D8%B9-%D8%A7%D9%84%D8%A2%D9%85%D9%86%D9%8A%D9%86-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%85%D8%B4%D9%8A%D9%86%D8%A9-%D9%84%D8%A7-%D8%AA%D8%B3%D9%88%D8%BA%D9%87%D8%A7-%D8%A3%D9%8A-%D8%B0%D8%B1%D8%A7%D8%A6%D8%B9",
+      "checkedAt": "2027-01-02T09:08:48.187Z",
       "stale": false
     },
     "https://kabar.kg/rss.xml": {
-      "title": "Кытайда айлана-чөйрөнү булгаган бардык булактар каттоого алынат",
-      "link": "https://kabar.kg/news/kytajda-ajlana-chjrn-bulgagan-bardyk-bulaktar-kattoogo-alynat/",
-      "checkedAt": "2027-01-02T01:59:06.537Z",
+      "title": "Жакынкы Чыгыштагы кырдаалдан улам Дубай аэропортторунда каттамдар токтотулууда",
+      "link": "https://kabar.kg/news/zhakynky-chygyshtagy-kyrdaaldan-ulam-dubaj-aeroporttorunda-kattamdar-toktotuluuda/",
+      "checkedAt": "2027-01-02T09:08:49.141Z",
       "stale": false
     },
     "https://laotiantimes.com/feed/": {
-      "title": "Maniformer Supplies Simulation Assets Behind RoboColiseum II, the Benchmark Used in GPT-Ada’s 58.4 Robotics Score",
-      "link": "https://laotiantimes.com/2027/01/01/maniformer-supplies-simulation-assets-behind-robocoliseum-ii-the-benchmark-used-in-gpt-adas-58-4-robotics-score/",
-      "checkedAt": "2027-01-02T01:59:06.520Z",
+      "title": "Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality",
+      "link": "https://laotiantimes.com/2027/01/02/global-times-from-oil-powerhouse-to-robotics-hub-chinese-firms-turn-middle-east-ai-ambitions-into-reality/",
+      "checkedAt": "2027-01-02T09:08:49.155Z",
       "stale": false
     },
     "https://www.lsm.lv/rss/": {
-      "title": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju dati",
-      "link": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-29-miljonu-lietotaju-dati.a678257/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "checkedAt": "2027-01-02T01:59:06.027Z",
+      "title": "Kāpēc smagi dzīves apstākļi cilvēkus ietekmē atšķirīgi? Analizē psihiatrs",
+      "link": "https://www.lsm.lv/raksts/dzive-stils/ikdienai/02.01.2027-kapec-smagi-dzives-apstakli-cilvekus-ietekme-atskirigi-analize-psihiatrs.a676049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "checkedAt": "2027-01-02T09:08:48.741Z",
       "stale": false
     },
     "https://www.annahar.com/rss": {
-      "title": "مأزق الجيش اللبناني!",
-      "link": "https://www.annahar.com/articles/annahar-writers/380090/%D9%85%D8%A3%D8%B2%D9%82-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A",
-      "checkedAt": "2027-01-02T01:59:09.561Z",
+      "title": "أجواء مغلقة ورحلات معلّقة... كيف تأثّّرت حركة الطيران بالتصعيد",
+      "link": "https://www.annahar.com/arab-world/380464/%D8%A3%D8%AC%D9%88%D8%A7-%D9%85%D8%BA%D9%84%D9%82%D8%A9-%D9%88%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D8%B9%D9%84%D9%82%D8%A9-%D9%83%D9%8A%D9%81-%D8%AA%D8%A3%D8%AB%D8%B1%D8%AA-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
+      "checkedAt": "2027-01-02T09:08:48.809Z",
       "stale": false
     },
     "https://www.lestimes.com/?feed=rss2": {
       "title": "Matsoso stands firm on merit-based police recruitment",
       "link": "https://lestimes.com/?p=92303",
-      "checkedAt": "2027-01-02T01:59:09.066Z",
+      "checkedAt": "2027-01-02T09:08:53.077Z",
       "stale": false
     },
     "https://liberianinvestigator.com/feed/": {
       "title": "Liberia Scraps GST, Brings In 15% VAT That Reaches More Goods and Services",
       "link": "https://liberianinvestigator.com/liberia-15-percent-vat-replaces-gst/",
-      "checkedAt": "2027-01-02T01:59:06.552Z",
+      "checkedAt": "2027-01-02T09:08:49.557Z",
       "stale": false
     },
     "https://www.libyaherald.com/feed/": {
       "title": "NOC achieves its highest production levels in 2026 with 1,438,560 barrels per day - the highest since 2013",
       "link": "https://libyaherald.com/2027/01/noc-achieves-its-highest-production-levels-in-2026-with-1438560-barrels-per-day-the-highest-since-2013/",
-      "checkedAt": "2027-01-02T01:59:06.888Z",
+      "checkedAt": "2027-01-02T09:08:49.954Z",
       "stale": false
     },
     "https://www.lie-zeit.li/feed/": {
-      "title": "Italien-Trip zu Jahresbeginn",
-      "link": "https://www.lie-zeit.li/2027/01/italien-trip-zu-jahresbeginn/",
-      "checkedAt": "2027-01-02T01:59:07.107Z",
+      "title": "Der FC Vaduz ab 2. Januar 2027 in der Vorbereitung",
+      "link": "https://www.lie-zeit.li/2027/01/der-fc-vaduz-ab-2-januar-2027-in-der-vorbereitung/",
+      "checkedAt": "2027-01-02T09:08:50.041Z",
       "stale": false
     },
     "https://www.lrt.lt/?rss": {
-      "title": "„Premier“ lygos 19-ojo turo starte tris taškus įsirašė „Leeds United“ klubas",
-      "link": "https://www.lrt.lt/naujienos/sportas/10/3162146/premier-lygos-19-ojo-turo-starte-tris-taskus-isirase-leeds-united-klubas",
-      "checkedAt": "2027-01-02T01:59:06.186Z",
+      "title": "Stebėkite tiesiogiai: komentarai po Nacionalinio saugumo komisijos posėdžio",
+      "link": "https://www.lrt.lt/naujienos/lietuvoje/2/3163033/stebekite-tiesiogiai-komentarai-po-nacionalinio-saugumo-komisijos-posedzio",
+      "checkedAt": "2027-01-02T09:08:49.063Z",
       "stale": false
     },
     "https://www.wort.lu/rss": {
-      "title": "Ein Land, vier Sprachen, null Strategie?",
-      "link": "https://www.wort.lu/kultur/ein-land-vier-sprachen-null-strategie/166470978.html",
-      "checkedAt": "2027-01-02T01:59:06.681Z",
+      "title": "Schottland: Liebe auf den zweiten Blick?",
+      "link": "https://www.wort.lu/panorama/schottland-liebe-auf-den-zweiten-blick/166894798.html",
+      "checkedAt": "2027-01-02T09:08:49.605Z",
       "stale": false
     },
     "https://www.lexpress.mg/feeds/posts/default?alt=rss": {
-      "title": "DISCOURS DE FIN D’ANNÉE  - Le chef de l’État face aux défis et aux perspectives de 2027",
-      "link": "https://www.lexpress.mg/2026/12/discours-de-fin-dannee-le-chef-de-letat.html",
-      "checkedAt": "2027-01-02T01:59:06.780Z",
+      "title": "DISCOURS DE FIN D’ANNÉE - Le chef de l’État place la souveraineté au cœur de son combat",
+      "link": "https://www.lexpress.mg/2027/01/discours-de-fin-dannee-le-chef-de-letat.html",
+      "checkedAt": "2027-01-02T09:08:49.490Z",
       "stale": false
     },
     "https://www.nyasatimes.com/feed/": {
-      "title": "National Advocacy Platform says Malawians must keep hope alive",
-      "link": "https://www.nyasatimes.com/national-advocacy-platform-says-malawians-must-keep-hope-alive/?utm_source=rss&utm_medium=rss&utm_campaign=national-advocacy-platform-says-malawians-must-keep-hope-alive",
-      "checkedAt": "2027-01-02T01:59:07.854Z",
+      "title": "DPP needs reflection and soul-searching, says Dulani",
+      "link": "https://www.nyasatimes.com/dpp-needs-reflection-and-soul-searching-says-dulani/?utm_source=rss&utm_medium=rss&utm_campaign=dpp-needs-reflection-and-soul-searching-says-dulani",
+      "checkedAt": "2027-01-02T09:08:49.956Z",
       "stale": false
     },
     "https://www.bharian.com.my/feed": {
-      "title": "Polis siasat kemungkinan sindiket Devid Udin terbabit pembiayaan politik",
-      "link": "https://www.bharian.com.my/berita/nasional/2027/01/1785950/polis-siasat-kemungkinan-sindiket-devid-udin-terbabit-pembiayaan",
-      "checkedAt": "2027-01-02T01:59:06.762Z",
+      "title": "Iran larang kapal tangki minyak berlabuh di terminal Teluk Parsi, Laut Oman",
+      "link": "https://www.bharian.com.my/dunia/asia/2027/01/1786645/iran-larang-kapal-tangki-minyak-berlabuh-di-terminal-teluk-parsi-laut",
+      "checkedAt": "2027-01-02T09:08:49.666Z",
       "stale": false
     },
     "https://psmnews.mv/feed": {
-      "title": "ޔޫކޭގައި ދުންފަތުގެ ޖެނަރޭޝަނަލް ބޭން ކަނޑައެޅުމުން ރައީސް ތަހުނިޔާ ފޮނުއްވައިފި",
-      "link": "https://psmnews.mv/196017",
-      "checkedAt": "2027-01-02T01:59:06.871Z",
+      "title": "އަސާސީ ޚިދުމަތްތައް މެދުނުކެނޑޭނެކަން ކަށަވަރުކޮށް، ފިޔަވަޅުތައް އެޅުމަށް ނިންމަވައިފި",
+      "link": "https://psmnews.mv/196043",
+      "checkedAt": "2027-01-02T09:08:50.216Z",
       "stale": false
     },
     "https://malijet.com/feed": {
       "title": "Partis politiques au Mali : Assimi Goïta explique le report des concertations",
       "link": "https://malijet.com/actualite-politique-au-mali/313525-partis-politiques-au-mali-assimi-goita-explique-le-report.html",
-      "checkedAt": "2027-01-02T01:59:07.562Z",
+      "checkedAt": "2027-01-02T09:08:50.084Z",
       "stale": false
     },
     "https://newsbook.com.mt/feed/": {
-      "title": "Destinazzjoni ġdida minn u lejn Malta mis-sena d-dieħla",
-      "link": "https://newsbook.com.mt/destinazzjoni-gdida-minn-u-lejn-malta-mis-sena-d-diehla/",
-      "checkedAt": "2027-01-02T01:59:07.253Z",
+      "title": "Qabel jinfetħu l-bibien tal-knisja, Hector ikun diġà ħaseb f’kollox",
+      "link": "https://newsbook.com.mt/qabel-jinfethu-l-bibien-tal-knisja-hector-ikun-diga-haseb-fkollox/",
+      "checkedAt": "2027-01-02T09:08:50.090Z",
       "stale": false
     },
     "https://marshallislandsjournal.com/feed/": {
       "title": "Family with 2 NY babies",
       "link": "https://marshallislandsjournal.com/family-with-2-ny-babies/",
-      "checkedAt": "2027-01-02T01:59:06.753Z",
+      "checkedAt": "2027-01-02T09:08:49.658Z",
       "stale": false
     },
     "https://www.alakhbar.info/latest/rss/": {
       "title": "أمريكا وإسرائيل تهاجمان إيران مجددا وانفجارات في أنحاء واسعة من إيران",
       "link": "https://www.alakhbar.info/6b383135efe5970001b0f977/",
-      "checkedAt": "2027-01-02T01:59:07.137Z",
+      "checkedAt": "2027-01-02T09:08:49.863Z",
       "stale": false
     },
     "https://newsmoris.com/feed/": {
       "title": "Mumpara Suffers Facial Injury after 2 Lions Clash at Casela Nature Parks",
       "link": "https://newsmoris.com/mumpara-suffers-facial-injury-after-2-lions-clash-at-casela-nature-parks/",
-      "checkedAt": "2027-01-02T01:59:08.452Z",
+      "checkedAt": "2027-01-02T09:08:51.760Z",
       "stale": false
     },
     "https://www.jornada.com.mx/rss/edicion.xml?v=1": {
       "title": "Editorial: 2026: desigualdad y violencia imperial",
       "link": "https://www.jornada.com.mx/2026/12/31/opinion/002a1edi?partner=rss",
-      "checkedAt": "2027-01-02T01:59:07.178Z",
+      "checkedAt": "2027-01-02T09:08:50.064Z",
       "stale": false
     },
     "https://www.rnz.co.nz/rss/pacific_federated-states-of-micronesia.xml": {
       "title": "Micronesian leaders urge people-first approach to US-China rivalry",
       "link": "https://www.rnz.co.nz/news/pacific/2292218/micronesian-leaders-urge-people-first-approach-to-us-china-rivalry",
-      "checkedAt": "2027-01-02T01:59:07.365Z",
+      "checkedAt": "2027-01-02T09:08:50.097Z",
       "stale": false
     },
     "https://monacolife.net/feed/": {
-      "title": "Monaco faces major rail disruption in 2027, including 12 days without trains",
-      "link": "https://monacolife.net/monaco-train-disruptions-2027-key-dates/",
-      "checkedAt": "2027-01-02T01:59:08.848Z",
+      "title": "From three convictions to 36: how Monaco learned to catch dirty money",
+      "link": "https://monacolife.net/monaco-money-laundering-convictions-dirty-money/",
+      "checkedAt": "2027-01-02T09:08:51.630Z",
       "stale": false
     },
     "https://ikon.mn/rss": {
-      "title": "Шинэ оны эхний өдөр АНУ, Израилийн талууд Ираны нутаг дэвсгэрт агаараас довтолж эхэллээ",
-      "link": "https://ikon.mn/n/3sp1",
-      "checkedAt": "2027-01-02T01:59:09.621Z",
+      "title": "Ойрх Дорнодын бүс нутагт оршин суугаа болон зорчихоор төлөвлөж буй Монгол Улсын иргэдийн анхааралд",
+      "link": "https://ikon.mn/n/3sp7",
+      "checkedAt": "2027-01-02T09:08:52.422Z",
       "stale": false
     },
     "https://www.vijesti.me/rss": {
-      "title": "Lids junajted koristi sve što Premijer liga nudi: \"Paunovi\"...",
-      "link": "https://sport.vijesti.me/fudbal/844208/lids-junajted-koristi-sve-sto-premijer-liga-nudi-paunovi-privremeno-u-top-4",
-      "checkedAt": "2027-01-02T01:59:07.570Z",
+      "title": "Od Podgorice do Majamija - mala Filimona na velikoj teniskoj sceni",
+      "link": "https://sport.vijesti.me/tenis/844200/od-podgorice-do-majamija-mala-filimona-na-velikoj-teniskoj-sceni",
+      "checkedAt": "2027-01-02T09:08:50.279Z",
       "stale": false
     },
     "https://www.hespress.com/feed": {
-      "title": "أزروال يتتبع رحلة راع رحال بالمغرب",
-      "link": "https://www.hespress.com/%d8%a3%d8%b2%d8%b1%d9%88%d8%a7%d9%84-%d9%8a%d8%aa%d8%aa%d8%a8%d8%b9-%d8%b1%d8%ad%d9%84%d8%a9-%d8%b1%d8%a7%d8%b9-%d8%b1%d8%ad%d8%a7%d9%84-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1865034.html",
-      "checkedAt": "2027-01-02T01:59:07.488Z",
+      "title": "المغرب يوسع عرض المنتجات الصحية",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%88%d8%b3%d8%b9-%d8%b9%d8%b1%d8%b6-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a%d8%a9-1865255.html",
+      "checkedAt": "2027-01-02T09:08:50.214Z",
       "stale": false
     },
     "https://clubofmozambique.com/feed/": {
-      "title": "End of the year transition: Fireworks for 20 minutes",
-      "link": "https://clubofmozambique.com/news/end-of-the-year-transition-fireworks-for-20-minutes/",
-      "checkedAt": "2027-01-02T01:59:08.311Z",
+      "title": "Mozambique’s LAM suspends aircraft purchases following agreement with Ethiopian",
+      "link": "https://clubofmozambique.com/news/mozambiques-lam-suspends-aircraft-purchases-following-agreement-with-ethiopian/",
+      "checkedAt": "2027-01-02T09:08:50.717Z",
       "stale": false
     },
     "https://english.dvb.no/feed": {
       "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
       "link": "https://english.dvb.no/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers/",
-      "checkedAt": "2027-01-02T01:59:08.672Z",
+      "checkedAt": "2027-01-02T09:08:51.228Z",
       "stale": false
     },
     "https://www.observer24.com.na/feed/": {
       "title": "2027 must be the year Namibia delivers",
       "link": "https://observer24.com.na/2027-must-be-the-year-namibia-delivers/",
-      "checkedAt": "2027-01-02T01:59:10.237Z",
+      "checkedAt": "2027-01-02T09:08:52.017Z",
       "stale": false
     },
     "https://www.rnz.co.nz/rss/pacific_nauru.xml": {
       "title": "Nauru Airlines accused of concealing safety concerns amid calls to ground flights",
       "link": "https://www.rnz.co.nz/news/pacific/3259789/nauru-airlines-accused-of-concealing-safety-concerns-amid-calls-to-ground-flights",
-      "checkedAt": "2027-01-02T01:59:08.289Z",
+      "checkedAt": "2027-01-02T09:08:51.104Z",
       "stale": false
     },
     "https://www.onlinekhabar.com/feed": {
-      "title": "इरानले अमेरिका र इजरायलविरुद्ध सुरु गर्‍यो ‘अपरेसन फतह अल-मुबिन’",
-      "link": "https://www.onlinekhabar.com/2027/01/2089185/iran-launches-operation-fatah-al-mubin-against-the-us-and-israel",
-      "checkedAt": "2027-01-02T01:59:08.257Z",
+      "title": "अनि सुरु भयो संगीको ‘वान डे, वान पेन्टिङ’ अभियान",
+      "link": "https://www.onlinekhabar.com/2027/01/2089027/and-so-began-sangis-one-day-one-painting-campaign",
+      "checkedAt": "2027-01-02T09:08:50.964Z",
       "stale": false
     },
     "https://feeds.nos.nl/nosnieuwsalgemeen": {
-      "title": "VS en Israël vallen opnieuw Iran aan, explosies op meerdere plekken",
-      "link": "https://nos.nl/l/2646137",
-      "checkedAt": "2027-01-02T01:59:08.854Z",
+      "title": "Wekdienst 2/1: NK shorttrack en marathonschaatsen • Reünie van deelnemers Elfstedentocht",
+      "link": "https://nos.nl/l/2646153",
+      "checkedAt": "2027-01-02T09:08:51.627Z",
       "stale": false
     },
     "https://confidencial.digital/feed/": {
-      "title": "Cuba reconoce fabricar drones en instalación atacada pero asegura que son “defensivos”",
-      "link": "https://confidencial.digital/mundo/cuba-reconoce-fabricar-drones-en-instalacion-atacada-pero-asegura-que-son-defensivos/",
-      "checkedAt": "2027-01-02T01:59:08.977Z",
+      "title": "Ante la ausencia definitiva de Daniel Ortega en Nicaragua",
+      "link": "https://confidencial.digital/opinion/ante-la-ausencia-definitiva-de-daniel-ortega-en-nicaragua/",
+      "checkedAt": "2027-01-02T09:08:51.570Z",
       "stale": false
     },
     "https://www.lesahel.org/feed/": {
       "title": "Au Conseil des ministres : le gouvernement adopte plusieurs mesures dont celles relatives aux investissements et à la réalisation d’infrastructures",
       "link": "https://www.lesahel.org/au-conseil-des-ministres-le-gouvernement-adopte-plusieurs-mesures-dont-celles-relatives-aux-investissements-et-a-la-realisation-dinfrastructures/",
-      "checkedAt": "2027-01-01T20:52:21.512Z",
-      "stale": true
+      "checkedAt": "2027-01-02T09:08:52.968Z",
+      "stale": false
     },
     "https://punchng.com/feed/": {
-      "title": "Hoodlums rob Niger worshippers after crossover services",
-      "link": "https://punchng.com/hoodlums-rob-niger-worshippers-after-crossover-services/?utm_source=rss.punchng.com&utm_medium=web",
-      "checkedAt": "2027-01-02T01:59:10.027Z",
+      "title": "Iraq closes airspace for 24 hours after US-Israeli strikes",
+      "link": "https://punchng.com/iraq-closes-airspace-for-24-hours-after-us-israeli-strikes/?utm_source=rss.punchng.com&utm_medium=web",
+      "checkedAt": "2027-01-02T09:08:52.338Z",
       "stale": false
     },
     "https://mia.mk/feed/": {
-      "title": "Најново: САД и Израел извршија нови напади врз Иран",
-      "link": "https://mia.mk/story/%D0%BD%D0%B0%D1%98%D0%BD%D0%BE%D0%B2%D0%BE-%D1%81%D0%B0%D0%B4-%D0%B8-%D0%B8%D0%B7%D1%80%D0%B0%D0%B5%D0%BB-%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%B8%D1%98%D0%B0-%D0%BD%D0%BE%D0%B2%D0%B8-%D0%BD%D0%B0%D0%BF%D0%B0%D0%B4%D0%B8-%D0%B2%D1%80%D0%B7-%D0%B8%D1%80%D0%B0%D0%BD",
-      "checkedAt": "2027-01-02T01:59:10.108Z",
+      "title": "Маглата го отежна сообраќајот на Меѓународниот аеродром Скопје",
+      "link": "https://mia.mk/story/%D0%BC%D0%B0%D0%B3%D0%BB%D0%B0%D1%82%D0%B0-%D0%B3%D0%BE-%D0%BE%D1%82%D0%B5%D0%B6%D0%BD%D0%B0-%D1%81%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D1%9C%D0%B0%D1%98%D0%BE%D1%82-%D0%BD%D0%B0-%D0%BC%D0%B5%D1%93%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B8%D0%BE%D1%82-%D0%B0%D0%B5%D1%80%D0%BE%D0%B4%D1%80%D0%BE%D0%BC-%D1%81%D0%BA%D0%BE%D0%BF%D1%98%D0%B5",
+      "checkedAt": "2027-01-02T09:08:52.664Z",
       "stale": false
     },
     "https://www.vg.no/rss/feed/": {
-      "title": "Fly skled av rullebanen i Florida – Fem til sykehus",
-      "link": "https://www.vg.no/nyheter/i/0v4eWM/fly-skled-av-rullebanen-i-florida-fem-til-sykehus?utm_medium=rss",
-      "checkedAt": "2027-01-02T01:59:10.514Z",
+      "title": "Haaland avslører treningsgrep: – Har ikke tatt benkpress på ti år",
+      "link": "https://www.vg.no/sport/i/AR3425/erling-braut-haalands-trening-dette-er-oevelser-de-fleste-ikke-vil-gjoere?utm_medium=rss",
+      "checkedAt": "2027-01-02T09:08:52.629Z",
       "stale": false
     },
     "https://www.omanobserver.om/rssFeed/0": {
-      "title": "Oman’s population nears 5.5m after adding 139,000 in a year",
-      "link": "https://www.omanobserver.om/article/1201944/oman/omans-population-nears-55m-after-adding-139000-in-a-year",
-      "checkedAt": "2027-01-02T01:59:10.186Z",
+      "title": "There are no military solutions to resolve crisis: Sayyid Badr",
+      "link": "https://www.omanobserver.om/article/1201955/oman/community/there-are-no-military-solutions-to-resolve-crisis-sayyid-badr",
+      "checkedAt": "2027-01-02T09:08:52.885Z",
       "stale": false
     },
     "https://www.dawn.com/feeds/home": {
-      "title": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
-      "link": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says",
-      "checkedAt": "2027-01-02T01:59:09.471Z",
+      "title": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+      "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+      "checkedAt": "2027-01-02T09:08:52.069Z",
       "stale": false
     },
     "https://islandtimes.org/feed/": {
       "title": "Palau Media Council Names Grand Master Navigator Sesario Sewralur Most Impactful Person of 2026",
       "link": "https://islandtimes.org/palau-media-council-names-grand-master-navigator-sesario-sewralur-most-impactful-person-of-2026/",
-      "checkedAt": "2027-01-02T01:59:09.535Z",
+      "checkedAt": "2027-01-02T09:08:52.288Z",
       "stale": false
     },
     "https://www.tvn-2.com/rss/": {
-      "title": "Buque hospital USNS Comfort: Estados Unidos pospone su visita a Panamá",
-      "link": "https://www.tvn-2.com/nacionales/buque-hospital-usns-comfort-estados-unidos-pospone-visita-panama_1_2277811.html",
-      "checkedAt": "2027-01-02T01:59:10.011Z",
+      "title": "Mulino presentará su informe a la nación; Asamblea retoma sesiones con debates pendientes",
+      "link": "https://www.tvn-2.com/nacionales/jose-raul-mulino-asamblea-retoma-sesiones-rendira-pais-anos-informe-nacion-debates-pendientes_1_2277736.html",
+      "checkedAt": "2027-01-02T09:08:52.656Z",
       "stale": false
     },
     "https://www.postcourier.com.pg/feed/": {
-      "title": "Mayor Basinauro feeds 57 people in Alotau cell on New Year’s Eve",
-      "link": "https://www.postcourier.com.pg/mayor-basinauro-feeds-57-people-in-alotau-cell-on-new-years-eve-2/",
-      "checkedAt": "2027-01-02T01:59:10.638Z",
+      "title": "Public commends PPC Yangen for safe and peaceful New Year celebrations throughout Enga Province",
+      "link": "https://www.postcourier.com.pg/public-commends-ppc-yangen-for-safe-and-peaceful-new-year-celebrations-throughout-enga-province/",
+      "checkedAt": "2027-01-02T09:08:53.075Z",
       "stale": false
     },
     "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Pobladores de Zanjita se sienten “el pueblo más olvidado de la nación” ante abandono del gobierno",
-      "link": "https://www.abc.com.py/nacionales/2027/01/01/pobladores-de-zanjita-se-sienten-el-pueblo-mas-olvidado-de-la-nacion-ante-abandono-del-gobierno/",
-      "checkedAt": "2027-01-02T01:59:10.465Z",
+      "title": "Comé liviano sin resignar sabor con unos tomates rellenos de atún",
+      "link": "https://www.abc.com.py/gastronomia/2026/12/28/come-liviano-sin-resignar-sabor-con-unos-tomates-rellenos-de-atun/",
+      "checkedAt": "2027-01-02T09:08:52.643Z",
       "stale": false
     },
     "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "“Animal” tendrá temporada 3: Netflix confirmó la renovación de la serie española con Luis Zahera y Lucía Caraballo",
-      "link": "https://elcomercio.pe/mag/fama/que-ver/animal-lo-que-sabemos-sobre-la-temporada-3-de-la-serie-espanola-de-netflix-old-dog-new-tricks-nnda-nnlt-noticia/",
-      "checkedAt": "2027-01-02T01:59:10.579Z",
+      "title": "Año Nuevo chino 2027: qué significa la Cabra de Fuego y por qué no volverá hasta 2087",
+      "link": "https://elcomercio.pe/mag/respuestas/ano-nuevo-chino-2027-que-significa-la-cabra-de-fuego-y-por-que-no-volvera-hasta-2087-nnda-nnlt-noticia/",
+      "checkedAt": "2027-01-02T09:08:52.732Z",
       "stale": false
     },
     "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.htm": {
-      "title": "USA i Izrael przeprowadziły atak na Iran. Trump: Planowali zamachy fentanylem w aerozolu",
-      "link": "https://wyborcza.pl/7,75399,33200964,usa-i-izrael-przeprowadzily-atak-na-iran-trump-dlugie-oczekiwanie.html",
-      "checkedAt": "2027-01-02T01:59:13.280Z",
+      "title": "\"Wykorzystamy wszelkie dostępne narzędzia, aby go powstrzymać\". Politycy komentują atak na Iran",
+      "link": "https://wyborcza.pl/7,75399,33201001,wykorzystamy-wszelkie-dostepne-narzedzia-aby-go-powstrzymac.html",
+      "checkedAt": "2027-01-02T09:08:55.102Z",
       "stale": false
     },
     "https://feeds.feedburner.com/PublicoRSS": {
-      "title": "Para que serve a História?",
-      "link": "https://www.publico.pt/2027/01/02/opiniao/opiniao/serve-historia-2199527",
-      "checkedAt": "2027-01-02T01:59:10.677Z",
+      "title": "EUA e Israel atacam Irão e Trump avisa que “ofensiva vai durar muito tempo”",
+      "link": "https://www.publico.pt/2027/01/02/mundo/noticia/eua-israel-atacam-irao-trump-avisa-ofensiva-vai-durar-tempo-2199976",
+      "checkedAt": "2027-01-02T09:08:52.809Z",
       "stale": false
     },
     "https://www.yna.co.kr/rss/news.xml": {
-      "title": "순천 제강공장서 화재…인명피해 없어",
-      "link": "https://www.yna.co.kr/view/AKR20270102033800054",
-      "checkedAt": "2027-01-02T01:59:12.000Z",
+      "title": "[美 이란공격 재개] 이란, 영국군 주둔 키프로스에 미사일 발사",
+      "link": "https://www.yna.co.kr/view/AKR20270102063500082",
+      "checkedAt": "2027-01-02T09:08:54.556Z",
       "stale": false
     },
     "https://www.zdg.md/feed/": {
-      "title": "Un motodeltaplan a survolat neatorizat spațiul aerian al R. Moldova și a ajuns în România. Un cetățean ucrainean a fost reținut",
-      "link": "https://www.zdg.md/stiri/un-motodeltaplan-a-survolat-neatorizat-spatiul-aerian-al-r-moldova-si-a-ajuns-in-romania-un-cetatean-ucrainean-a-fost-retinut/",
-      "checkedAt": "2027-01-02T01:59:11.012Z",
+      "title": "Salvamont România: Pe munte nu eşti niciodată singur",
+      "link": "https://www.zdg.md/stiri/salvaont-roania-pe-munte-nu-esti-niciodata-singur/",
+      "checkedAt": "2027-01-02T09:08:53.433Z",
       "stale": false
     },
     "https://www.digi24.ro/rss": {
-      "title": "SUA și Israel au lansat lovituri asupra Iranului. Trump: „Atac de o amploare rar întâlnită în era militară modernă”",
-      "link": "https://www.digi24.ro/stiri/externe/update-fortele-de-aparare-ale-israelului-idf-au-precizat-ca-sirenele-de-alarma-indeamna-populatia-sa-ia-masuri-pentru-a-si-spori-gradul-de-pregatire-si-sa-urmeze-instructiunile-c-4102793",
-      "checkedAt": "2027-01-02T01:59:12.574Z",
+      "title": "Rusia și Ucraina au reluat luptele după armistițiul de Anul Nou. Acuzații reciproce privind mii de încălcări ale încetării focului",
+      "link": "https://www.digi24.ro/stiri/externe/ue/rusia-si-ucraina-au-reluat-luptele-dupa-armistitiul-de-anul-nou-acuzatii-reciproce-privind-mii-de-incalcari-ale-incetarii-focului-4103043",
+      "checkedAt": "2027-01-02T09:08:54.306Z",
       "stale": false
     },
     "https://www.interfax.ru/rss.asp": {
-      "title": "Аэропорт Внуково возобновил работу",
-      "link": "https://www.interfax.ru/russia/1140101",
-      "checkedAt": "2027-01-02T01:59:13.147Z",
+      "title": "РСТ заявил, что организованных российских туристов в Иране и Израиле нет",
+      "link": "https://www.interfax.ru/russia/1140157",
+      "checkedAt": "2027-01-02T09:08:56.039Z",
       "stale": false
     },
     "https://ktpress.rw/feed/": {
       "title": "Kagame Joins Thousands as East Africa’s Music Giants Usher in 2027 in Kigali",
       "link": "https://www.ktpress.rw/2027/01/kagame-joins-thousands-as-east-africas-music-giants-usher-in-2027-in-kigali/",
-      "checkedAt": "2027-01-02T01:59:13.863Z",
+      "checkedAt": "2027-01-02T09:08:56.375Z",
       "stale": false
     },
     "https://zizonline.com/feed/": {
       "title": "Abhijith Srinivasan and Greyson Burrell Represent St. Kitts and Nevis at International Youth Sailing Regatta in Miami",
       "link": "https://zizonline.com/abhijith-srinivasan-and-greyson-burrell-represent-st-kitts-and-nevis-at-international-youth-sailing-regatta-in-miami/",
-      "checkedAt": "2027-01-02T01:59:12.485Z",
+      "checkedAt": "2027-01-02T09:08:54.709Z",
       "stale": false
     },
     "https://stluciatimes.com/feed/": {
       "title": "Health Ministry activates community mental health response after suspected suicides",
       "link": "https://stluciatimes.com/187110/2027/01/health-ministry-activates-community-mental-health-response-after-suspected-suicides/",
-      "checkedAt": "2027-01-02T01:59:12.132Z",
+      "checkedAt": "2027-01-02T09:08:54.335Z",
       "stale": false
     },
     "https://www.iwnsvg.com/feed/": {
-      "title": "Chartered flight bringing Vincentian students from Cuba delayed in Bahamas",
-      "link": "https://www.iwnsvg.com/2027/01/01/chartered-flight-bringing-vincentian-students-from-cuba-delayed-in-bahamas/",
-      "checkedAt": "2027-01-02T01:59:12.737Z",
+      "title": "PM to present SVG’s first gender-and-inclusion budget on Monday",
+      "link": "https://www.iwnsvg.com/2027/01/02/pm-to-present-svgs-first-gender-and-inclusion-budget-on-monday/",
+      "checkedAt": "2027-01-02T09:08:54.923Z",
       "stale": false
     },
     "https://talamua.com/?feed=rss2": {
       "title": "CHRISTMAS MESSAGE FROM HIS HIGHNESS THE HEAD OF STATE",
       "link": "https://talamua.com/?p=63711",
-      "checkedAt": "2027-01-02T01:59:14.163Z",
+      "checkedAt": "2027-01-02T09:08:54.639Z",
       "stale": false
     },
     "https://www.libertas.sm/feed/": {
-      "title": "Messaggio di Fine Anno degli Ecc.mi Capitani Reggenti Gerardo Giovagnoli e William Casali",
-      "link": "https://www.libertas.sm/messaggio-di-fine-anno-degli-ecc-mi-capitani-reggenti-gerardo-giovagnoli-e-william-casali/",
-      "checkedAt": "2027-01-02T01:59:13.054Z",
+      "title": "San Marino. Meteo : domenica arriva la neve a quote collinari, poi sole e gelo da lunedì",
+      "link": "https://www.libertas.sm/san-marino-meteo-domenica-arriva-la-neve-a-quote-collinari-poi-sole-e-gelo-da-lunedi/",
+      "checkedAt": "2027-01-02T09:08:55.347Z",
       "stale": false
     },
     "https://www.telanon.info/feed/": {
       "title": "Carlos Vila Nova diz que STP não pode continuar a fazer as mesmas coisas e esperar resultados diferentes.",
       "link": "https://www.telanon.info/politica/2026/12/31/55428/carlos-vila-nova-diz-que-stp-nao-pode-continuar-a-fazer-as-mesmas-coisas-e-esperar-resultados-diferentes/",
-      "checkedAt": "2027-01-02T01:59:13.386Z",
+      "checkedAt": "2027-01-02T09:08:55.635Z",
       "stale": false
     },
     "https://www.okaz.com.sa/rssFeed/0": {
-      "title": "ديلي ميل: الاتحاد يستهدف التعاقد مع آيت نوري",
-      "link": "https://www.okaz.com.sa/sport/na/2283947",
-      "checkedAt": "2027-01-02T01:59:12.507Z",
+      "title": "«الخطوط السعودية» تلغي رحلاتها مؤقتاً من وإلى 5 وجهات خليجية",
+      "link": "https://www.okaz.com.sa/local/na/2283961",
+      "checkedAt": "2027-01-02T09:08:55.019Z",
       "stale": false
     },
     "https://lesoleil.sn/feed/": {
-      "title": "Delta du Saloum : les femmes représentent 80 % des acteurs de la reforestation",
-      "link": "https://lesoleil.sn/actualites/environnement/delta-du-saloum-les-femmes-representent-80-des-acteurs-de-la-reforestation/",
-      "checkedAt": "2027-01-02T01:59:13.262Z",
+      "title": "Amélioration du système éducatif : la Cosydep liste les défis pour 2027",
+      "link": "https://lesoleil.sn/actualites/education/amelioration-du-systeme-educatif-la-cosydep-liste-les-defis-pour-2027/",
+      "checkedAt": "2027-01-02T09:08:55.876Z",
       "stale": false
     },
     "https://www.politika.rs/rss/": {
-      "title": "Олгу тражи пола Европе",
-      "link": "https://www.politika.rs/scc/clanak/816251/olgu-trazi-pola-evrope",
-      "checkedAt": "2027-01-02T01:59:13.233Z",
+      "title": "Путеви Србије: главни путни правци проходни, опрез због могуће поледице и одрона",
+      "link": "https://www.politika.rs/scc/clanak/816277/putevi-srbije-glavni-putni-pravci-prohodni-oprez-zbog-moguce-poledice-i-odrona",
+      "checkedAt": "2027-01-02T09:08:55.437Z",
       "stale": false
     },
     "https://tourism.gov.sc/?feed=rss2": {
       "title": "Seychelles and the People’s Republic of China to Boost Tourism and Cultural Cooperation in 2027 following Ministerial Visit",
       "link": "https://tourism.gov.sc/?p=9528",
-      "checkedAt": "2027-01-02T01:59:13.767Z",
+      "checkedAt": "2027-01-02T09:08:55.971Z",
       "stale": false
     },
     "https://sierraloaded.sl/feed/": {
-      "title": "NSA Congratulates Alhaji Komba on Election as New Sierra Leone Boxing President",
-      "link": "https://sierraloaded.sl/news/nsa-alhaji-komba-election-boxing-president/",
-      "checkedAt": "2027-01-02T01:59:13.194Z",
+      "title": "Kandeh Yumkella Says West Africa Investment Summit Secured Over $6 Billion Portfolio for Sierra Leone",
+      "link": "https://sierraloaded.sl/news/yumkella-waiis-6b-portfolio-sierra-leone/",
+      "checkedAt": "2027-01-02T09:08:55.678Z",
       "stale": false
     },
     "https://www.straitstimes.com/news/singapore/rss.xml": {
-      "title": "Polytechnic open houses 2027: Highlights to look out for",
-      "link": "https://www.straitstimes.com/singapore/polytechnic-open-houses-2027-highlights-to-look-out-for",
-      "checkedAt": "2027-01-02T01:59:13.291Z",
+      "title": "Cross Island Line: Giant machines, unique methods needed for longest, deepest MRT tunnel in S’pore",
+      "link": "https://www.straitstimes.com/singapore/transport/cross-island-line-giant-machines-unique-methods-needed-for-longest-deepest-mrt-tunnel-in-spore",
+      "checkedAt": "2027-01-02T09:08:55.800Z",
       "stale": false
     },
     "https://spravy.rtvs.sk/feed/": {
-      "title": "Zakázaná pyrotechnika aj útok na záchranára. Štáb STVR bol s policajtmi počas silvestrovskej noci",
-      "link": "https://spravy.stvr.sk/2027/01/zakazana-pyrotechnika-ci-napadnutie-zachranara-stab-stvr-bol-sucastou-prace-policajtov-pocas-silvestrovskej-noci/",
-      "checkedAt": "2027-01-02T01:59:15.975Z",
+      "title": "Útoky na Irán komplikujú dopravu. Letecké spoločnosti rušia aj odkláňajú lety",
+      "link": "https://spravy.stvr.sk/2027/01/utoky-na-iran-komplikuju-letecku-dopravu-letecke-spolocnosti-rusia-aj-odklanaju-lety/",
+      "checkedAt": "2027-01-02T09:08:58.077Z",
       "stale": false
     },
     "https://img.rtvslo.si/feeds/00.xml": {
-      "title": "ZDA in Izrael znova napadli Iran",
-      "link": "https://www.rtvslo.si/svet/vojna-v-iranu/zda-in-izrael-znova-napadli-iran/804910",
-      "checkedAt": "2027-01-02T01:59:14.009Z",
+      "title": "Komentiranje pod prispevki bo ob koncih tedna onemogočeno",
+      "link": "https://www.rtvslo.si/mmc-priporoca/komentiranje-pod-prispevki-bo-ob-koncih-tedna-onemogoceno/804919",
+      "checkedAt": "2027-01-02T09:08:56.388Z",
       "stale": false
     },
     "https://www.sibconline.com.sb/feed/": {
       "title": "MEHRD Processes First School Grant Payments as Free Education Policy Implementation Gains Momentum",
       "link": "https://www.sibconline.com.sb/mehrd-processes-first-school-grant-payments-as-free-education-policy-implementation-gains-momentum/",
-      "checkedAt": "2027-01-02T01:59:14.861Z",
+      "checkedAt": "2027-01-02T09:08:56.462Z",
       "stale": false
     },
     "https://shabellemedia.com/feed/": {
-      "title": "Somalia concludes historic UN Security Council term",
-      "link": "https://shabellemedia.com/somalia-concludes-historic-un-security-council-term/",
-      "checkedAt": "2027-01-02T01:59:13.762Z",
+      "title": "AU urges US to reconsider measures affecting Somalia, South Africa and Rwanda",
+      "link": "https://shabellemedia.com/au-urges-us-to-reconsider-measures-affecting-somalia-south-africa-and-rwanda/",
+      "checkedAt": "2027-01-02T09:08:56.242Z",
       "stale": false
     },
     "https://www.dailymaverick.co.za/dmrss/": {
       "title": "TRADE POLICY: SA loses its Agoa benefits in 2027, but the trade door is still open",
       "link": "https://www.dailymaverick.co.za/article/2026-12-31-sa-loses-its-agoa-benefits-in-2027-but-the-trade-door-is-still-open/",
-      "checkedAt": "2027-01-02T01:59:13.803Z",
+      "checkedAt": "2027-01-02T09:08:56.486Z",
       "stale": false
     },
     "https://www.radiotamazuj.org/en/feed": {
       "title": "Opinion: The president’s power of mediation in reconciling varying voices in Unity State’s governorship",
       "link": "https://www.radiotamazuj.org/en/news/article/opinion-the-power-of-your-personal-mediation-in-reconciling-varying-voices-in-unity-state-for-governorship-portfolio",
-      "checkedAt": "2027-01-02T01:59:15.056Z",
+      "checkedAt": "2027-01-02T09:08:57.867Z",
       "stale": false
     },
     "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada": {
       "title": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
       "link": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
-      "checkedAt": "2027-01-02T01:59:14.443Z",
+      "checkedAt": "2027-01-02T09:08:56.539Z",
       "stale": false
     },
     "https://www.newswire.lk/feed/": {
-      "title": "Sri Lanka’s new personal data protection rules come into effect from January 1",
-      "link": "https://www.newswire.lk/2027/01/01/sri-lankas-new-personal-data-protection-rules-come-into-effect-from-january-1/",
-      "checkedAt": "2027-01-02T01:59:14.398Z",
+      "title": "Trump shares map of reported strikes across 159 locations in Iran",
+      "link": "https://www.newswire.lk/2027/01/02/trump-shares-map-of-reported-strikes-across-159-locations-in-iran/",
+      "checkedAt": "2027-01-02T09:08:56.564Z",
       "stale": false
     },
     "https://www.altaghyeer.info/ar/feed/": {
@@ -995,162 +995,162 @@
       "stale": true
     },
     "https://www.dwtonline.com/feed/": {
-      "title": "VS en Israël hervatten aanvallen op Iran",
-      "link": "https://dwtonline.com/vs-en-israel-hervatten-aanvallen-op-iran/",
-      "checkedAt": "2027-01-02T01:59:16.687Z",
+      "title": "KLM-passagiers omgeboekt na aanrijding met crewbus",
+      "link": "https://dwtonline.com/klm-passagiers-omgeboekt-na-aanrijding-met-crewbus/",
+      "checkedAt": "2027-01-02T09:08:58.972Z",
       "stale": false
     },
     "https://api.sr.se/api/rss/program/83": {
-      "title": "CNN: USA har använt ”Mother of all Bombs” i Iran",
-      "link": "https://www.sverigesradio.se/artikel/9374447",
-      "checkedAt": "2027-01-02T01:59:15.525Z",
+      "title": "Direktrapport om USA och Israels nya anfall mot Iran",
+      "link": "https://www.sverigesradio.se/artikel/9374445",
+      "checkedAt": "2027-01-02T09:08:57.213Z",
       "stale": false
     },
     "https://www.srf.ch/news/bnf/rss/1646": {
-      "title": "Krieg im Nahen Osten – USA und Israel: Militäroperation gegen den Iran gestartet",
-      "link": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-usa-und-israel-militaeroperation-gegen-den-iran-gestartet",
-      "checkedAt": "2027-01-02T01:59:15.331Z",
+      "title": "USA und Israel mit Angriff – Trump will Irans Kollaps",
+      "link": "https://www.srf.ch/news/international/usa-und-israel-mit-angriff-trump-will-irans-kollaps",
+      "checkedAt": "2027-01-02T09:08:56.936Z",
       "stale": false
     },
     "https://www.syria.tv/rss.xml": {
-      "title": "إغلاق الممرات الجوية الجنوبية في سوريا وتعليق العمل بمطار دمشق",
-      "link": "https://www.syria.tv/%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%85%D8%B7%D8%A7%D8%B1-%D8%AF%D9%85%D8%B4%D9%82",
-      "checkedAt": "2027-01-02T01:59:16.958Z",
+      "title": "الإمارات تدين توغل الاحتلال الإسرائيلي في درعا والقنيطرة وتطالب بتحرك فوري",
+      "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%AA%D9%88%D8%BA%D9%84-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D8%B1%D9%83-%D9%81%D9%88%D8%B1%D9%8A",
+      "checkedAt": "2027-01-02T09:08:58.358Z",
       "stale": false
     },
     "https://khovar.tj/feed/": {
-      "title": "Дар Душанбе фаъолияти таксӣ осонтар шуд",
-      "link": "https://khovar.tj/2027/01/dar-dushanbe-faoliyati-taks-osontar-shud/",
-      "checkedAt": "2027-01-02T01:59:15.990Z",
+      "title": "РУШДИ САЙЁҲӢ. Паёми Президенти Тоҷикистон барои густариши ҳамкории байналмилалӣ ва ҷалби сайёҳони хориҷӣ замина фароҳам меорад",
+      "link": "https://khovar.tj/2027/01/rushdi-sajyo-payomi-prezidenti-to-ikiston-baroi-gustarishi-amkorii-bajnalmilal-va-albi-sajyo-oni-hori-zamina-faro-am-meorad/",
+      "checkedAt": "2027-01-02T09:08:58.079Z",
       "stale": false
     },
     "https://www.khaosod.co.th/feed": {
-      "title": "ตรวจหวย ผลสลากกินแบ่งรัฐบาล หวยออกงวด 2 ม.ค.70 หวยออกอะไร",
-      "link": "https://www.khaosod.co.th/lottery/news_10519502",
-      "checkedAt": "2027-01-02T01:59:15.395Z",
+      "title": "สุนัข ตกใจเสียงพลุ วิ่งข้ามถนนถูกรถชน ร่วงร่องน้ำข้างทาง เจ็บสาหัส ร้องครวญคราง3วัน",
+      "link": "https://www.khaosod.co.th/around-thailand/news_10519886",
+      "checkedAt": "2027-01-02T09:08:57.392Z",
       "stale": false
     },
     "https://rttlep.tl/feed/": {
       "title": "Timor-Leste e província de Hunan assinam acordo para fortalecer setor geológico e formação técnica",
       "link": "https://rttlep.tl/timor-leste-e-provincia-de-hunan-assinam-acordo-para-fortalecer-setor-geologico-e-formacao-tecnica/",
-      "checkedAt": "2027-01-02T01:59:19.761Z",
+      "checkedAt": "2027-01-02T09:09:00.837Z",
       "stale": false
     },
     "https://www.icilome.com/feed/": {
       "title": "Togo- Grâce présidentielle à 1109 détenus",
       "link": "https://icilome.com/2027/01/togo-grace-presidentielle-a-1109-detenus/",
-      "checkedAt": "2027-01-02T01:59:17.237Z",
+      "checkedAt": "2027-01-02T09:08:58.802Z",
       "stale": false
     },
     "https://talanoaotonga.to/feed/": {
       "title": "Fuel prices fall sharply in January after months of increases",
       "link": "https://talanoaotonga.to/fuel-prices-fall-sharply-in-january-after-months-of-increases/",
-      "checkedAt": "2027-01-02T01:59:16.022Z",
+      "checkedAt": "2027-01-02T09:08:58.056Z",
       "stale": false
     },
     "https://ttt.live/feed/": {
       "title": "PM Challenges Supporters To Change Their Mindset In 2027, Move Beyond ‘Hustler And Welfare Mentality’",
       "link": "https://www.ttt.live/pm-challenges-supporters-to-change-their-mindset-in-2027-move-beyond-hustler-and-welfare-mentality/?utm_source=rss&utm_medium=rss&utm_campaign=pm-challenges-supporters-to-change-their-mindset-in-2027-move-beyond-hustler-and-welfare-mentality",
-      "checkedAt": "2027-01-01T20:52:32.062Z",
-      "stale": true
+      "checkedAt": "2027-01-02T09:09:00.561Z",
+      "stale": false
     },
     "https://www.mosaiquefm.net/ar/rss": {
-      "title": "طقس السبت 2 جانفي 2027",
-      "link": "https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1542273/%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-2-%D8%AC%D8%A7%D9%86%D9%81%D9%8A-2027",
-      "checkedAt": "2027-01-02T01:59:15.571Z",
+      "title": "عون يحذر اللبنانيين: لا لتوريط البلاد في تداعيات المواجهة الإقليمية",
+      "link": "https://www.mosaiquefm.net/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/1542310/%D8%B9%D9%88%D9%86-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%84%D8%A7-%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%B7-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D9%81%D9%8A-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
+      "checkedAt": "2027-01-02T09:08:57.598Z",
       "stale": false
     },
     "https://www.hurriyet.com.tr/rss/anasayfa": {
-      "title": "Siber saldırılar ABD'yi alarma geçirdi! 5 eyalette OHAL ilan edildi",
-      "link": "https://www.hurriyet.com.tr/dunya/siber-saldirilar-abdyi-alarma-gecirdi-5-eyalette-ohal-ilan-edildi-43434774",
-      "checkedAt": "2027-01-02T01:59:16.038Z",
+      "title": "ABD'den 10 yıl sonra bir ilk! İran'dan yeni tehdit: Füzelerin babası",
+      "link": "https://www.hurriyet.com.tr/dunya/abdden-10-yil-sonra-bir-ilk-irandan-yeni-tehdit-fuzelerin-babasi-43434991",
+      "checkedAt": "2027-01-02T09:08:58.342Z",
       "stale": false
     },
     "https://www.atavatan-turkmenistan.com/feed/": {
-      "title": "2027-nji ýylda Türkmenistanda dünýä inen ilkinji bäbege Döwletmyrat ady dakyldy",
-      "link": "https://atavatan-turkmenistan.com/2027-nji-yylda-turkmenistanda-dunya-inen-ilkinji-babege-dowletmyrat-ady-dakyldy/",
-      "checkedAt": "2027-01-02T01:59:21.215Z",
+      "title": "Prezident Ilham Aliýewiň daşary ýurtlara saparlary: Türkmenistan – Merkezi Aziýada we Hazar sebitinde hyzmatdaşlyk",
+      "link": "https://atavatan-turkmenistan.com/prezident-ilham-aliyewin-dasary-yurtlara-saparlary-turkmenistan-merkezi-aziyada-we-hazar-sebitinde-hyzmatdaslyk/",
+      "checkedAt": "2027-01-02T09:09:02.533Z",
       "stale": false
     },
     "https://www.rnz.co.nz/rss/pacific_tuvalu.xml": {
       "title": "Tuvalu faces fossil fuel dilemma in management of its national investment fund",
       "link": "https://www.rnz.co.nz/news/pacific/2237267/tuvalu-faces-fossil-fuel-dilemma-in-management-of-its-national-investment-fund",
-      "checkedAt": "2027-01-02T01:59:16.995Z",
+      "checkedAt": "2027-01-02T09:08:58.530Z",
       "stale": false
     },
     "https://nilepost.co.ug/feed/": {
       "stale": true
     },
     "https://www.ukrinform.ua/rss/block-lastnews": {
-      "title": "США вперше застосували проти Ірану надпотужну «матір усіх бомб» - ЗМІ",
-      "link": "https://www.ukrinform.ua/rubric-world/4201067-ssa-vperse-zastosuvali-proti-iranu-nadpotuznu-matir-usih-bomb-zmi.html",
-      "checkedAt": "2027-01-02T01:59:17.413Z",
+      "title": "Через закриття повітряного простору над Іраном, Іраком та Сирією частину літаків направляють до Стамбула",
+      "link": "https://www.ukrinform.ua/rubric-world/4201111-cerez-zakritta-povitranogo-prostoru-nad-iranom-irakom-ta-sirieu-castinu-litakiv-napravlaut-do-stambula.html",
+      "checkedAt": "2027-01-02T09:08:59.170Z",
       "stale": false
     },
     "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml": {
-      "title": "Middle East conflict: Iran war resumes as US and Israel launch new strikes",
-      "link": "https://www.thenationalnews.com/news/mena/2027/01/02/live-iran-war-resumes-us-israel-launch-strikes/",
-      "checkedAt": "2027-01-02T01:59:17.158Z",
+      "title": "Iran says it will 'ban' oil tankers from docking at Arabian Gulf and Gulf of Oman terminals",
+      "link": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/",
+      "checkedAt": "2027-01-02T09:08:58.867Z",
       "stale": false
     },
     "https://habarileo.co.tz/feed/": {
       "title": "REA yawaonya wakandarasi wa umeme, watakiwa kuheshimu muda",
       "link": "https://habarileo.co.tz/rea-yawaonya-wakandarasi-wa-umeme-watakiwa-kuheshimu-muda/?utm_source=rss&utm_medium=rss&utm_campaign=rea-yawaonya-wakandarasi-wa-umeme-watakiwa-kuheshimu-muda",
-      "checkedAt": "2027-01-02T01:59:19.392Z",
+      "checkedAt": "2027-01-02T09:09:00.931Z",
       "stale": false
     },
     "https://www.elobservador.com.uy/rss/pages/home.xml": {
       "title": "EE. UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
       "link": "https://www.elobservador.com.uy/bbc-news-mundo/ee-uu-e-israel-lanzan-nuevos-ataques-contra-iran-explosiones-teheran-y-otras-ciudades-n6068888",
-      "checkedAt": "2027-01-02T01:59:17.607Z",
+      "checkedAt": "2027-01-02T09:08:59.578Z",
       "stale": false
     },
     "https://kun.uz/news/rss": {
-      "title": "Milliarderlar yaqin 15 yildagi asosiy boylik manbalarini maʼlum qilişdi",
-      "link": "https://kun.uz/news/2027/01/01/milliarderlar-yaqin-15-yildagi-asosiy-boylik-manbalarini-malum-qilishdi-67350",
-      "checkedAt": "2027-01-02T01:59:17.631Z",
+      "title": "Özbekistonning Isroildagi elçixonasi ham vatandoşlarni ehtiyotkorlikka çaqirdi",
+      "link": "https://kun.uz/news/2027/01/02/ozbekistonning-isroildagi-elchixonasi-ham-vatandoshlarni-ehtiyotkorlikka-chaqirdi-67370",
+      "checkedAt": "2027-01-02T09:08:59.526Z",
       "stale": false
     },
     "https://vbtc.vu/feed/": {
       "title": "VPF COLLECTS OVER VT1.5 MILLION IN CHRISTMAS TRAFFIC OPERATION",
       "link": "https://vbtc.vu/vpf-collects-over-vt1-5-million-in-christmas-traffic-operation/?utm_source=rss&utm_medium=rss&utm_campaign=vpf-collects-over-vt1-5-million-in-christmas-traffic-operation",
-      "checkedAt": "2027-01-02T01:59:17.744Z",
+      "checkedAt": "2027-01-02T09:08:59.428Z",
       "stale": false
     },
     "https://www.elnacional.com/feed/": {
       "title": "Irán anuncia el inicio de una respuesta contundente a ataques de EE UU-Israel",
       "link": "https://www.elnacional.com/2027/01/iran-anuncia-el-inicio-de-una-respuesta-contundente-a-ataques-de-ee-uu-israel/",
-      "checkedAt": "2027-01-02T01:59:17.846Z",
+      "checkedAt": "2027-01-02T09:08:59.551Z",
       "stale": false
     },
     "https://vnexpress.net/rss/tin-moi-nhat.rss": {
-      "title": "Chặn điều hướng xe xăng vào vùng phát thải thấp",
-      "link": "https://vnexpress.net/chan-dieu-huong-xe-xang-vao-vung-phat-thai-thap-5162671.html",
-      "checkedAt": "2027-01-02T01:59:19.267Z",
+      "title": "Cầu vượt đầu tiên trên vành đai 1 Hà Nội thông xe",
+      "link": "https://vnexpress.net/cau-vuot-dau-tien-tren-vanh-dai-1-ha-noi-thong-xe-5162665.html",
+      "checkedAt": "2027-01-02T09:09:01.106Z",
       "stale": false
     },
     "https://www.newsyemen.net/feed": {
-      "title": "تصعيد حوثي جديد يرفع حصيلة الضحايا المدنيين في تعز",
-      "link": "https://www.newsyemen.net/news107266.html",
-      "checkedAt": "2027-01-02T01:59:18.876Z",
+      "title": "2027.. عام حافل بالاستحقاقات الخارجية ينتظر المنتخبات الوطنية اليمنية",
+      "link": "https://www.newsyemen.net/news107268.html",
+      "checkedAt": "2027-01-02T09:09:00.356Z",
       "stale": false
     },
     "https://www.lusakatimes.com/feed/": {
       "title": "“Diabolical, Evil”: Nkombo Savages Term Limit Plot, Opens Door To Presidency And Tonse",
       "link": "https://www.lusakatimes.com/2027/01/02/diabolical-evil-nkombo-savages-term-limit-plot-opens-door-to-presidency-and-tonse/",
-      "checkedAt": "2027-01-02T01:59:17.955Z",
+      "checkedAt": "2027-01-02T09:08:59.958Z",
       "stale": false
     },
     "https://www.newsday.co.zw/feed/": {
-      "title": "UN warns strongest El Niño on record turning world into ‘planetary pressure cooker’",
-      "link": "https://newsday.co.zw/article/un-warns-strongest-el-nino-on-record-turning-world-into-planetary-pressure-cooker",
-      "checkedAt": "2027-01-02T01:59:18.042Z",
+      "title": "Three more police officers in court over US$3,000 extortion of Chinese nationals",
+      "link": "https://newsday.co.zw/article/three-more-police-officers-in-court-over-us3000-extortion-of-chinese-nationals",
+      "checkedAt": "2027-01-02T09:08:59.846Z",
       "stale": false
     },
     "https://www.vaticannews.va/it.rss.xml": {
       "title": "Nel mondo 53 processi di dialogo per ristabilire la pace",
       "link": "https://www.vaticannews.va/it/mondo/news/2027-01/53-processi-di-dialogo-per-ristabilire-la-pace-nel-mondo.html",
-      "checkedAt": "2027-01-02T01:59:18.803Z",
+      "checkedAt": "2027-01-02T09:09:00.826Z",
       "stale": false
     },
     "https://www.alquds.com/feed": {
